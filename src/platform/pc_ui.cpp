@@ -370,9 +370,9 @@ float text_width(const char* s, float px) {
 // the letters of a line (shadow + outline first, then the fill) with the pen starting at `pen`, the baseline at
 // `base_y` (g_font_lock held)
 static void text_pixels(Canvas& c, const std::vector<Run>& rs, float pen, float base_y, float px, const Palette& pal,
-                        float alpha) {
+                        float alpha, int ow_override = 0) {
     const float top = base_y - px;
-    const int ow = std::max(1, int(px / 12.0f + 0.5f));
+    const int ow = ow_override > 0 ? ow_override : std::max(1, int(px / 12.0f + 0.5f));
     for (const Run& r : rs) {
         const Glyph& g = glyph(r.ch, r.em);
         const float gx = pen - float(g.ox), gy = base_y - float(g.base);
@@ -488,8 +488,8 @@ void subtitle_block(Canvas& c, const char* utf8, bool top_title, float alpha) {
         sig_mix(c, utf8);
         return;
     }
-    const float px = std::clamp(float(c.h) * (top_title ? 0.032f : 0.037f), 16.0f, 80.0f);
-    const float line_h = px * 1.38f;
+    const float px = std::clamp(float(c.h) * (top_title ? 0.024f : 0.028f), 14.0f, 62.0f);
+    const float line_h = px * 1.32f;
 
     std::vector<std::string> lines;
     {
@@ -508,31 +508,23 @@ void subtitle_block(Canvas& c, const char* utf8, bool top_title, float alpha) {
     std::lock_guard lk(g_font_lock);
     std::vector<std::vector<Run>> all_runs(lines.size());
     std::vector<float> widths(lines.size(), 0.0f);
-    float max_w = 0.0f;
     for (size_t i = 0; i < lines.size(); ++i) {
         utf8_runs(lines[i].c_str(), px, all_runs[i]);
         float w = 0.0f;
         for (const Run& r : all_runs[i]) w += glyph(r.ch, r.em).adv;
-        w += float(all_runs[i].size()) * px * 0.025f;
+        w += float(all_runs[i].size()) * px * 0.04f;
         widths[i] = w;
-        max_w = std::max(max_w, w);
     }
 
     const float cx = float(c.w) * 0.5f;
     const float first_y = top_title ? float(c.h) * 0.085f
-                                    : float(c.h) * 0.905f - float(lines.size() - 1) * line_h;
-
-    const float pad_x = px * 0.65f, pad_y = px * 0.34f;
-    const float bx0 = cx - max_w * 0.5f - pad_x;
-    const float bx1 = cx + max_w * 0.5f + pad_x;
-    const float by0 = first_y - px * 0.58f - pad_y;
-    const float by1 = first_y + float(lines.size() - 1) * line_h + px * 0.62f + pad_y;
-    fill(c, bx0, by0, bx1, by1, Rgba{0.0f, 0.0f, 0.0f, 0.52f * alpha});
+                                    : float(c.h) * 0.915f - float(lines.size() - 1) * line_h;
 
     const Palette pal = top_title
                             ? Palette{rgb(0.98f, 0.86f, 0.52f), rgb(0.82f, 0.65f, 0.28f), rgb(0.05f, 0.03f, 0.01f)}
                             : Palette{rgb(0.98f, 0.98f, 0.97f), rgb(0.90f, 0.90f, 0.88f), rgb(0.02f, 0.02f, 0.02f)};
 
+    const int ow = std::max(2, int(px / 10.0f + 0.5f));
     std::lock_guard ll(g_layer_lock);
     for (size_t i = 0; i < lines.size(); ++i) {
         const float y = first_y + float(i) * line_h;
@@ -542,7 +534,6 @@ void subtitle_block(Canvas& c, const char* utf8, bool top_title, float alpha) {
         auto it = g_layers.find(key);
         const Layer* l = it != g_layers.end() ? &it->second : nullptr;
         if (!l) {
-            const int ow = std::max(1, int(px / 12.0f + 0.5f));
             int lx0 = 0, ly0 = 0, lx1 = 0, ly1 = 0;
             bool any = false;
             float p = 0.0f;
@@ -562,7 +553,7 @@ void subtitle_block(Canvas& c, const char* utf8, bool top_title, float alpha) {
             n.h = ly1 - ly0;
             n.px.assign(size_t(n.w) * n.h, 0);
             Canvas lc{n.px.data(), n.w, n.h, n.w};
-            text_pixels(lc, all_runs[i], float(-lx0), float(-ly0), px, pal, 1.0f);
+            text_pixels(lc, all_runs[i], float(-lx0), float(-ly0), px, pal, 1.0f, ow);
             l = &keep_layer(key, std::move(n));
         }
         put_layer(c, *l, int(pen0) + l->x0, int(base0) + l->y0, alpha);
