@@ -654,20 +654,48 @@ void draw(ui::Canvas& c) {
     const bool binds = s.mode == kModeBindings;
     // (the panel as tall as its rows: the bindings fill the screen, PC Settings' few rows a shorter one)
     const int shown = std::min(int(rows.size()), kVisible);
-    const float x0 = cx - 470 * k, x1 = cx + 470 * k, y0 = 34 * k, y1 = binds ? 690 * k : (182 + shown * 41 + 70) * k;
+    const float x0 = cx - 470.0f * k, x1 = cx + 470.0f * k;
+    const float row_h = 40.0f * k;
+    const float y0 = binds ? 34.0f * k : 56.0f * k;
+    const float list_y = binds ? 170.0f * k : 160.0f * k;
+    const float y1 = binds ? 674.0f * k : (160.0f + float(std::max(1, shown) - 1) * 40.0f + 98.0f) * k;
     panel(c, x0, y0, x1, y1);
-    text(c, cx, 78 * k, binds ? "Bindings" : "PC Settings", 34 * k, kTitle, 1);
-    rule(c, x0 + 60 * k, x1 - 60 * k, 108 * k);
+    text(c, cx, y0 + 36.0f * k, binds ? "Bindings" : "PC Settings", 28.0f * k, kTitle, 1);
+    rule(c, x0 + 56.0f * k, x1 - 56.0f * k, y0 + 64.0f * k);
 
     const int set = bd::icon_set();
-    const float row_h = 41 * k;
-    const float list_y = 182 * k;
-    const float c_name = x0 + 60 * k, c_k1 = cx + 40 * k, c_k2 = cx + 190 * k, c_pad = cx + 345 * k;
+    const float label_px = 17.0f * k, val_px = 17.0f * k, note_px = 11.5f * k;
+    const float c_name = x0 + 50.0f * k, c_k1 = cx + 40.0f * k, c_k2 = cx + 190.0f * k, c_pad = cx + 345.0f * k;
+    const float val_left = cx + 110.0f * k, val_right = x1 - 50.0f * k;
+    const float c_val = (val_left + val_right) * 0.5f;
+    const float val_max_w = val_right - val_left;
+    const bool has_scroll = int(rows.size()) > kVisible;
+    const float hl_x1 = has_scroll ? (x1 - 44.0f * k) : (x1 - 30.0f * k);
     if (binds) {
-        text(c, c_k1, 146 * k, "Key", 17 * k, kDim, 1);
-        text(c, c_k2, 146 * k, "Key 2", 17 * k, kDim, 1);
-        text(c, c_pad, 146 * k, "Controller", 17 * k, kDim, 1);
+        text(c, c_k1, 134.0f * k, "Key", 15.0f * k, kDim, 1);
+        text(c, c_k2, 134.0f * k, "Key 2", 15.0f * k, kDim, 1);
+        text(c, c_pad, 134.0f * k, "Controller", 15.0f * k, kDim, 1);
     }
+
+    auto draw_fit = [&](float x, float y, const char* str, float px, float max_w, TextStyle st, int align) -> float {
+        float fpx = px;
+        if (max_w > 0.0f) {
+            const float w = text_width(str, fpx);
+            if (w > max_w) fpx *= max_w / w;
+        }
+        return text(c, x, y, str, fpx, st, align);
+    };
+    auto draw_setting_row = [&](float y, const char* label, TextStyle lts, const char* val, TextStyle vts, const char* note) {
+        const float vw = draw_fit(c_val, y, val, val_px, val_max_w, vts, 1);
+        const float val_x0 = std::min(c_val - vw * 0.5f, val_right) - 20.0f * k;
+        const float label_max_w = std::max(40.0f * k, val_x0 - c_name);
+        const float wn = draw_fit(c_name, y, label, label_px, label_max_w, lts, 0);
+        if (note && *note) {
+            const float nx = c_name + wn + 12.0f * k;
+            const float note_room = val_x0 - nx;
+            if (note_room > 24.0f * k) draw_fit(nx, y + 1.0f * k, note, note_px, note_room, kDim, 0);
+        }
+    };
 
     for (int line = 0; line < kVisible; ++line) {
         const int at = s.top + line;
@@ -677,14 +705,14 @@ void draw(ui::Canvas& c) {
         const bool selr = row == s.sel;
         if (selr) {
             // the selected row: a faint gold band
-            fill(c, x0 + 30 * k, y - row_h * 0.46f, x1 - 30 * k, y + row_h * 0.46f, Rgba{0.86f, 0.68f, 0.34f, 0.10f});
+            fill(c, x0 + 30.0f * k, y - row_h * 0.46f, hl_x1, y + row_h * 0.46f, Rgba{0.86f, 0.68f, 0.34f, 0.10f});
         }
         const TextStyle ts = selr ? kSelected : kItem;
         if (row == kIconRow) {
-            text(c, c_name, y, "Button icons", 22 * k, ts, 0);
+            draw_fit(c_name, y, "Button icons", label_px, c_k1 - 62.0f * k - c_name, ts, 0);
             char v[48];
             std::snprintf(v, sizeof v, "<  %s  >", kIconModes[bd::icon_mode()]);
-            text(c, c_k2, y, v, 22 * k, selr ? kSelected : kGold, 1);
+            draw_fit(c_k2, y, v, val_px, 280.0f * k, selr ? kSelected : kGold, 1);
         } else if (row >= kUpsRow && row <= kSharpRow) {   // (PC) DLSS / FSR
             static const char* const kUps[3] = {"Off", "NVIDIA DLSS", "AMD FSR"};
             static const char* const kModes[5] = {"", "Quality", "Balanced", "Performance", "Ultra Performance"};
@@ -693,8 +721,7 @@ void draw(ui::Canvas& c) {
             // (PC test feature) the DLSS model row: the NGX preset (Auto: the DLSS DLL's own); "-" unless DLSS is on
             static const char* const kModels[4] = {"Auto", "DLSS 4 (K)", "DLSS 4.5 (M)", "DLSS 4.5 (L)"};
             const bool off = row == kDlssRow ? u != ups::kDLSS : !u;
-            const float wn = text(c, c_name, y, row == kUpsRow ? "Upscaler" : row == kUpsModeRow ? "Upscaler mode" : row == kDlssRow ? "DLSS model" : "Sharpness",
-                                  22 * k, row == kUpsRow || !off ? ts : kDim, 0);
+            const char* label = row == kUpsRow ? "Upscaler" : row == kUpsModeRow ? "Upscaler mode" : row == kDlssRow ? "DLSS model" : "Sharpness";
             char v[48];
             if (row == kUpsRow && none) std::snprintf(v, sizeof v, "Not available");
             else if (row == kUpsRow) std::snprintf(v, sizeof v, "<  %s  >", kUps[u]);
@@ -702,9 +729,8 @@ void draw(ui::Canvas& c) {
             else if (row == kUpsModeRow) std::snprintf(v, sizeof v, "<  %s  >", m ? kModes[m] : u == ups::kDLSS ? "DLAA" : "Native AA");
             else if (row == kDlssRow) std::snprintf(v, sizeof v, "<  %s  >", kModels[std::clamp(st::get(st::kDlssModel), 0, 3)]);
             else std::snprintf(v, sizeof v, "<  %d  >", st::get(st::kSharpness));
-            text(c, c_k2, y, v, 22 * k, (off && row != kUpsRow) || none ? kDim : selr ? kSelected : kGold, 1);
-            // (the note after the row's name: under Controller it ran into "<  NVIDIA DLSS  >")
-            if (row == kUpsRow && !none) text(c, c_name + wn + 14 * k, y, "applies at once", 14 * k, kDim, 0);
+            draw_setting_row(y, label, row == kUpsRow || !off ? ts : kDim, v, (off && row != kUpsRow) || none ? kDim : selr ? kSelected : kGold,
+                             (row == kUpsRow && !none) ? "applies at once" : nullptr);
         } else if (game_row(row)) {   // (PC feature, k20) the display and game rows
             static const char* const kNames[] = {"Display mode", "Window size", "Resolution", "VSync", "Frame rate",
                                                  "Max FPS", "Anti-aliasing", "Texture filtering", "Vibration",
@@ -717,7 +743,6 @@ void draw(ui::Canvas& c) {
             // window size in fullscreen; they can still be set)
             const bool dim = ((row == kResRow || row == kAaRow) && ups_on) || (row == kMaxFpsRow && !unlocked) ||
                              (row == kWinRow && full);
-            const float wn = text(c, c_name, y, kNames[row - kDispRow], 22 * k, dim ? kDim : ts, 0);
             char v[64];
             switch (row) {
             case kDispRow: std::snprintf(v, sizeof v, "<  %s  >", full ? "Fullscreen" : "Windowed"); break;
@@ -786,7 +811,6 @@ void draw(ui::Canvas& c) {
             }
             default: std::snprintf(v, sizeof v, "<  %s  >", st::get(st::kBackgroundAudio) ? "On" : "Muted"); break;
             }
-            text(c, c_k2 + 60 * k, y, v, 22 * k, dim ? kDim : selr ? kSelected : kGold, 1);
             const char* note = row == kResRow && ups_on ? "upscaler on"
                              : row == kTexRow                ? "anisotropic, next start"
                              : row == kFpsShowRow            ? "F3"
@@ -799,39 +823,37 @@ void draw(ui::Canvas& c) {
                              : row == kSkipMoviesRow         ? "skip FMVs with button"
                              : row == kCostumeRow            ? "any mode, its effects stay"
                              : nullptr;
-            if (note) text(c, c_name + wn + 14 * k, y, note, 14 * k, kDim, 0);
+            draw_setting_row(y, kNames[row - kDispRow], dim ? kDim : ts, v, dim ? kDim : selr ? kSelected : kGold, note);
         } else if (row >= kFovRow && row <= kDistRow) {   // (PC feature) the camera
             const int v = st::get(cam_key(row));
-            const float wn = text(c, c_name, y, row == kFovRow ? "Field of view" : "Camera distance", 22 * k, ts, 0);
-            text(c, c_name + wn + 14 * k, y, "gameplay camera", 14 * k, kDim, 0);
             char val[48];
             std::snprintf(val, sizeof val, v == 100 ? "<  %d%% (game)  >" : "<  %d%%  >", v);
-            text(c, c_k2 + 60 * k, y, val, 22 * k, selr ? kSelected : kGold, 1);
+            draw_setting_row(y, row == kFovRow ? "Field of view" : "Camera distance", ts, val, selr ? kSelected : kGold, "gameplay camera");
         } else if (row < kKeyRow) {
             const bd::Action a = bd::Action(row - kFirstAction);
             const bd::Binding b = bd::get(a);
-            text(c, c_name, y, bd::action_name(a), 22 * k, ts, 0);
-            const float ih = 32 * k;
+            draw_fit(c_name, y, bd::action_name(a), label_px, c_k1 - 70.0f * k - c_name, ts, 0);
+            const float ih = 28.0f * k;
             for (int col = 0; col < 3; ++col) {
                 const float x = col == 0 ? c_k1 : col == 1 ? c_k2 : c_pad;
                 const bool cell = selr && s.col == col;
                 if (cell && s.capture) {
-                    text(c, x, y, col < 2 ? "Press a key" : "Press a button", 15 * k, kSelected, 1);
+                    text(c, x, y, col < 2 ? "Press a key" : "Press a button", 13.5f * k, kSelected, 1);
                     continue;
                 }
                 if (col < 2) {
                     if (b.key[col]) key_icon(c, x, y, ih, bd::key_name(b.key[col]));
-                    else text(c, x, y, "-", 20 * k, kDim, 1);
+                    else text(c, x, y, "-", 17.0f * k, kDim, 1);
                 } else {
                     // (a stick button bound to L3 / R3 shows as the pressed-in stick: pc_icons.cpp 0xfe / 0xff)
                     const uint8_t pin = (a == bd::kL3 && b.pad == bd::kPadLS) ? 0xfe
                                       : (a == bd::kR3 && b.pad == bd::kPadRS) ? 0xff : b.pad;
                     if (b.pad) pad_icon(c, x, y, ih, pin);
-                    else text(c, x, y, "-", 20 * k, kDim, 1);
+                    else text(c, x, y, "-", 17.0f * k, kDim, 1);
                 }
                 if (cell) {
                     // the selected cell: a gold frame
-                    const float hw = 62 * k, hh = row_h * 0.47f;
+                    const float hw = 58.0f * k, hh = row_h * 0.46f;
                     fill(c, x - hw, y - hh, x + hw, y - hh + 2 * k, Rgba{0.95f, 0.78f, 0.38f, 1});
                     fill(c, x - hw, y + hh - 2 * k, x + hw, y + hh, Rgba{0.95f, 0.78f, 0.38f, 1});
                     fill(c, x - hw, y - hh, x - hw + 2 * k, y + hh, Rgba{0.95f, 0.78f, 0.38f, 1});
@@ -839,43 +861,45 @@ void draw(ui::Canvas& c) {
                 }
             }
         } else if (row == kKeyRow) {
-            text(c, c_name, y, "Open PC Settings", 22 * k, ts, 0);
-            if (s.capture == 3) text(c, c_k2, y, "Press a key", 15 * k, kSelected, 1);
-            else key_icon(c, c_k2, y, 32 * k, bd::key_name(bd::menu_key()));
+            draw_fit(c_name, y, "Open PC Settings", label_px, c_k1 - 70.0f * k - c_name, ts, 0);
+            if (s.capture == 3) text(c, c_k2, y, "Press a key", 13.5f * k, kSelected, 1);
+            else key_icon(c, c_k2, y, 28.0f * k, bd::key_name(bd::menu_key()));
             // (the controller's fixed Select + Start, pad_combo)
-            const float pih = 28 * k;
-            pad_icon(c, c_pad - 26 * k, y, pih, bd::kPadView);
-            text(c, c_pad, y, "+", 18 * k, kDim, 1);
-            pad_icon(c, c_pad + 26 * k, y, pih, bd::kPadMenu);
+            const float pih = 24.0f * k;
+            pad_icon(c, c_pad - 24.0f * k, y, pih, bd::kPadView);
+            text(c, c_pad, y, "+", 16.0f * k, kDim, 1);
+            pad_icon(c, c_pad + 24.0f * k, y, pih, bd::kPadMenu);
         } else if (row == kTrophyRow) {   // (PC feature) the game's trophies: how many are unlocked, Enter the list
-            const float wn = text(c, c_name, y, "Trophies", 22 * k, ts, 0);
-            text(c, c_name + wn + 14 * k, y, "the game's own", 14 * k, kDim, 0);
             char v[48];
             std::snprintf(v, sizeof v, "%d / %d  >", trophies::unlocked_count(), trophies::count());
-            text(c, c_k2 + 60 * k, y, v, 22 * k, selr ? kSelected : kGold, 1);
+            draw_setting_row(y, "Trophies", ts, v, selr ? kSelected : kGold, "the game's own");
         } else if (extra_row(row)) {   // (PC feature) the program's own rows
             const ExtraRow& x = g_extra[row - kExtraRow];
             const bool asking = x.ask && s.ask == row;
-            text(c, c_name, y, asking ? x.ask : x.name, 22 * k, ts, 0);
             const char* v = asking ? x.ask_note : x.value ? x.value() : nullptr;
-            if (v) text(c, x1 - 50 * k, y, v, 17 * k, selr ? kSelected : kGold, 2);   // (its notes run long)
+            if (v) {
+                const float vw = draw_fit(val_right, y, v, 15.0f * k, 420.0f * k, selr ? kSelected : kGold, 2);
+                draw_fit(c_name, y, asking ? x.ask : x.name, label_px, std::max(80.0f * k, val_right - vw - 20.0f * k - c_name), ts, 0);
+            } else {
+                draw_fit(c_name, y, asking ? x.ask : x.name, label_px, val_right - c_name, ts, 0);
+            }
         } else if (row == kResetRow) {
-            text(c, c_name, y, s.ask == kResetRow ? "Reset to defaults? Press again" : "Reset to defaults", 22 * k, ts, 0);
+            draw_fit(c_name, y, s.ask == kResetRow ? "Reset to defaults? Press again" : "Reset to defaults", label_px, val_right - c_name, ts, 0);
         } else {
-            text(c, c_name, y, "Close", 22 * k, ts, 0);
+            draw_fit(c_name, y, "Close", label_px, val_right - c_name, ts, 0);
         }
     }
     // the scroll position
-    if (int(rows.size()) > kVisible) {
-        const float sx = x1 - 34 * k, sy0 = list_y - row_h * 0.5f, sy1 = list_y + (kVisible - 0.5f) * row_h;
+    if (has_scroll) {
+        const float sx = x1 - 30.0f * k, sy0 = list_y - row_h * 0.5f, sy1 = list_y + (kVisible - 0.5f) * row_h;
         fill(c, sx - 1 * k, sy0, sx + 1 * k, sy1, Rgba{0.55f, 0.42f, 0.2f, 0.6f});
         const float a = sy0 + (sy1 - sy0) * float(s.top) / float(rows.size()), b = sy0 + (sy1 - sy0) * float(s.top + kVisible) / float(rows.size());
         fill(c, sx - 3 * k, a, sx + 3 * k, b, Rgba{0.95f, 0.78f, 0.38f, 0.9f});
     }
-    rule(c, x0 + 60 * k, x1 - 60 * k, y1 - 50 * k);
+    rule(c, x0 + 56.0f * k, x1 - 56.0f * k, y1 - 56.0f * k);
     // the hints, with the icons of the set in use
-    const float hy = y1 - 26 * k, ih = 26 * k;
-    float x = x0 + 70 * k;
+    const float hy = y1 - 28.0f * k, ih = 22.0f * k;
+    float x = x0 + 60.0f * k;
     auto hint = [&](uint8_t padin, const char* key, const char* what) {
         if (set == 2) {
             const float w = key_icon_width(key, ih);
@@ -885,12 +909,12 @@ void draw(ui::Canvas& c) {
             pad_icon(c, x + ih * 0.5f, hy, ih, padin);
             x += ih + 8 * k;
         }
-        x += text(c, x, hy, what, 16 * k, kTitle, 0) + 28 * k;
+        x += text(c, x, hy, what, 14.0f * k, kTitle, 0) + 24.0f * k;
     };
     hint(bd::kPadA, "Enter", s.capture ? "Waiting" : "Change");
     if (binds) hint(bd::kPadY, "Del", "Clear");   // (only a binding clears)
     hint(bd::kPadB, "Esc", s.capture ? "Cancel (Esc)" : "Back");
-    text(c, x1 - 70 * k, hy, "Saved in settings.ini", 14 * k, kDim, 2);
+    text(c, x1 - 60.0f * k, hy, "Saved in settings.ini", 12.5f * k, kDim, 2);
 }
 
 }  // namespace gowc::platform::pc_menu
