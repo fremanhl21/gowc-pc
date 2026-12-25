@@ -1,0 +1,16 @@
+flp	campos	altura	limite	motivo
+FLP_HUDA	369-372	320	94	Status: "Bloqueado"/"Obtido" entre o nome da urna e o pergaminho (era 360)
+FLP_HUDA	373	320	209	Status: nomes das urnas, no mesmo tamanho do estado (era 360)
+FLP_HUDA	374	-	214	Status: texto dentro do pergaminho
+FLP_HUDA	349-352	-	225	Status: rotulos da esquerda, com os numeros em 240-312
+FLP_HUDA	156-161	300	142	Selecao de Desafios: rotulo a esquerda do valor (era 360)
+FLP_HUDA	162-166,168-172	300	-	Selecao de Desafios: valores e notas no mesmo tamanho
+FLP_HUDA	167	300	-	Selecao de Desafios: bonus
+FLP_HUDA	115-121	430	203	Desafio concluido: rotulo a esquerda do valor (era 480)
+FLP_HUDA	148	430	215	Desafio concluido: pontuacao geral (era 480)
+FLP_HUDA	122-147,149-151	430	-	Desafio concluido: valores e notas no mesmo tamanho
+FLP_HUDA	57,62,67,73,76-79,81-84,87,88,98,99	340	94	Arena dos Destinos: opcoes entre as setas (era 400)
+FLP_HUDA	409,412,413	390	312	Itens: Olhos de Gorgona (era 400)
+FLP_HUDA	480-482	370	312	Itens: Olho de Ciclope (era 400)
+FLP_HUDA	486,488	355	312	Itens: Olho de Ciclope completo (era 400)
+FLP_HUDA	431-437	-	312	Itens: Amuleto dos Destinos

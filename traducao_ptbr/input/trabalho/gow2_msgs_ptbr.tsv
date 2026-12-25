@@ -1,0 +1,808 @@
+id	flag	trailing_nl	original	traducao
+1		1	[R2Button]	[R2Button]
+2		1	Empty	Vazio
+3		1	Mortal (Easy)	Mortal (Fácil)
+4		1	Spartan (Normal)	Espartano (Normal)
+5		1	God (Hard)	Deus (Difícil)
+6		1	Titan (Very Hard)	Titã (Muito Difícil)
+7		1	Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec	Jan,Fev,Mar,Abr,Mai,Jun,Jul,Ago,Set,Out,Nov,Dez
+8		1	Mortal,Spartan,God,Titan	Mortal,Espartano,Deus,Titã
+9		1	[IconCyclopsEye] [PS2_CyclopsEye_Count] / 20	[IconCyclopsEye] [PS2_CyclopsEye_Count] / 20
+10		1	Vicious!	Cruel!
+11		1	Sadistic!	Sádico!
+12		1	Savage!	Selvagem!
+13		1	Inhuman!	Desumano!
+14		1	Bloodthirsty!	Sanguinário!
+15		1	Relentless!	Implacável!
+16		1	Merciless!	Impiedoso!
+17		1	Pitiless!	Sem Piedade!
+18		1	Monstrous!	Monstruoso!
+19		1	Tyrannical!	Tirânico!
+20		1	Immortal!	Imortal!
+21		1	Ferocious!	Feroz!
+22		1	Godly!	Divino!
+23		1	Omnipotent!	Onipotente!
+24		1	Olympic!	Olímpico!
+25		1	All-Powerful!	Todo-Poderoso!
+26		1	Herculean!	Hercúleo!
+27		1	Supreme!	Supremo!
+28		1	Unearthly!	Sobrenatural!
+29		1	Impossible!	Impossível!
+30		1	Fierce!	Violento!
+31		1	Brutal Kill!	Morte Brutal!
+32		1	Ruthless Kill!	Morte Impiedosa!
+33		1	Mutilation!	Mutilação!
+34		1	Crushed!	Esmagado!
+35		1	Ruined!	Destruído!
+36		1	Keep Going!	Continue!
+37		1	More, More, More!	Mais, Mais, Mais!
+38		1	Not Bad For A Mortal!	Nada Mal Para Um Mortal!
+39		1	The Mystery Is Unfolding!	O Mistério Se Revela!
+40		1	More Hits, More Hints!	Mais Golpes, Mais Pistas!
+41		1	Your Destiny Awaits!	Seu Destino Aguarda!
+42		1	Your Fate Is Unraveling!	Seu Destino Se Desvenda!
+43		1	Almost There!	Quase Lá!
+44		1	The Secret Is Near!	O Segredo Está Próximo!
+45		1	WWW.ISLANDOFRHODES.ORG	WWW.ISLANDOFRHODES.ORG
+100	T	1	Press [SquareButton] for [*1]Light Attack.\nPress [TriangleButton] for [*1]Heavy Attack.\nPress [CircleButton] to [*1]Grab.	Pressione [SquareButton] para [*1]Ataque Leve.\nPressione [TriangleButton] para [*1]Ataque Pesado.\nPressione [CircleButton] para [*1]Agarrar.
+101	T	1	Activate magic by pressing [L2Button].\nRapidly press [CircleButton] to increase damage.	Ative a magia pressionando [L2Button].\nPressione [CircleButton] rapidamente para aumentar o dano.
+102	T	1	Hold [R1Button] in front of a chest to open it.	Segure [R1Button] em frente a um baú para abri-lo.
+103	T	1	[*1]Block\nPress [L1Button] to block attacks.	[*1]Bloquear\nPressione [L1Button] para bloquear ataques.
+105	T	1	[*1]Jump\nPress [XButton] to jump.\nPress [XButton], [XButton] to jump twice.	[*1]Pular\nPressione [XButton] para pular.\nPressione [XButton], [XButton] para pular duas vezes.
+106	T	1	[*1]Launch\nPress and hold [TriangleButton] to launch\nan enemy into the air.	[*1]Lançar\nPressione e segure [TriangleButton] para lançar\num inimigo no ar.
+107		1	The corpse of a fallen Spartan.	O cadáver de um espartano caído.
+108		1	This soldier is dead.	Este soldado está morto.
+109		1	Another life cut short by Zeus.	Mais uma vida ceifada por Zeus.
+110		1	These deaths shall not go unavenged.	Essas mortes não ficarão sem vingança.
+111	T	1	Stand in front of the Colossus' hand\nand press [CircleButton] to throw its arm.	Fique em frente à mão do Colosso\ne pressione [CircleButton] para arremessar seu braço.
+112	T	1	[*1]Tutorial Message\nYou just received a tutorial message.\nThese explain Kratos' abilities.\n---\nThese can be disabled in the Options Menu.\nPress the Select Button to access it.	[*1]Mensagem de Tutorial\nVocê acabou de receber uma mensagem de tutorial.\nElas explicam as habilidades de Kratos.\n---\nElas podem ser desativadas no Menu de Opções.\nPressione o botão Select para acessá-lo.
+113	T	1	Rapidly press [CircleButton] to open lift gates.	Pressione [CircleButton] rapidamente para erguer os portões.
+114	H	1	Kratos drained the life energy of the\nColossus into the Blade of Olympus.	Kratos drenou a energia vital do\nColosso para a Lâmina do Olimpo.
+118	H	1	Both eye beams need to be reflected.	Ambos os feixes oculares precisam ser refletidos.
+120		1	You have acquired the Amulet of the Fates.	Você adquiriu o Amuleto dos Destinos.
+121	T	1	[*1]Amulet of the Fates\nTo use the amulet and slow time\nHold [L1Button] and press [R1Button]\n----\nThe Statue of the Fates will\nradiate when you are in range.\n----\nThe yellow meter shows how\nmuch charge you have left.	[*1]Amuleto dos Destinos\nPara usar o amuleto e desacelerar o tempo\nSegure [L1Button] e pressione [R1Button]\n----\nA Estátua das Irmãs do Destino\nbrilhará quando você estiver ao alcance.\n----\nO medidor amarelo mostra quanta\ncarga ainda resta.
+122		1	You have acquired the shield of Perseus.	Você adquiriu o Escudo de Perseu.
+132		1	You need the Horse Keeper's key.	Você precisa da chave do Guardião dos Cavalos.
+133	T	1	[*1]Cronos' Rage\nPress [L2Button] to place lightning orbs.\nPress [LeftButton] to select it.\n----\nUse it to smite your enemies.\nUp to 3 can be placed at one time.	[*1]Ira de Cronos\nPressione [L2Button] para criar orbes elétricos.\nPressione [LeftButton] para selecioná-la.\n----\nUse-a para fulminar seus inimigos.\nAté 3 podem ser colocados ao mesmo tempo.
+134		1	You acquired the Horse Keeper's key.	Você adquiriu a chave do Guardião dos Cavalos.
+135		1	You used the Horse Keeper's key\nto release the horse blinders.	Você usou a chave do Guardião dos Cavalos\npara soltar os antolhos dos cavalos.
+136		1	The brace is locked in place\nand cannot yet be released.	A trava está presa no lugar\ne ainda não pode ser solta.
+138		1	The statue seems to be missing its shield.	A estátua parece estar sem o escudo.
+141	T	1	Use the [DpadButton] to switch between the\ndifferent magic attacks.	Use [DpadButton] para alternar entre os\ndiferentes ataques mágicos.
+147	T	1	[*1]Ledge Climb\nPress [XButton] to climb up onto the ledge.\nPress [R1Button] to drop down to a ledge hang.	[*1]Escalar Beirada\nPressione [XButton] para subir na beirada.\nPressione [R1Button] para se pendurar na beirada.
+151	H	1	To activate Titan Mode press [L3] and [R3] together	Para ativar o Modo Titã pressione [L3] e [R3] juntos
+152	H	1	You do not have enough power to destroy the door.	Você não tem poder para destruir a porta.
+153	T	1	[*1]Shining Objects\nYou are able to break or interact\nwith objects that shine.	[*1]Objetos Brilhantes\nVocê pode quebrar ou interagir\ncom objetos que brilham.
+154	H	1	[*1]Kick\nHold [R1Button] and [XButton] to charge up for a kick.\nRelease when ready to kick.	[*1]Chute\nSegure [R1Button] e [XButton] para carregar um chute.\nSolte quando estiver pronto para chutar.
+155	T	1	[*1]Boost\nPress [XButton] to boost into the Raven	[*1]Impulso\nPressione [XButton] para avançar contra o Corvo
+156	T	1	[*1]Typhon's Bane\nHold down [L2Button] to activate Typhon's Bane\nPress [SquareButton] to shoot	[*1]Ruína de Tifão\nSegure [L2Button] para ativar a Ruína de Tifão\nPressione [SquareButton] para disparar
+157	T	1	Press [SquareButton] for [*1] quick kick.\nPress [TriangleButton] for [*1]long swipe.\nPress [CircleButton] for [*1]rope grab.	Pressione [SquareButton] para [*1] chute rápido.\nPressione [TriangleButton] para [*1]golpe longo.\nPressione [CircleButton] para [*1]agarrar a corda.
+167		1	You have acquired Atlas Quake.	Você adquiriu o Terremoto de Atlas.
+168	T	1	[*1]Atlas Quake\nTap [L2Button] to perform Destructive Earth.\nPress [DownButton] to select it.\n----\nUse it to create seismic shockwaves.	[*1]Terremoto de Atlas\nToque em [L2Button] para executar Terra Destrutiva.\nPressione [DownButton] para selecioná-lo.\n----\nUse-o para criar ondas sísmicas.
+172	T	1	Use [JoystickL] to move on the rope.\nPress [XButton] to quickly pull yourself along.	Use [JoystickL] para se mover na corda.\nPressione [XButton] para se puxar rapidamente.
+180	T	1	Push [JoystickL] up to climb up.\nPush [JoystickL] down to climb down.\nPush [JoystickL] left or right to rotate around the rope.	Empurre [JoystickL] para cima para subir.\nEmpurre [JoystickL] para baixo para descer.\nEmpurre [JoystickL] para os lados para girar na corda.
+181	T	1	[*1]Icarus Wings\nJump and hold [XButton] to activate Icarus Wings.\n---------\nContinue holding [XButton] to glide through the air.\nWhen [XButton] is released Kratos will fall.	[*1]Asas de Ícaro\nPule e segure [XButton] para ativar as Asas de Ícaro.\n---------\nContinue segurando [XButton] para planar pelo ar.\nAo soltar [XButton], Kratos cairá.
+182	T	1	Push [JoystickL] in the direction you want to jump.\nPress [XButton] to jump off the rope.	Empurre [JoystickL] na direção em que deseja pular.\nPressione [XButton] para pular da corda.
+183	T	1	Press [R1Button] to drop from the rope.	Pressione [R1Button] para soltar a corda.
+184		1	You have acquired Icarus Wings.	Você adquiriu as Asas de Ícaro.
+198	T	1	[*1]Wall Slide\nHold [R1Button] to slide down vertical climb surfaces\nRelease [R1Button] to stop sliding down.	[*1]Deslizar na Parede\nSegure [R1Button] para deslizar por superfícies verticais\nSolte [R1Button] para parar de deslizar.
+200		1	You have acquired Cronos' Rage.	Você adquiriu a Ira de Cronos.
+201		1	Cronos offered the Steeds of Time to the\nSisters in a futile attempt to change his fate.	Cronos ofereceu os Corcéis do Tempo às\nIrmãs em uma tentativa vã de mudar seu destino.
+203		1	It is written in a language that you cannot read.	Está escrito em uma língua que você não pode ler.
+204	T	1	To use the Amulet and stop time\nHold [L1Button] and press [R1Button]	Para usar o Amuleto e parar o tempo\nSegure [L1Button] e pressione [R1Button]
+205	T	1	Press and hold [R1Button] to attach to a crank.\nRotate [JoystickL] to turn the crank.\n-----\nYou do not need to match the speed\nof the icon on the bottom of the screen.	Pressione e segure [R1Button] para segurar uma manivela.\nGire [JoystickL] para girar a manivela.\n-----\nVocê não precisa acompanhar a velocidade\ndo ícone na parte inferior da tela.
+208		1	You have acquired the Hail of Boreas.	Você adquiriu o Granizo de Bóreas.
+211	T	1	Press [SquareButton], [TriangleButton], or [CircleButton] to attack Icarus.	Pressione [SquareButton], [TriangleButton] ou [CircleButton] para atacar Ícaro.
+212		1	You have acquired the Golden Fleece.	Você adquiriu o Velocino de Ouro.
+216		1	There is a carving of Boreas,\nthe god of the North Wind.	Há uma escultura de Bóreas,\no deus do Vento Norte.
+217		1	You have acquired the Key of the Ram.	Você adquiriu a Chave do Carneiro.
+218		1	You need the Warrior's Skull\nto unlock this door.	Você precisa do Crânio do Guerreiro\npara destrancar esta porta.
+219		1	You have acquired the Warrior's Skull.	Você adquiriu o Crânio do Guerreiro.
+220		1	You need the Key of the Ram\nto unlock this door.	Você precisa da Chave do Carneiro\npara destrancar esta porta.
+221		1	The door is locked.	A porta está trancada.
+222	H	1	[*1]Swim Dash\nHold and then Release [R1Button] for a short burst\nof speed or to smash underwater barriers.	[*1]Impulso Submerso\nSegure e solte [R1Button] para um breve impulso\nde velocidade ou destruir barreiras submersas.
+224		1	The door is locked.	A porta está trancada.
+225		1	The Sisters of Fate require a sacrifice by fire.	As Irmãs do Destino exigem um sacrifício de fogo.
+231		1	[*1]I am all that remains. . .I know now\n[*1]that I will not reach the Sisters . . .	[*1]Sou tudo o que resta. . .Agora sei\n[*1]que não chegarei às Irmãs . . .
+236	T	1	[*1]Head of Euryale\nHold down [L2Button] to activate the Head of Euryale.\nPress [UpButton] to select it.\n-----\nHold [L2Button] and then hold [SquareButton]\nto stone your enemy with Gorgon Stare.	[*1]Cabeça de Euríale\nSegure [L2Button] para ativar a Cabeça de Euríale.\nPressione [UpButton] para selecioná-la.\n-----\nSegure [L2Button] e depois segure [SquareButton]\npara petrificar seu inimigo com Olhar da Górgona.
+237		1	Sacrifice five enemies to appease the Sisters.\nStone them with Gorgon Stare.\nFinish them off by shattering them.	Sacrifique cinco inimigos para apaziguar as Irmãs.\nPetrifique-os com o Olhar da Górgona.\nFinalize-os estilhaçando-os.
+240	T	1	[*1]Rage of the Titans\nPress [L3] and [R3] together to activate\nRage of the Titans.\n---\nDuring Rage of the Titans all attacks\nhave more [*1]Power.	[*1]Ira dos Titãs\nPressione [L3] e [R3] juntos para ativar a\nIra dos Titãs.\n---\nDurante a Ira dos Titãs todos os ataques\ntêm mais [*1]Poder.
+243	T	1	Hold down [L1Button] and press [SquareButton], [TriangleButton], or [CircleButton]\nto activate special moves.	Segure [L1Button] e pressione [SquareButton], [TriangleButton] ou [CircleButton]\npara ativar golpes especiais.
+246		1	The gate is locked.	O portão está trancado.
+247	T	1	Press and hold [R1Button] to attach to a crank.\nRotate [JoystickL] to turn the crank.\n------\nYou do not need to match the speed\nof the icon on the bottom of the screen.	Pressione e segure [R1Button] para segurar uma manivela.\nGire [JoystickL] para girar a manivela.\n------\nVocê não precisa acompanhar a velocidade\ndo ícone na parte inferior da tela.
+251	T	1	[*1]Typhon's Bane\nHold down [L2Button] to activate Typhon's Bane.\nPress [RightButton] to select it.\n----\nUse it to target and shoot\nenemies or objects from afar.	[*1]Ruína de Tifão\nSegure [L2Button] para ativar a Ruína de Tifão.\nPressione [RightButton] para selecioná-la.\n----\nUse-a para mirar e atingir\ninimigos ou objetos à distância.
+252		1	This gate is locked.\nYou need Euryale's Key.	Este portão está trancado.\nVocê precisa da Chave de Euríale.
+253	T	1	While Rage of the Titans is active,\npress [L3] and [R3] together to turn it off.	Enquanto a Ira dos Titãs estiver ativa,\npressione [L3] e [R3] juntos para desativá-la.
+254	H	1	You do not have enough power to lift the fingers.	Você não tem poder para erguer os dedos.
+255	T	1	Press [R1Button] to detach from the ceiling.	Pressione [R1Button] para se soltar do teto.
+256		1	You have found Euryale's Key.	Você encontrou a Chave de Euríale.
+257		1	You have used Euryale's Key.	Você usou a Chave de Euríale.
+258	T	1	Use Icarus Wings while in a vent to gain\nheight and distance.	Use as Asas de Ícaro em uma corrente de ar para\nganhar altura e distância.
+259		1	You have acquired the Head of Euryale.	Você adquiriu a Cabeça de Euríale.
+260	T	1	[*1]Plume of Prometheus\nDestroy magic armor with the\nPlume of Prometheus [SquareButton] [SquareButton] [TriangleButton].	[*1]Pluma de Prometeu\nDestrua armaduras mágicas com a\nPluma de Prometeu [SquareButton] [SquareButton] [TriangleButton].
+261		1	You have acquired Typhon's Bane.	Você adquiriu a Ruína de Tifão.
+262		1	You have acquired the Rage of the Titans.	Você adquiriu a Ira dos Titãs.
+263	T	1	[*1]Grappling\nHold [R1Button] to continue swinging.\n---\nPress [XButton] while swinging to release.\nPress [XButton], [XButton] to jump twice.	[*1]Gancho\nSegure [R1Button] para continuar balançando.\n---\nPressione [XButton] enquanto balança para soltar.\nPressione [XButton], [XButton] para pular duas vezes.
+266		1	You have acquired a crank handle.	Você adquiriu uma alavanca de manivela.
+267		1	The crank is missing a handle.	A manivela está sem alavanca.
+268		1	You placed the handle on the crank.	Você encaixou a alavanca na manivela.
+269	T	1	Use [JoystickL] to control Pegasus.\n-----\nPress [SquareButton] for [*1]Light Attack.\nPress [TriangleButton] for [*1]Heavy Attack.\n-----\nPress [L1Button] for [*1]Left Dash Slam.\nPress [R1Button] for [*1]Right Dash Slam.\nPress [XButton] for [*1]Forward Dash Slam.	Use [JoystickL] para controlar Pégaso.\n-----\nPressione [SquareButton] para [*1]Ataque Leve.\nPressione [TriangleButton] para [*1]Ataque Pesado.\n-----\nPressione [L1Button] para [*1]Investida à Esquerda.\nPressione [R1Button] para [*1]Investida à Direita.\nPressione [XButton] para [*1]Investida Frontal.
+270	T	1	[*1]Forward Dash Slam[*0]  will drain the blue meter.	[*1]Investida Frontal[*0]  drenará o medidor azul.
+271	T	1	Press [XButton] for the [*1]Forward Dash Slam.	Pressione [XButton] para a [*1]Investida Frontal.
+272	T	1	Press [SquareButton] for [*1]Light Attack.\nPress [TriangleButton] for [*1]Heavy Attack.	Pressione [SquareButton] para [*1]Ataque Leve.\nPressione [TriangleButton] para [*1]Ataque Pesado.
+277		1	You have acquired the Spear of Destiny.	Você adquiriu a Lança do Destino.
+278		1	You have acquired the Barbarian Hammer.	Você adquiriu o Martelo Bárbaro.
+280	T	1	Press [XButton] to jump up the ladder.\nPress [JoystickL] down to slide.	Pressione [XButton] para saltar pela escada.\nEmpurre [JoystickL] para baixo para deslizar.
+282		1	You have acquired the Blade of Olympus.	Você adquiriu a Lâmina do Olimpo.
+283		1	Another life cut short by Zeus.	Mais uma vida ceifada por Zeus.
+286		1	You used the Horse Keeper's key.	Você usou a chave do Guardião dos Cavalos.
+287	T	1	Press [R1Button] to drop down\nand hang on ledge.	Pressione [R1Button] para descer\ne se pendurar na beirada.
+288	T	1	Press [XButton] to pull up.	Pressione [XButton] para subir.
+291	T	1	[*1]Soul Summon\nUse [JoystickR] to send out Souls to attack enemies.	[*1]Invocação de Almas\nUse [JoystickR] para enviar Almas para atacar inimigos.
+292	T	1	Press [R2Button] to switch between Athena's Blades\nand your selected Sub-Weapon.	Pressione [R2Button] para alternar entre as Lâminas\nde Atena e sua Arma Secundária selecionada.
+293		1	You must protect the Translator.	Você deve proteger o Tradutor.
+294	T	1	Press the Start Button and then use [CircleButton]\nto change the selected Sub-Weapon.\n-----\nYou can only have one Sub-Weapon\nequipped at a time.	Pressione o botão Start e use [CircleButton]\npara mudar a Arma Secundária selecionada.\n-----\nVocê só pode equipar uma Arma Secundária\npor vez.
+295	T	1	Use the Golden Fleece to deflect\nenemy projectiles and beams\nby tapping [L1Button] at the moment before impact.	Use o Velocino de Ouro para rebater\nprojéteis e feixes inimigos\ntocando em [L1Button] no instante antes do impacto.
+296	T	1	Stand in front of the flame and press [L1Button]\nat the moment before impact to deflect it.	Fique diante da chama e pressione [L1Button]\nno instante antes do impacto para rebatê-la.
+297		1	To change the destiny of Olympus,\nZeus appeals to the fates.	Para mudar o destino do Olimpo,\nZeus recorre às Irmãs do Destino.
+298		1	The Mangled Remains of his Face still\nBring back horrible memories of the past.	Os restos mutilados de seu rosto ainda\ntrazem lembranças terríveis do passado.
+360	T	1	Push [JoystickL] down and [XButton] to jump off the wall.	Empurre [JoystickL] para baixo e [XButton] para pular da parede.
+390		1	You unlocked the door with\nthe Warrior's Skull.	Você destrancou a porta com\no Crânio do Guerreiro.
+391		1	You unlocked the door with\nthe Key of the Ram.	Você destrancou a porta com\na Chave do Carneiro.
+392		1	You must place the ashes in the fire\nto resurrect the Phoenix.	Você deve colocar as cinzas no fogo\npara ressuscitar a Fênix.
+393		1	[*1]Rage of The Titans Upgrade	[*1]Melhoria da Ira dos Titãs
+394		1	Gaia bestows on you the gift of Health.\nMay your enemies tremble before your\nnewly acquired strength.	Gaia lhe concede a dádiva da Vida.\nQue seus inimigos tremam diante da sua\nforça recém-adquirida.
+395		1	Gaia bestows on you the gift of Magic.\nMay your enemies cower before your\nnewly acquired power.	Gaia lhe concede a dádiva da Magia.\nQue seus inimigos se encolham diante do seu\npoder recém-adquirido.
+396		1	You unlocked the door with\nthe Hail of Boreas.	Você destrancou a porta com\no Granizo de Bóreas.
+440		1	Three Travelers heading to\nan unknown destiny.	Três Viajantes rumo a\num destino desconhecido.
+441		1	The all consuming struggle between\nthe Titans and the Olympians rages on.	A guerra devoradora entre\nos Titãs e os Olimpianos continua.
+442		1	A lone soul surveys the wake\nof carnage that surrounds him.	Uma alma solitária contempla o rastro\nde carnificina que a cerca.
+443		1	Now Rage of the Titans does more damage,\nyou take less damage from enemy attacks,\nand the Titan meter drains slower.	Agora a Ira dos Titãs causa mais dano,\nvocê sofre menos dano de ataques inimigos\ne o medidor Titã drena mais devagar.
+444		1	[*1] Ares\nThe Fallen God of War	[*1] Ares\nO Deus da Guerra Caído
+445		1	[*1] Zeus\nKing of the Gods	[*1] Zeus\nRei dos Deuses
+446		1	[*1] Poseidon\nGod of the Sea	[*1] Poseidon\nDeus dos Mares
+447		1	[*1] Helios\nGod of the Sun	[*1] Hélios\nDeus do Sol
+448		1	[*1] Hades\nGod of the Underworld	[*1] Hades\nDeus do Submundo
+470		1	[*1]Survival of the Fittest\nThe gods have cursed you and are taking away\nyour health.  Kill all your enemies to survive.\n--------\nAchieve bonus points by not using\nrage of the titans.	[*1]Sobrevivência do Mais Forte\nOs deuses o amaldiçoaram e estão drenando\nsua vida. Mate todos os inimigos para sobreviver.\n--------\nGanhe pontos bônus sem usar\na Ira dos Titãs.
+471		1	You survived and conquered your enemies.	Você sobreviveu e derrotou seus inimigos.
+472		1	[*1]Protect the Weak\nDefend the Translator from being killed.  The\nTranslator's health will drain outside of the ring.\n--------\nAchieve bonus points by keeping the\nTranslator's health above 50 percent.	[*1]Proteja os Fracos\nImpeça que o Tradutor seja morto. A vida\ndo Tradutor será drenada fora do círculo.\n--------\nGanhe pontos bônus mantendo a\nvida do Tradutor acima de 50 por cento.
+473		1	You have saved the Translator.	Você salvou o Tradutor.
+474		1	[*1]Reap the Rewards\nRack up big combos and collect\nat least 500 orbs before time runs out.\n-------\nAchieve bonus points by collecting\nat least 600 orbs before time runs out.	[*1]Colha as Recompensas\nFaça grandes combos e colete\npelo menos 500 orbes antes do tempo acabar.\n-------\nGanhe pontos bônus coletando\npelo menos 600 orbes antes do tempo acabar.
+475		1	You collected enough Red Orbs.\nYou are powered up!	Você coletou Orbes Vermelhos suficientes.\nVocê está mais poderoso!
+476		1	[*1]Death from Above\nKill at least 10 enemies in the air\nbefore time runs out.\n---------\nAchieve bonus points by killing\nat least 15 enemies in the air.	[*1]Morte dos Céus\nMate pelo menos 10 inimigos no ar\nantes do tempo acabar.\n---------\nGanhe pontos bônus matando\npelo menos 15 inimigos no ar.
+477		1	You have mastered air combat.	Você dominou o combate aéreo.
+478		1	[*1]Perfection is Divine\nKill all your enemies without being hit.\n------\nAchieve bonus points by not\nusing magic.	[*1]A Perfeição é Divina\nMate todos os inimigos sem ser atingido.\n------\nGanhe pontos bônus sem\nusar magia.
+479		1	You have mastered and proven\nyour fighting skills.	Você dominou e provou\nsuas habilidades de combate.
+480		1	[*1]Gorgon Graveyard\nStone shatter at least 25 enemies\nbefore time runs out.\n------\nAchieve bonus points by shattering\nat least 35 enemies.	[*1]Cemitério de Górgonas\nPetrifique e estilhace ao menos 25 inimigos\nantes do tempo acabar.\n------\nGanhe pontos bônus estilhaçando\npelo menos 35 inimigos.
+481		1	You destroyed your enemies.	Você destruiu seus inimigos.
+482		1	[*1]Blind Fury\nRip out the Cyclops' eye\nbefore time runs out.\n-------\nAchieve bonus points by stone shattering\nat least 2 enemies.	[*1]Fúria Cega\nArranque o olho do Ciclope\nantes do tempo acabar.\n-------\nGanhe pontos bônus petrificando e\nestilhaçando ao menos 2 inimigos.
+483		1	You tore the eye out in time.	Você arrancou o olho a tempo.
+484		1	You have saved the Translator and\nachieved the bonus.	Você salvou o Tradutor e\nconquistou o bônus.
+485		1	You survived and conquered your enemies and\nachieved the bonus.	Você sobreviveu, derrotou seus inimigos e\nconquistou o bônus.
+500	T	1	Press and hold [R1Button] to attach to a crank.\nPull and hold down on [JoystickL] to move the crank.	Pressione e segure [R1Button] para segurar uma manivela.\nSegure [JoystickL] para baixo para mover a manivela.
+501	T	1	Decapitating Medusa will always yield magic orbs.	Decapitar Medusa sempre rende orbes mágicos.
+502	T	1	[*1]Red Orbs\nUse Red Orbs to power up your\nWeapons and Magic.	[*1]Orbes Vermelhos\nUse Orbes Vermelhos para fortalecer suas\nArmas e Magias.
+503	T	1	Hold down [R1Button] while pushing [JoystickL] in the direction\nyou want to move the object.\n----\n[*1]Kick\nHold [R1Button] and [XButton] to charge up for a kick.\nRelease when ready to kick.	Segure [R1Button] enquanto empurra [JoystickL] na direção\nem que deseja mover o objeto.\n----\n[*1]Chute\nSegure [R1Button] e [XButton] para carregar um chute.\nSolte quando estiver pronto para chutar.
+504	T	1	Shake [JoystickL] back and forth rapidly to escape!	Agite [JoystickL] para os lados rapidamente para escapar!
+505	T	1	[*1]Wall Climb\nUse [JoystickL] to move along walls.\n----\nPush [JoystickL] left, right, or up\nand [XButton] to quickly jump along the wall.\n----\nPush [JoystickL] down and [XButton] to jump off.	[*1]Escalar Paredes\nUse [JoystickL] para se mover pelas paredes.\n----\nEmpurre [JoystickL] para a esquerda, direita ou cima\ne pressione [XButton] para saltar rápido pela parede.\n----\nEmpurre [JoystickL] para baixo e [XButton] para pular fora.
+506	T	1	[*1]Swim\nUse [JoystickL] to swim around.\nPress [SquareButton] to dive.  Press [XButton] or [TriangleButton] to ascend.	[*1]Nadar\nUse [JoystickL] para nadar.\n[SquareButton] para mergulhar. [XButton] ou [TriangleButton] para subir.
+507	T	1	Press [CircleButton] rapidly to kill the Minotaur.\nKilling the creature this way\nwill always yield Health.	Pressione [CircleButton] rapidamente para matar o Minotauro.\nMatar a criatura dessa forma\nsempre rende Vida.
+508	T	1	[*1]Gorgon Stare\nHold down [L2Button] and hold [SquareButton] to freeze enemies.\nUse [JoystickR] to change targets.	[*1]Olhar da Górgona\nSegure [L2Button] e segure [SquareButton] para petrificar inimigos.\nUse [JoystickR] para mudar de alvo.
+509	T	1	[*1]Typhon's Bane\nHold down [L2Button] and press [SquareButton] to fire.\nUse [JoystickR] to change targets.	[*1]Ruína de Tifão\nSegure [L2Button] e pressione [SquareButton] para disparar.\nUse [JoystickR] para mudar de alvo.
+510	T	1	Press [XButton] to grab the ledge.\nPress [XButton] again to leap back onto the ledge.	Pressione [XButton] para agarrar a beirada.\nPressione [XButton] de novo para saltar de volta.
+511	T	1	Shake [JoystickL] back and forth rapidly to escape!	Agite [JoystickL] para os lados rapidamente para escapar!
+512	T	1	Press [L3] and [R3] to activate Rage of the Titans!	Pressione [L3] e [R3] para ativar a Ira dos Titãs!
+513	T	1	Shake [JoystickL] back and forth rapidly to escape!	Agite [JoystickL] para os lados rapidamente para escapar!
+515	T	1	[*1]Block\nPress [L1Button] to Block.	[*1]Bloquear\nPressione [L1Button] para Bloquear.
+516		1	[*1]Hint Message\nYou just received a hint message.\nThese provide hints on how to solve puzzles.\n---\nThese can be disabled in the Options Menu.\nPress the Select Button to access it.	[*1]Mensagem de Dica\nVocê acabou de receber uma mensagem de dica.\nElas dão pistas de como resolver enigmas.\n---\nElas podem ser desativadas no Menu de Opções.\nPressione o botão Select para acessá-lo.
+517	T	1	[*1]Green Orbs\nGreen Orbs recharge your Health.	[*1]Orbes Verdes\nOrbes Verdes recarregam sua Vida.
+518	T	1	You have collected enough Red Orbs to power up\nyour Weapons. Press the Start Button to access the\n[*1]Power Up Menu.	Você já tem Orbes Vermelhos para melhorar suas\nArmas. Pressione o botão Start para acessar o\n[*1]Menu de Melhorias.
+519	T	1	Destroy Magic Shields with the\nPlume of Prometheus [SquareButton] [SquareButton] [TriangleButton].	Destrua Escudos Mágicos com a\nPluma de Prometeu [SquareButton] [SquareButton] [TriangleButton].
+520	T	1	[*1]Blue Orbs\nBlue Orbs recharge your Magic.	[*1]Orbes Azuis\nOrbes Azuis recarregam sua Magia.
+521	T	1	Gorgon Stare has no effect on Gorgons.	O Olhar da Górgona não tem efeito em Górgonas.
+522	T	1	[*1]Rage of the Titan Orbs\nGold orbs recharge your Rage of the Titans.	[*1]Orbes da Ira dos Titãs\nOrbes Dourados recarregam sua Ira dos Titãs.
+523	T	1	[*1]Ladder\nPress [XButton] to jump up.\nPress [JoystickL] down to slide.\n----\nPress [JoystickL] down and [XButton] to jump off.\n-----\nYou just received a tutorial message.\nThese explain Kratos' abilities.\n----\nThese can be disabled in the Options Menu.\nPress the Select Button to access it.	[*1]Escada\nPressione [XButton] para saltar para cima.\nEmpurre [JoystickL] para baixo para deslizar.\n----\nEmpurre [JoystickL] para baixo e [XButton] para pular fora.\n-----\nVocê acabou de receber uma mensagem de tutorial.\nElas explicam as habilidades de Kratos.\n----\nElas podem ser desativadas no Menu de Opções.\nPressione o botão Select para acessá-lo.
+527	T	1	Alternate pressing [L1Button] then [R1Button] repeatedly\nto escape the colossus' crushing grip.	Alterne entre [L1Button] e [R1Button] repetidamente\npara escapar do aperto esmagador do Colosso.
+528	T	1	Rapidly press [CircleButton] to open lift gates.	Pressione [CircleButton] rapidamente para erguer os portões.
+529	T	1	Rapidly press [CircleButton] to load the ballista.	Pressione [CircleButton] rapidamente para carregar a balista.
+530	T	1	Press [R1Button] to pick up the body.\nPress [R1Button] to put down the body.	Pressione [R1Button] para pegar o corpo.\nPressione [R1Button] para largar o corpo.
+531	T	1	Use the [SquareButton] to fire.\nUse [JoystickR] to change targets.	Use [SquareButton] para disparar.\nUse [JoystickR] para mudar de alvo.
+532	T	1	Press [CircleButton] when it appears above an enemy\nto initiate the Mini-Game.	Pressione [CircleButton] quando aparecer acima de um inimigo\npara iniciar o Minijogo.
+533	T	1	[*1]Wall Climb Leap\nPosition yourself next to\nthe edge of the gap.\n----\nPush [JoystickL] in the direction you want to jump.\nPress [XButton] to jump across the gap.	[*1]Salto na Parede\nPosicione-se junto à\nborda do vão.\n----\nEmpurre [JoystickL] na direção em que deseja pular.\nPressione [XButton] para saltar o vão.
+535	T	1	[*1]Swim Dash\nHold and then Release [R1Button] for a short burst\nof speed or to smash underwater barriers.	[*1]Impulso Submerso\nSegure e solte [R1Button] para um breve impulso\nde velocidade ou destruir barreiras submersas.
+536	T	1	[*1]Ceiling Climb\nUse [JoystickL] to move along the ceiling.\n----\nPush [JoystickL] in a direction and [XButton]\nto quickly pull yourself along the ceiling.	[*1]Escalar Teto\nUse [JoystickL] para se mover pelo teto.\n----\nEmpurre [JoystickL] em uma direção e pressione [XButton]\npara se puxar rapidamente pelo teto.
+540		1	You have acquired the Cyclops Eye.	Você adquiriu o Olho de Ciclope.
+542	T	1	[*1]Evade\nUse [JoystickR] to Evade.	[*1]Esquivar\nUse [JoystickR] para Esquivar.
+564	T	1	[*1]Grappling\nPress [R1Button] to attach to a grapple point.\nGrapple points radiate when in range.\n---\nHold [R1Button] to continue swinging.\n---\nPress [XButton] while swinging to release.\nPress [XButton], [XButton] to jump twice.	[*1]Gancho\nPressione [R1Button] para se prender a um gancho.\nPontos de gancho brilham quando ao alcance.\n---\nSegure [R1Button] para continuar balançando.\n---\nPressione [XButton] enquanto balança para soltar.\nPressione [XButton], [XButton] para pular duas vezes.
+589	T	1	Rotate [JoystickL] to match onscreen prompts.\nOne rotation per prompt.	Gire [JoystickL] conforme os comandos na tela.\nUma volta por comando.
+590		1	Step into the glowing light and press\n[R1Button] to save your progress.	Entre na luz brilhante e pressione\n[R1Button] para salvar seu progresso.
+601		1	Rhodes Bathhouse	Casa de Banhos de Rodes
+602		1	Rhodes Palace	Palácio de Rodes
+603		1	Return from Hades	Retorno de Hades
+604		1	The Hand Cavern	A Caverna da Mão
+605		1	Fire of Olympus	Fogo do Olimpo
+606		1	Typhon's Cavernous Prison	Prisão Cavernosa de Tifão
+607		1	The Cliffs of Lahkesis	Os Penhascos de Láquesis
+608		1	The Garden of Lahkesis	O Jardim de Láquesis
+609		1	Pathway to the Steeds	Caminho para os Corcéis
+610		1	The Steeds of Time	Os Corcéis do Tempo
+611		1	Destiny's Atrium	Átrio do Destino
+612		1	The Temple of Euryale	O Templo de Euríale
+613		1	River of the Forgotten	Rio dos Esquecidos
+614		1	Lowlands Vista	Vista das Terras Baixas
+615		1	Eurayle's Defeat	Derrota de Euríale
+616		1	Courtyard of Atropos	Pátio de Átropos
+617		1	Crossing of the Lowlands	Travessia das Terras Baixas
+618		1	Inside the Mighty Titan	Dentro do Poderoso Titã
+619		1	Ascension of Atlas	Ascensão de Atlas
+620		1	The Great Chasm	O Grande Abismo
+621		1	Releasing the Phoenix	Libertando a Fênix
+622		1	The East Auditorium	O Auditório Leste
+623		1	Sacrifice to the Fates	Sacrifício às Irmãs do Destino
+624		1	The West Auditorium	O Auditório Oeste
+625		1	The Phoenix Chamber	A Câmara da Fênix
+626		1	Temple of the Fates	Templo das Irmãs do Destino
+627		1	The Inner Sanctum	O Santuário Interior
+628		1	The Loom Chamber	A Câmara do Tear
+629		1	The Divine Pools	As Piscinas Divinas
+630		1	Catacombs of the Fallen	Catacumbas dos Caídos
+631		1	The Edge of Creation	A Borda da Criação
+632		1	The Great Chasm	O Grande Abismo
+633		1	The Face of Atlas	A Face de Atlas
+634		1	Eastern Ramparts	Muralhas Orientais
+635		1	Before the Loom	Diante do Tear
+636		1	Entrance to the Underground	Entrada para o Subterrâneo
+700		1	WEAPONS\n[*1]\nS\nUse these tools of War\nto Perform deadly Melee Attacks.	ARMAS\n[*1]\nS\nUse estas ferramentas de Guerra\npara executar ataques mortais.
+701		1	[*1] [IconBlade] ATHENA'S BLADES\n[*1]\nB1H\nPowerful blades given to you\nby the Goddess Athena.	[*1] [IconBlade] LÂMINAS DE ATENA\n[*1]\nB1H\nLâminas poderosas concedidas a você\npela Deusa Atena.
+702		1	Icarus Lift (Air)\n[XButton]\nB1\nWhile in the air, press [XButton]\nto gain more height.	Voo de Ícaro (Ar)\n[XButton]\nB1\nNo ar, pressione [XButton]\npara ganhar mais altura.
+703		1	Olympic Ascension\nHold [TriangleButton]\nB1\nHold [TriangleButton] to launch enemies\nand jump into the air.	Ascensão Olímpica\nSegure [TriangleButton]\nB1\nSegure [TriangleButton] para lançar inimigos\ne saltar no ar.
+704		1	Orion's Harpoon\n[CircleButton]\nB1\nPress [CircleButton] while enemy is airborne\nto slam them back to the ground.	Arpão de Órion\n[CircleButton]\nB1\nPressione [CircleButton] com o inimigo no ar\npara arremessá-lo de volta ao chão.
+705		1	Athena's Reverse\nTap [L1Button]\nB1\nTap [L1Button] just before an enemy's\nattack connects to parry.	Reversão de Atena\nToque [L1Button]\nB1\nToque em [L1Button] logo antes de um ataque\ninimigo acertar para aparar.
+706		1	Plume of Prometheus\n[SquareButton], [SquareButton], [TriangleButton]\nB1\nA quick and powerful combo\nending in a fiery finish.	Pluma de Prometeu\n[SquareButton], [SquareButton], [TriangleButton]\nB1\nUm combo rápido e poderoso\ncom finalização flamejante.
+707		1	Rampage of the Furies\n[L1Button] + [CircleButton]\nB2\nFocus your rage on one enemy\nwith this multiple hit attack.	Fúria das Erínias\n[L1Button] + [CircleButton]\nB2\nConcentre sua fúria em um inimigo\ncom este ataque de múltiplos golpes.
+708		1	Rampage of the Furies (Air)\n[L1Button] + [CircleButton]\nB2\nQuickly swing your blades in this\nmultiple hit aerial attack.	Fúria das Erínias (Ar)\n[L1Button] + [CircleButton]\nB2\nGire suas lâminas rapidamente neste\nataque aéreo de múltiplos golpes.
+709		1	Cyclone of Chaos\n[L1Button] + [SquareButton]\nB3\nRapidly swing your blades,\nhitting all surrounding enemies\nmultiple times.	Ciclone do Caos\n[L1Button] + [SquareButton]\nB3\nGire suas lâminas rapidamente,\natingindo todos os inimigos ao redor\nvárias vezes.
+710		1	Cyclone of Chaos (Air)\n[L1Button] + [SquareButton]\nB3\nWhile airborne, rapidly swing\nyour blades, hitting all surrounding\nenemies multiple times.	Ciclone do Caos (Ar)\n[L1Button] + [SquareButton]\nB3\nNo ar, gire suas lâminas rapidamente,\natingindo todos os inimigos ao redor\nvárias vezes.
+711		1	Spirit of Hercules\n[TriangleButton], [TriangleButton], [TriangleButton]\nB3\nA powerful but slow multiple hit combo\nwith an explosive finish that\nlaunches enemies into the air.	Espírito de Hércules\n[TriangleButton], [TriangleButton], [TriangleButton]\nB3\nUm combo lento, porém poderoso,\ncom finalização explosiva que\nlança inimigos no ar.
+712		1	Valor of Hercules\n[TriangleButton], [TriangleButton], [SquareButton]\nB3\nA powerful but slow multiple hit combo\nthat sends enemies flying back.	Valor de Hércules\n[TriangleButton], [TriangleButton], [SquareButton]\nB3\nUm combo lento, porém poderoso,\nque arremessa inimigos para longe.
+713		1	Hyperion Charge (Run)\nHold [SquareButton]\nB4\nHold [SquareButton] to slash your blades in an arc,\ncontinue to hold [SquareButton] to initiate\na running charge.	Investida de Hipérion (Corrida)\nSegure [SquareButton]\nB4\nSegure [SquareButton] para cortar em arco,\ncontinue segurando [SquareButton] para iniciar\numa investida em corrida.
+714		1	Hyperion Rush (Running)\n[SquareButton]\nB4\nDuring a Hyperion Charge\npress [SquareButton] to slam\nyour shoulder into an enemy.	Avanço de Hipérion (Correndo)\n[SquareButton]\nB4\nDurante a Investida de Hipérion,\npressione [SquareButton] para atingir\num inimigo com o ombro.
+715		1	Hyperion Rise (Running)\n[TriangleButton]\nB4\nDuring a Hyperion Charge\npress [TriangleButton] to deliver\nan uppercut to launch enemies.	Ascensão de Hipérion (Correndo)\n[TriangleButton]\nB4\nDurante a Investida de Hipérion,\npressione [TriangleButton] para dar\num gancho que lança inimigos.
+716		1	Athena's Wrath (Evading)\n[JoystickR], [TriangleButton]\nB4\nWhile evading ([JoystickR]), press [TriangleButton] to\ncreate a explosive wave along the ground,\nlaunching enemies in front of you into the air.	Ira de Atena (Esquivando)\n[JoystickR], [TriangleButton]\nB4\nAo esquivar ([JoystickR]), pressione [TriangleButton] para\ncriar uma onda explosiva pelo chão,\nlançando inimigos à frente no ar.
+717		1	Tartarus Rage\n[L1Button] + [TriangleButton]\nB5\nSwing your blades down onto\nmultiple enemies, launching\nthem into the air.	Fúria do Tártaro\n[L1Button] + [TriangleButton]\nB5\nDesça suas lâminas sobre\nvários inimigos, lançando-os\nno ar.
+718		1	Tartarus Rage (Air)\n[L1Button] + [TriangleButton]\nB5\nWhile airborne, rain down multiple attacks\nand land with an explosive finish,\nlaunching enemies into the air.	Fúria do Tártaro (Ar)\n[L1Button] + [TriangleButton]\nB5\nNo ar, desfira vários ataques\ne pouse com uma explosão,\nlançando inimigos no ar.
+719		1	[*1] [IconHammer] BARBARIAN HAMMER\n[*1]\nH1H\nHammer stained with the\nblood of the Barbarian King.	[*1] [IconHammer] MARTELO BÁRBARO\n[*1]\nH1H\nMartelo manchado com o\nsangue do Rei Bárbaro.
+720		1	Crushing Defeat\n[L1Button] + [SquareButton]\nH1\nSlow multiple hit spin attack\nthat rapidly gains speed.	Derrota Esmagadora\n[L1Button] + [SquareButton]\nH1\nAtaque giratório lento de vários golpes\nque ganha velocidade rapidamente.
+721		1	Might of the King\n[L1Button] + [TriangleButton]\nH1\nA mighty overhead blow that creates\na powerful wave in front of you,\nlaunching enemies into the air.	Força do Rei\n[L1Button] + [TriangleButton]\nH1\nUm golpe poderoso por cima que cria\numa onda de impacto à sua frente,\nlançando inimigos no ar.
+722		1	Might of the King (Air)\n[L1Button]\nH1\nA mighty airborne overhead blow that\ncreates a powerful wave in front of you,\nlaunching enemies into the air.	Força do Rei (Ar)\n[L1Button]\nH1\nUm golpe aéreo poderoso por cima que\ncria uma onda de impacto à sua frente,\nlançando inimigos no ar.
+723		1	Soul Summon\nFlick [JoystickR]\nH2\nFlick the right analog stick ([JoystickR])\nto summon a Cursed Soul\nto do your bidding.	Invocação de Almas\nMova [JoystickR]\nH2\nMova o analógico direito ([JoystickR])\npara invocar uma Alma Amaldiçoada\npara cumprir suas ordens.
+724		1	Legion of Souls\n[L1Button] + [CircleButton]\nH3\nCall forth a Legion of Cursed Souls\nto attack your unsuspecting enemies.	Legião de Almas\n[L1Button] + [CircleButton]\nH3\nInvoque uma Legião de Almas Amaldiçoadas\npara atacar seus inimigos desprevenidos.
+725		1	[*1] [IconStaff] SPEAR OF DESTINY\n[*1]\nC1H\nWeapon of the Dark Rider\npulled from the Griffin's corpse.	[*1] [IconStaff] LANÇA DO DESTINO\n[*1]\nC1H\nArma do Cavaleiro Sombrio\narrancada do cadáver do Grifo.
+726		1	Deadly Slash\n[L1Button] + [SquareButton]\nC1\nSlash the spear in a wide arc\nstriking multiple enemies.	Corte Mortal\n[L1Button] + [SquareButton]\nC1\nCorte com a lança em arco amplo,\natingindo vários inimigos.
+727		1	Piercing Shards\n[L1Button] + [TriangleButton]\nC1\nFire a volley of\nrazor sharp projectiles.	Estilhaços Perfurantes\n[L1Button] + [TriangleButton]\nC1\nDispare uma rajada de\nprojéteis afiados.
+728		1	Piercing Shards (Air)\n[L1Button]\nC1\nFire a volley of razor sharp\nprojectiles while airborne.	Estilhaços Perfurantes (Ar)\n[L1Button]\nC1\nDispare uma rajada de projéteis\nafiados enquanto está no ar.
+729		1	Unfortunate Remains\n[L1Button] + [CircleButton]\nC2\nUse the spear to create deadly hazards\nthat will explode upon enemy contact.	Restos Funestos\n[L1Button] + [CircleButton]\nC2\nUse a lança para criar minas mortais\nque explodem ao contato inimigo.
+730		1	Altering Slash\n[L1Button] + [SquareButton]\nC3\nSlash the spear in a wide arc.\nall enemies who are struck\nwill explode after a short time.	Corte Alterador\n[L1Button] + [SquareButton]\nC3\nCorte com a lança em arco amplo.\nTodos os inimigos atingidos\nexplodirão após um instante.
+731		1	[*1] [IconOlympus] BLADE OF OLYMPUS\n[*1]\nO1H\nThis blade once ended the Great Titan War,\nnow it contains all of your godly power.	[*1] [IconOlympus] LÂMINA DO OLIMPO\n[*1]\nO1H\nEsta lâmina encerrou a Grande Guerra dos Titãs,\ne agora contém todo o seu poder divino.
+732		1	Divine Absolution\n[L1Button] + [SquareButton]\nO1\nStab the blade into an enemy\nmultiple times.	Absolvição Divina\n[L1Button] + [SquareButton]\nO1\nCrave a lâmina em um inimigo\nvárias vezes.
+733		1	Divine Retribution\n[L1Button] + [TriangleButton]\nO1\nUnleash a blast of\nGodly Might.	Retribuição Divina\n[L1Button] + [TriangleButton]\nO1\nLibere uma explosão de\nPoder Divino.
+734		1	Divine Retribution (Air)\n[L1Button]\nO1\nWhile airborne, unleash\na blast of Godly Might.	Retribuição Divina (Ar)\n[L1Button]\nO1\nNo ar, libere uma explosão\nde Poder Divino.
+735		1	Divine Sacrifice\n[L1Button] + [CircleButton]\nO2\nDrain orbs from all enemies\nwho come into contact with the\nsphere of sacred power.	Sacrifício Divino\n[L1Button] + [CircleButton]\nO2\nDrene orbes de todos os inimigos\nque entrarem em contato com a\nesfera de poder sagrado.
+736		1	Anger of the Gods\n[SquareButton] or [TriangleButton]\nO3\nAll attacks now discharge\npowerful blasts of Godly Might.	Fúria dos Deuses\n[SquareButton] ou [TriangleButton]\nO3\nTodos os ataques agora disparam\nrajadas poderosas de Poder Divino.
+737		1	MAGIC\n[*1]\nS\nA powerful compliment\nto your deadly arsenal.	MAGIA\n[*1]\nS\nUm poderoso complemento\npara seu arsenal mortal.
+738		1	[*1] [IconLightning] POSEIDON'S RAGE\n[*1]\nL1H\nAttack multiple enemies at once with this\npowerful gift from lord Poseidon.	[*1] [IconLightning] IRA DE POSEIDON\n[*1]\nL1H\nAtaque vários inimigos de uma vez com esta\npoderosa dádiva de lorde Poseidon.
+739		1	Wrath of Poseidon\n[L2Button], tap [CircleButton]\nL1\nPress [L2Button] to activate this powerful energy attack.\nThen rapidly tap [CircleButton] to increase\nthe attack's radius and damage.	Fúria de Poseidon\n[L2Button], toque [CircleButton]\nL1\nPressione [L2Button] para ativar este ataque elétrico.\nDepois toque [CircleButton] rapidamente para aumentar\no alcance e o dano do ataque.
+740		1	[*1] [IconWind] TYPHON'S BANE\n[*1]\nW1H\nAttack enemies from a distance\nwith this weapon ripped from\nTyphon's eye.	[*1] [IconWind] RUÍNA DE TIFÃO\n[*1]\nW1H\nAtaque inimigos à distância\ncom esta arma arrancada do\nolho de Tifão.
+741		1	Wind Blast\n[L2Button] + [SquareButton]\nW1\nHold [L2Button], and then press [SquareButton]\nto fire a gust of wind at your enemy.	Rajada de Vento\n[L2Button] + [SquareButton]\nW1\nSegure [L2Button] e pressione [SquareButton]\npara disparar uma rajada de vento no inimigo.
+742		1	Wind Blast (Air)\n[L2Button] + [SquareButton]\nW1\nWhile airborne, hold [L2Button], and then press [SquareButton]\nto fire a gust of wind at your enemy.	Rajada de Vento (Ar)\n[L2Button] + [SquareButton]\nW1\nNo ar, segure [L2Button] e pressione [SquareButton]\npara disparar uma rajada de vento no inimigo.
+743		1	Lethal Vortex\n[L2Button] + [TriangleButton]\nW2\nHold [L2Button], and then press [TriangleButton]\nto release a whirlwind\nthat launches enemies into the air.	Vórtice Letal\n[L2Button] + [TriangleButton]\nW2\nSegure [L2Button] e pressione [TriangleButton]\npara liberar um redemoinho\nque lança inimigos no ar.
+744		1	Wind Blast (Charged)\n[L2Button] + Hold [SquareButton]\nW3\nWhile holding [L2Button], hold [SquareButton] and then release\nto fire multiple homing wind blasts.	Rajada de Vento (Carregada)\n[L2Button] + Segure [SquareButton]\nW3\nSegurando [L2Button], segure [SquareButton] e solte\npara disparar várias rajadas teleguiadas.
+745		1	Titan Storm\n[L2Button] + [CircleButton]\nW3\nHold [L2Button], and then press [CircleButton]\nto command a raging tempest\nwith a large area of damage.	Tempestade Titânica\n[L2Button] + [CircleButton]\nW3\nSegure [L2Button] e pressione [CircleButton]\npara comandar uma tempestade feroz\ncom grande área de dano.
+746		1	[*1] [IconElectric] CRONOS' RAGE\n[*1]\nT1H\nThe wrath of the Great Titan Lord\nflows through you.	[*1] [IconElectric] IRA DE CRONOS\n[*1]\nT1H\nA ira do Grande Senhor dos Titãs\nflui através de você.
+747		1	Cronos' Rage\n[L2Button]\nT1\nPress [L2Button] to create an\norb of lightning that will target multiple enemies.\nUp to three orbs can be placed.	Ira de Cronos\n[L2Button]\nT1\nPressione [L2Button] para criar um orbe\nde raios que atinge vários inimigos.\nAté três orbes podem ser colocados.
+748		1	Cronos' Rage (Air)\n[L2Button]\nT1\nWhile airborne, press [L2Button] to create an\norb of lightning that will target multiple enemies.\nUp to three orbs can be placed.	Ira de Cronos (Ar)\n[L2Button]\nT1\nNo ar, pressione [L2Button] para criar um orbe\nde raios que atinge vários inimigos.\nAté três orbes podem ser colocados.
+749		1	[*1] [IconMedusa] HEAD OF EURYALE\n[*1]\nM1H\nThis vile creature's gaze\nturns enemies to stone.	[*1] [IconMedusa] CABEÇA DE EURÍALE\n[*1]\nM1H\nO olhar desta criatura vil\ntransforma inimigos em pedra.
+750		1	Gorgon Stare\n[L2Button] + [SquareButton]\nM1\nHold [L2Button] and then hold [SquareButton]\nuntil the enemy in your sight\nturns to stone.	Olhar da Górgona\n[L2Button] + [SquareButton]\nM1\nSegure [L2Button] e depois segure [SquareButton]\naté que o inimigo em sua mira\nse transforme em pedra.
+751		1	Gorgon Stare (Air)\n[L2Button] + [SquareButton]\nM1\nWhile airborne, hold [L2Button] and then hold [SquareButton]\nUntil the enemy in your sight\nturns to stone.	Olhar da Górgona (Ar)\n[L2Button] + [SquareButton]\nM1\nNo ar, segure [L2Button] e depois segure [SquareButton]\naté que o inimigo em sua mira\nse transforme em pedra.
+752		1	Gorgon Flash\n[L2Button] + [TriangleButton]\nM2\nHold [L2Button] and then press [TriangleButton]\nto turn enemies to stone\nwith a single glance.	Clarão da Górgona\n[L2Button] + [TriangleButton]\nM2\nSegure [L2Button] e pressione [TriangleButton]\npara transformar inimigos em pedra\ncom um único relance.
+753		1	Gorgon Flash (Air)\n[L2Button] + [TriangleButton]\nM2\nWhile airborne, hold [L2Button] and then press [TriangleButton]\nto turn enemies to stone\nwith a single glance.	Clarão da Górgona (Ar)\n[L2Button] + [TriangleButton]\nM2\nNo ar, segure [L2Button] e pressione [TriangleButton]\npara transformar inimigos em pedra\ncom um único relance.
+754		1	Gorgon Blast\n[L2Button] + [CircleButton]\nM3\nHold [L2Button] and then press [CircleButton]\nto let loose a surge of Euryale's magic\nthat can stone multiple enemies.	Explosão da Górgona\n[L2Button] + [CircleButton]\nM3\nSegure [L2Button] e pressione [CircleButton]\npara liberar uma onda da magia de Euríale\nque pode petrificar vários inimigos.
+755		1	Gorgon Blast (Air)\n[L2Button] + [CircleButton]\nM3\nWhile airborne, hold [L2Button] and then press [CircleButton]\nto let loose a surge of Euryale's magic\nthat can stone multiple enemies.	Explosão da Górgona (Ar)\n[L2Button] + [CircleButton]\nM3\nNo ar, segure [L2Button] e pressione [CircleButton]\npara liberar uma onda da magia de Euríale\nque pode petrificar vários inimigos.
+756		1	Gorgon Rage\n[L2Button] + Hold [CircleButton]\nM3\nWhile holding [L2Button], hold [CircleButton] and then release\nto turn all surrounding enemies into stone.	Ira da Górgona\n[L2Button] + Segure [CircleButton]\nM3\nSegurando [L2Button], segure [CircleButton] e solte\npara petrificar todos os inimigos ao redor.
+757		1	[*1] [IconEarth] ATLAS QUAKE\n[*1]\nE1H\nA gift from the mighty Atlas,\nthe power of earth is at your call\nto destroy your enemies.	[*1] [IconEarth] TERREMOTO DE ATLAS\n[*1]\nE1H\nUma dádiva do poderoso Atlas,\no poder da terra atende ao seu chamado\npara destruir seus inimigos.
+758		1	Trembling Earth\n[L2Button]\nE1\nSlam the ground with your fists,\nsending debris flying into enemies\nand doing damage in a wide radius.	Terra Trêmula\n[L2Button]\nE1\nGolpeie o chão com seus punhos,\narremessando destroços nos inimigos\ne causando dano em uma ampla área.
+759		1	Trembling Earth (Air)\n[L2Button]\nE1\nSlam into the ground from the air,\ncreating debris and\ndoing damage in a wide radius.	Terra Trêmula (Ar)\n[L2Button]\nE1\nGolpeie o chão a partir do ar,\ncriando destroços e causando\ndano em uma ampla área.
+760		1	Destructive Earth\n[L2Button], tap [CircleButton]\nE3\nPress [L2Button] to cause an earthquake,\nthen rapidly tap [CircleButton] to create\nmore debris and do more damage.	Terra Destrutiva\n[L2Button], toque [CircleButton]\nE3\nPressione [L2Button] para causar um terremoto,\ndepois toque [CircleButton] rapidamente para criar\nmais destroços e causar mais dano.
+761		1	Destructive Earth (Air)\n[L2Button], tap [CircleButton]\nE3\nWhile Airborne, press [L2Button] to cause an earthquake,\nthen rapidly tap [CircleButton] to create\nmore debris and do more damage.	Terra Destrutiva (Ar)\n[L2Button], toque [CircleButton]\nE3\nNo ar, pressione [L2Button] para causar um terremoto,\ndepois toque [CircleButton] rapidamente para criar\nmais destroços e causar mais dano.
+762		1	RELICS\n[*1]\nS\nMythical items to help you\non your journey to the Sisters of Fate.	RELÍQUIAS\n[*1]\nS\nItens míticos para ajudá-lo\nem sua jornada até as Irmãs do Destino.
+763		1	[*1] [IconTrident] POSEIDON'S TRIDENT\n[*1]\nP1H\nThis symbol of Poseidon's power\nallows you to breathe underwater.	[*1] [IconTrident] TRIDENTE DE POSEIDON\n[*1]\nP1H\nEste símbolo do poder de Poseidon\npermite respirar debaixo d'água.
+764		1	Swim Up\n[TriangleButton] or [XButton]\nP1\nTo swim up hold [TriangleButton]\nor hold [XButton].	Nadar Para Cima\n[TriangleButton] ou [XButton]\nP1\nPara nadar para cima, segure [TriangleButton]\nou segure [XButton].
+765		1	Swim Down\n[SquareButton]\nP1\nTo swim down hold [SquareButton].	Nadar Para Baixo\n[SquareButton]\nP1\nPara nadar para baixo, segure [SquareButton].
+766		1	Swim Dash\nHold [R1Button]\nP1\nHold and then release [R1Button]\nto dash forward underwater and\ndestroy objects blocking your path.	Impulso Submerso\nSegure [R1Button]\nP1\nSegure e solte [R1Button] para avançar\nrapidamente sob a água e destruir\nobjetos bloqueando seu caminho.
+767		1	[*1] [IconHelmet] RAGE OF THE TITANS\n[*1]\nR1H\nLet the Rage of the Titans\nguide your blades!	[*1] [IconHelmet] IRA DOS TITÃS\n[*1]\nR1H\nDeixe a Ira dos Titãs\nguiar suas lâminas!
+768		1	Titan's Rage Activate\n[L3] + [R3]\nR1\nPress [L3] and [R3] simultaneously\nto call forth\nthe Rage of the Titans.	Ativar Ira dos Titãs\n[L3] + [R3]\nR1\nPressione [L3] e [R3] simultaneamente\npara invocar\na Ira dos Titãs.
+769		1	Prometheus' Flare\n[L1Button]\nR1\nPress [L1Button] to unleash a fiery burst\nthat will knock back nearby enemies.	Clarão de Prometeu\n[L1Button]\nR1\nPressione [L1Button] para liberar uma explosão\nde fogo que afasta inimigos próximos.
+770		1	Prometheus' Torment\n[SquareButton], Hold [SquareButton]\nB4\nPress [SquareButton] and continue holding\nto perform a continuous blazing radial attack.	Tormento de Prometeu\n[SquareButton], Segure [SquareButton]\nB4\nPressione [SquareButton] e continue segurando\npara um ataque radial flamejante contínuo.
+771		1	Prometheus' Inferno\nHold [L1Button]\nB5\nWhen the combo meter is 25 or greater,\nhold [L1Button] to release a fiery torrent of pain\nthat will damage surrounding enemies.	Inferno de Prometeu\nSegure [L1Button]\nB5\nQuando o medidor de combo for 25 ou mais,\nsegure [L1Button] para liberar uma torrente de fogo\nque fere todos os inimigos ao redor.
+772		1	[*1] [IconAmuletFates] AMULET OF THE FATES\n[*1]\nA1H\nUse the power of time to\nseek your revenge.	[*1] [IconAmuletFates] AMULETO DOS DESTINOS\n[*1]\nA1H\nUse o poder do tempo para\nbuscar sua vingança.
+773		1	Amulet Activate\n[L1Button] + [R1Button]\nA1\nHold [L1Button] then press [R1Button] to temporarily slow time\nwhen near an active Statue of the Fates.\nCannot be activated while Rage of the Titans is on.	Ativar Amuleto\n[L1Button] + [R1Button]\nA1\nSegure [L1Button] e pressione [R1Button] para desacelerar o tempo\nperto de uma Estátua das Irmãs do Destino ativa.\nNão pode ser ativado durante a Ira dos Titãs.
+774		1	[*1] [IconGoldenFleece] GOLDEN FLEECE\n[*1]\nG1H\nAllows you to reflect enemies'\nattacks, projectiles, and beams.	[*1] [IconGoldenFleece] VELOCINO DE OURO\n[*1]\nG1H\nPermite refletir ataques,\nprojéteis e feixes inimigos.
+775		1	Argo's Return\n[L1Button]\nG1\nPress [L1Button] before being hit\nto reflect an attack, projectile, or beam.	Retorno de Argo\n[L1Button]\nG1\nPressione [L1Button] antes de ser atingido\npara refletir um ataque, projétil ou feixe.
+776		1	Argo's Revenge\n[L1Button], [SquareButton]\nG1\nAfter a successful parry, press [SquareButton]\nto do a powerful counterattack damaging\nall nearby enemies.	Vingança de Argo\n[L1Button], [SquareButton]\nG1\nApós aparar com sucesso, pressione [SquareButton]\npara um contra-ataque poderoso que fere\ntodos os inimigos próximos.
+777		1	[*1] [IconIcarus] ICARUS WINGS\n[*1]\nI1H\nWings torn from Icarus,\nthey grant you brief flight.	[*1] [IconIcarus] ASAS DE ÍCARO\n[*1]\nI1H\nAsas arrancadas de Ícaro,\nelas concedem voo breve.
+778		1	Icarus Glide (Air)\nHold [XButton]\nI1\nWhile in the air, press [XButton] and continue holding\nto glide for a short amount of time.	Planar de Ícaro (Ar)\nSegure [XButton]\nI1\nNo ar, pressione [XButton] e continue segurando\npara planar por um curto período.
+779		1	Icarus Ascension\n[L1Button] + [XButton]\nI1\nUse your wings to\nlaunch nearby enemies\nand jump into the air.	Ascensão de Ícaro\n[L1Button] + [XButton]\nI1\nUse suas asas para\nlançar inimigos próximos\ne saltar no ar.
+780		1	Icarus Strike (Air)\n[L1Button] + [XButton]\nI1\nWhile airborne, perform a quick\nsingle strike with your wings.	Golpe de Ícaro (Ar)\n[L1Button] + [XButton]\nI1\nNo ar, desfira um golpe\nrápido com suas asas.
+799		1	[*1] [IconQuestionMark]      ? ? ? ? ? ?\nLocked\n[*2]  -  new\n[TriangleButton] = Back\n[XButton] = Close group\n[XButton] = Open group	[*1] [IconQuestionMark]      ? ? ? ? ? ?\nBloqueado\n[*2]  -  novo\n[TriangleButton] = Voltar\n[XButton] = Fechar grupo\n[XButton] = Abrir grupo
+801		1	Rhodes\n0	Rodes\n0
+802		1	The Skies over Greece\n0	Os Céus da Grécia\n0
+803		1	Lair of the Titan\n0	Covil do Titã\n0
+804		1	Typhon's Cavern\n0	Caverna de Tifão\n0
+805		1	The Edge of the World\n0	Os Confins do Mundo\n0
+806		1	The Temple of Lahkesis\n0	O Templo de Láquesis\n0
+807		1	The Steeds of Time\n0	Os Corcéis do Tempo\n0
+808		1	The Hall of Lahkesis\n0	O Salão de Láquesis\n0
+809		1	Destiny's Atrium\n0	Átrio do Destino\n0
+810		1	The Bog of the Forgotten\n0	O Pântano dos Esquecidos\n0
+811		1	The Temple of Euryale\n0	O Templo de Euríale\n0
+812		1	The Ruins of the Forgotten\n0	As Ruínas dos Esquecidos\n0
+813		1	The Hall of Atropos\n0	O Salão de Átropos\n0
+814		1	Crossing of the Lowlands\n0	Travessia das Terras Baixas\n0
+815		1	Destiny's Grapple Bridge\n0	Ponte de Gancho do Destino\n0
+816		1	The Great Chasm\n0	O Grande Abismo\n0
+817		1	Atlas\n0	Atlas\n0
+818		1	The Palace of the Fates\n0	O Palácio das Irmãs do Destino\n0
+819		1	Auditorium of Lahkesis\n0	Auditório de Láquesis\n0
+820		1	The Garden of the Gods\n0	O Jardim dos Deuses\n0
+821		1	Auditorium of Atropos\n0	Auditório de Átropos\n0
+822		1	The Phoenix Chamber\n0	A Câmara da Fênix\n0
+823		1	The Temple of the Fates\n0	O Templo das Irmãs do Destino\n0
+824		1	The Throne of Lahkesis\n0	O Trono de Láquesis\n0
+825		1	The Temple of the Oracle\n0	O Templo do Oráculo\n0
+826		1	The Loom Chamber\n0	A Câmara do Tear\n0
+827		1	The Summit of Sacrifice\n0	O Cume do Sacrifício\n0
+828		1	Bonus Achieved\n0	Bônus Alcançado\n0
+829		1	Bonus Failed\n0	Bônus Falhou\n0
+898		1	The Road to E3 . . .\nAAP\nOn the Road Again.\nPress [XButton] to play.\n[*1]\n[*1]\n[*1]\n[*1]\nBonusRoadtoE3	A Estrada para a E3 . . .\nAAP\nNa Estrada Novamente.\nPressione [XButton] para reproduzir.\n[*1]\n[*1]\n[*1]\n[*1]\nBonusRoadtoE3
+899		1	Credits\nAAP\nWatch the Credits Movie.\nPress [XButton] to play.\n[*1]\n[*1]\n[*1]\n[*1]\nBonusCredits	Créditos\nAAP\nAssista ao Vídeo de Créditos.\nPressione [XButton] para reproduzir.\n[*1]\n[*1]\n[*1]\n[*1]\nBonusCredits
+900		1	Challenge of the Titans\nG0C\n7 Rooms, 7 Challenges.\nWill you survive them all?\nPress [XButton] to play.\n7 Rooms, 7 Challenges.\nWill you survive them all?\nBeat the game to unlock.	Desafio dos Titãs\nG0C\n7 Salas, 7 Desafios.\nVocê sobreviverá a todos?\nPressione [XButton] para jogar.\n7 Salas, 7 Desafios.\nVocê sobreviverá a todos?\nZere o jogo para desbloquear.
+901		1	Arena of the Fates\nC3F\nControl your own destiny\nand wage combat on your own terms . . .\nPress [XButton] to play.\nControl your own destiny\nand wage combat on your own terms . . .\nReceive Titan Ranking in Challenge Mode to unlock.	Arena dos Destinos\nC3F\nControle seu próprio destino\ne trave batalhas nos seus termos . . .\nPressione [XButton] para jogar.\nControle seu próprio destino\ne trave batalhas nos seus termos . . .\nObtenha nota Titã no Modo Desafio para liberar.
+902		1	Titan Mode\nG0\nThe ultimate God of War® II experience.\nAdvanced players only.\nSelect from New Game menu.\nThe ultimate God of War® II experience.\nAdvanced players only.\nBeat the game to unlock.	Modo Titã\nG0\nA experiência definitiva de God of War® II.\nApenas para jogadores avançados.\nSelecione no menu Novo Jogo.\nA experiência definitiva de God of War® II.\nApenas para jogadores avançados.\nZere o jogo para desbloquear.
+903		1	Urns of Power\nG0\nDuring Bonus Play, you can use\nthe Urns in your Possession.\nSelect from the Status menu.\nCollect precious Urns\nand wield ultimate Power.\nBeat the game to unlock.	Urnas de Poder\nG0\nDurante o Jogo Bônus, você pode usar\nas Urnas em sua posse.\nSelecione no menu Status.\nColete Urnas preciosas\ne empunhe o Poder supremo.\nZere o jogo para desbloquear.
+904		1	Bonus Costume 1\nG0\nKratos plus a Fish Costume\nequals the Cod of War!\nSelect at start of Bonus Play.\nKratos' life has always been\nan upstream battle . . .\nBeat the game to unlock.	Traje Bônus 1\nG0\nKratos mais uma Fantasia de Peixe\né igual ao Bacalhau da Guerra!\nSelecione no início do Jogo Bônus.\nA vida de Kratos sempre foi\nremar contra a maré . . .\nZere o jogo para desbloquear.
+905		1	Bonus Costume 2\nG0\nWear Armor forged from\nthe Scales of the Deadly Hydra.\nSelect at start of Bonus Play.\nI always wondered what\nthey did with the body . . .\nBeat the game to unlock.	Traje Bônus 2\nG0\nVista uma Armadura forjada com\nas Escamas da Hidra Mortal.\nSelecione no início do Jogo Bônus.\nSempre me perguntei o que\nfizeram com o corpo . . .\nZere o jogo para desbloquear.
+906		1	Bonus Costume 3\nG2\nEmbark on your Dark Odyssey\nwith a warrior suited to the task.\nSelect at start of Bonus Play.\nThe path to revenge\nis a dark one . . .\nBeat the Game in God Mode to unlock.	Traje Bônus 3\nG2\nEmbarque em sua Odisseia Sombria\ncom um guerreiro à altura.\nSelecione no início do Jogo Bônus.\nO caminho da vingança\né sombrio . . .\nZere o jogo no Modo Deus para desbloquear.
+907		1	Bonus Costume 4\nG3\nPlay the game as\nthe noble Goddess Athena.\nSelect at start of Bonus Play.\nWhy be a God of War,\nwhen you could be a goddess?\nBeat the Game in Titan Mode to unlock.	Traje Bônus 4\nG3\nJogue como a nobre\nDeusa Atena.\nSelecione no início do Jogo Bônus.\nPor que ser um Deus da Guerra,\nquando você pode ser uma deusa?\nZere o jogo no Modo Titã para desbloquear.
+908		1	Bonus Costume 5\nG3\nNow you can have the strength\nand the looks of Hercules.\nSelect at start of Bonus Play.\nThe Classics\nnever go out of style . . .\nBeat the Game in Titan Mode to unlock.	Traje Bônus 5\nG3\nAgora você pode ter a força\ne a aparência de Hércules.\nSelecione no início do Jogo Bônus.\nOs Clássicos\nnunca saem de moda . . .\nZere o jogo no Modo Titã para desbloquear.
+909		1	Bonus Costume 6\nCE\nGeneral Kratos returns from the past,\nand is at your command.\nSelect at start of Bonus Play.\nThe only thing that haunts\na ghost is his past . . .\nCollect 20 Cyclops Eyes to unlock.	Traje Bônus 6\nCE\nO General Kratos retorna do passado\ne está sob seu comando.\nSelecione no início do Jogo Bônus.\nA única coisa que assombra\num fantasma é seu passado . . .\nColete 20 Olhos de Ciclope para desbloquear.
+910		1	Bonus Costume 7\nC2\nWear Armor of the God of War\nto inspire fear in your enemies.\nSelect at start of Bonus Play.\nYou worked so hard to get it the first time,\nIt would be a shame to let it go to waste.\nReceive God Ranking in Challenge Mode to unlock.	Traje Bônus 7\nC2\nVista a Armadura do Deus da Guerra\npara inspirar medo nos inimigos.\nSelecione no início do Jogo Bônus.\nVocê lutou tanto para consegui-la da primeira vez,\nseria uma pena deixá-la se perder.\nObtenha nota Deus no Modo Desafio para liberar.
+911		1	In-Game Movies - High-Resolution\nG0P\nWatch All the High-Resolution Movies.\nPress [XButton] to play.\n[XButton] skips, [TriangleButton] ends.\nWatch All the High Resolution Movies.\nBeat the game to unlock.\n[*1]\nDeathKratos\nIsleKickDoor\nBKArenaFight\nAtlasTitanWar\nDeathAthena\nEndMovie	Cenas do Jogo - Alta Resolução\nG0P\nAssista a todas as Cenas em Alta Resolução.\nPressione [XButton] para reproduzir.\n[XButton] pula, [TriangleButton] encerra.\nAssista a todas as Cenas em Alta Resolução.\nZere o jogo para desbloquear.\n[*1]\nDeathKratos\nIsleKickDoor\nBKArenaFight\nAtlasTitanWar\nDeathAthena\nEndMovie
+912		1	In-Game Movies - Story Format\nG0P\nWatch the In-Game Movies in order.\nPress [XButton] to play.\n[XButton] skips, [TriangleButton] ends.\nWatch the In-Game Movies in order.\nBeat the game to unlock.\n[*1]\nIntroHUD\nColossusEye\nColossusHand\nBladeOffer\nDeathColossus\nZeusIntoEagle\nDeathKratos\nIntroPegasus\nIntroPrometheus\nItemTitanRage\nPegaRevealIsle\nIsleKickDoor\nIntroTheseus\nItemLightning\nIsleHorsePull\nIsleLahkesisStatue\nDock1EyeExplode\nBKDragIntro\nBKArenaFight\nBog20TempleSlide\nIntroPerseus\nDock2EyeExplode\nIntroIcarus\nDeathIcarus\nAtlasHand\nAtlasTitanWar\nItemEarthquake\nTranslator1Death\nTranslator2Death\nSummonLavaGeyser\nSeparatePhoenix\nDeathLastSpartan\nGaiaPepTalk\nDeathKraken\nPhoenixFlight\nIntroLahkesis\nIntroAtropos\nMirrorDestroy\nMirrorProtect\nRhodesReturn\nDeathAthena\nEndMovie	Cenas do Jogo - Modo História\nG0P\nAssista às Cenas do Jogo em ordem.\nPressione [XButton] para reproduzir.\n[XButton] pula, [TriangleButton] encerra.\nAssista às Cenas do Jogo em ordem.\nZere o jogo para desbloquear.\n[*1]\nIntroHUD\nColossusEye\nColossusHand\nBladeOffer\nDeathColossus\nZeusIntoEagle\nDeathKratos\nIntroPegasus\nIntroPrometheus\nItemTitanRage\nPegaRevealIsle\nIsleKickDoor\nIntroTheseus\nItemLightning\nIsleHorsePull\nIsleLahkesisStatue\nDock1EyeExplode\nBKDragIntro\nBKArenaFight\nBog20TempleSlide\nIntroPerseus\nDock2EyeExplode\nIntroIcarus\nDeathIcarus\nAtlasHand\nAtlasTitanWar\nItemEarthquake\nTranslator1Death\nTranslator2Death\nSummonLavaGeyser\nSeparatePhoenix\nDeathLastSpartan\nGaiaPepTalk\nDeathKraken\nPhoenixFlight\nIntroLahkesis\nIntroAtropos\nMirrorDestroy\nMirrorProtect\nRhodesReturn\nDeathAthena\nEndMovie
+913		1	Credits\nAAP\nWatch the Credits Movie.\nPress [XButton] to play.\n[*1]\n[*1]\n[*1]\n[*1]\nBonusCredits	Créditos\nAAP\nAssista ao Vídeo de Créditos.\nPressione [XButton] para reproduzir.\n[*1]\n[*1]\n[*1]\n[*1]\nBonusCredits
+1025	T	1	Press the [CircleButton] to dismount the Rider.	Pressione [CircleButton] para derrubar o Cavaleiro.
+1026		1	Press [XButton] to climb up onto the ledge.\nPress [CircleButton] to drop down to a ledge hang.	Pressione [XButton] para subir na beirada.\nPressione [CircleButton] para se pendurar na beirada.
+1101		1	[*1]Urn of Gaia\nActivate during Bonus Play\nto receive a special ability.	[*1]Urna de Gaia\nAtive durante o Jogo Bônus\npara receber uma habilidade especial.
+1102		1	[*1]Urn of the Gorgons\nActivate during Bonus Play\nto receive a special ability.	[*1]Urna das Górgonas\nAtive durante o Jogo Bônus\npara receber uma habilidade especial.
+1103		1	[*1]Urn of Olympus\nActivate during Bonus Play\nto receive a special ability.	[*1]Urna do Olimpo\nAtive durante o Jogo Bônus\npara receber uma habilidade especial.
+1104		1	[*1]Urn of Prometheus\nActivate during Bonus Play\nto receive a special ability.	[*1]Urna de Prometeu\nAtive durante o Jogo Bônus\npara receber uma habilidade especial.
+1111		1	[*1]Urn of Gaia\nActivate the Urn's special ability\nin the Status menu.	[*1]Urna de Gaia\nAtive a habilidade especial da Urna\nno menu Status.
+1112		1	[*1]Urn of the Gorgons\nActivate the Urn's special ability\nin the Status menu.	[*1]Urna das Górgonas\nAtive a habilidade especial da Urna\nno menu Status.
+1113		1	[*1]Urn of Olympus\nActivate the Urn's special ability\nin the Status menu.	[*1]Urna do Olimpo\nAtive a habilidade especial da Urna\nno menu Status.
+1114		1	[*1]Urn of Prometheus\nActivate the Urn's special ability\nin the Status menu.	[*1]Urna de Prometeu\nAtive a habilidade especial da Urna\nno menu Status.
+1500		1	Wild Boar\nBoar00	Javali Selvagem\nBoar00
+1501		1	Rabid Hound\nRabdog00	Cão Raivoso\nRabdog00
+1502		1	Cerberus Seed\nCerpup00	Filhote de Cérbero\nCerpup00
+1503		1	Harpy\nHarpy00	Harpia\nHarpy00
+1504		1	Hades Harpy\nHarpy20	Harpia de Hades\nHarpy20
+1505		1	Cursed Harpy\nHarpy30	Harpia Amaldiçoada\nHarpy30
+1506		1	Nymph\nBug10	Ninfa\nBug10
+1507		1	Hades Nymph\nBug20	Ninfa de Hades\nBug20
+1508		1	Greek Woman\nGreekf00	Mulher Grega\nGreekf00
+1509		1	Greek Citizen\nGreekm00	Cidadão Grego\nGreekm00
+1510		1	Cursed Remains\nBones00	Restos Amaldiçoados\nBones00
+1511		1	Rhodes Archer\nrharch00	Arqueiro de Rodes\nrharch00
+1512		1	Undead Archer\nArcher00	Arqueiro Morto-Vivo\nArcher00
+1513		1	Cursed Archer\nArcher10	Arqueiro Amaldiçoado\nArcher10
+1514		1	Rhodes Soldier\nrhsold00	Soldado de Rodes\nrhsold00
+1515		1	Barbarian Mercenary\nbkarmy00	Mercenário Bárbaro\nbkarmy00
+1516		1	Beast Lord\ntrain00	Senhor das Feras\ntrain00
+1517		1	Undead Legionnaire\nSkelly00	Legionário Morto-Vivo\nSkelly00
+1518		1	Cursed Legionnaire\nSkelly10	Legionário Amaldiçoado\nSkelly10
+1519		1	Wraith of Athens\nWraith00	Espectro de Atenas\nWraith00
+1520		1	Wraith of Asphodel\nWraith10	Espectro de Asfódelo\nWraith10
+1521		1	Hades Fiend\nOrderp00	Demônio de Hades\nOrderp00
+1522		1	Fates Sentry\nOrders00	Sentinela do Destino\nOrders00
+1523		1	Fates Guardian\nOrders10	Guardião do Destino\nOrders10
+1524		1	Fates Juggernaut\nOrderl00\n2	Destruidor do Destino\nOrderl00\n2
+1525		1	Hades Juggernaut\nOrderl10\n2	Destruidor de Hades\nOrderl10\n2
+1526		1	Legionnaire Captain\nCaptan00\n2	Capitão Legionário\nCaptan00\n2
+1527		1	Hades Legionnaire\nCaptan10\n2	Legionário de Hades\nCaptan10\n2
+1528		1	Satyr\nSatyr00\n2	Sátiro\nSatyr00\n2
+1529		1	Satyr Champion\nSatyr10\n2	Sátiro Campeão\nSatyr10\n2
+1530		1	Siren\nSiren00\n2	Sereia\nSiren00\n2
+1531		1	Siren Widow\nSiren10\n2	Sereia Viúva\nSiren10\n2
+1532		1	Gorgon\nMedusa00\n2	Górgona\nMedusa00\n2
+1533		1	Gorgon Assassin\nMedusa10\n2	Górgona Assassina\nMedusa10\n2
+1534		1	Gorgon Queen\nMedusa20\n2	Rainha Górgona\nMedusa20\n2
+1535		1	Minotaur Grunt\nMintar00\n2	Minotauro Soldado\nMintar00\n2
+1536		1	Hades Minotaur\nMintar30\n2	Minotauro de Hades\nMintar30\n2
+1537		1	Erebus Minotaur\nMintar40\n2	Minotauro do Érebo\nMintar40\n2
+1538		1	High Priest of the Fates\npriest10\n1	Sumo Sacerdote do Destino\npriest10\n1
+1539		1	Cyclops Brute\nCyclop00\n1	Ciclope Brutamontes\nCyclop00\n1
+1540		1	Cyclops Tyrant\nCyclop01\n1	Ciclope Tirano\nCyclop01\n1
+1541		1	Cyclops Berserker\nCyclop30\n1	Ciclope Furioso\nCyclop30\n1
+1542		1	Cerberus\nCerbus10\n1	Cérbero\nCerbus10\n1
+1543		1	Cerberus Breeder\nCerbus00\n1	Cérbero Criador\nCerbus00\n1
+1544		1	Titan Minotaur\nrock10\n1	Minotauro Titã\nrock10\n1
+3900		1	2750	2750
+3901		1	5250	5250
+3902		1	9500	9500
+3903		1	13500	13500
+3910		1	1650	1650
+3911		1	3500	3500
+3920		1	2500	2500
+3921		1	12500	12500
+3930		1	3350	3350
+3931		1	15000	15000
+3940		1	4500	4500
+3941		1	10000	10000
+3950		1	4000	4000
+3951		1	8000	8000
+3960		1	3750	3750
+3961		1	12500	12500
+3970		1	4500	4500
+3971		1	17500	17500
+3980		1	9000	9000
+3981		1	25000	25000
+4000		1	[XButton] = Continue\n[XButton] = Select\n[TriangleButton] = Cancel\n[TriangleButton] = Back\n[XButton] = Power Up\n[XButton]\n[CircleButton] = Change Weapon\nBack =  [TriangleButton]	[XButton] = Continuar\n[XButton] = OK\n[TriangleButton] = Cancelar\n[TriangleButton] = Voltar\n[XButton] = Melhorar\n[XButton]\n[CircleButton] = Trocar Arma\nVoltar =  [TriangleButton]
+4001		1	On	Sim
+4002		1	Off	Não
+4003		1	Yes	Sim
+4004		1	No	Não
+4005		1	Pause	Pausa
+4006		1	Options	Opções
+4007		1	Moves	Golpes
+4008		1	Items	Itens
+4009		1	Power Up	Melhorar
+4010		1	Continue	Continuar
+4011		1	Restart from last checkpoint	Reiniciar do último ponto
+4012		1	Quit Game	Sair do Jogo
+4013		1	Return to Treasures	Voltar aos Tesouros
+4014		1	Return to Pause Menu	Voltar ao Menu de Pausa
+4015		1	Would you like to switch to Easy Mode?\n(Only combat will be affected by this change)	Deseja mudar para o Modo Fácil?\n(Apenas o combate será afetado)
+4016		1	Are you sure you want to Restart?\nAre you sure you want to Quit the Game?	Tem certeza de que deseja Reiniciar?\nTem certeza de que deseja Sair do Jogo?
+4017		1	Are you sure you want to\nreturn to Treasures?	Tem certeza de que deseja\nvoltar aos Tesouros?
+4018		1	YOU ARE DEAD	VOCÊ MORREU
+4019		1	YOU HAVE FAILED	VOCÊ FALHOU
+4020		1	Hits	Golpes
+4021		1	Loading . . .	Carregando . . .
+4022		1	LOCKED	Bloqueado
+4023		1	Restart Challenge	Reiniciar Desafio
+4024		1	Return to Arena Options	Voltar às Opções da Arena
+4025		1	Restart Combat Arena	Reiniciar Arena de Combate
+4026		1	Return to Challenge Select	Voltar à Seleção de Desafios
+4027		1	Are you sure you want to\nreturn to Challenge Select?	Tem certeza de que deseja\nvoltar à Seleção de Desafios?
+4028		1	Are you sure you want to\nreturn to Arena Options?	Tem certeza de que deseja\nvoltar às Opções da Arena?
+4029		1	Hold	Segure
+4030		1	Are you sure you want to\nswitch to Easy Mode?\n(Once you switch you cannot go back)	Tem certeza de que deseja\nmudar para o Modo Fácil?\n(Não será possível voltar atrás)
+4031		1	Acquired	Obtido
+4032		1	Air Kills:	Abates Aéreos:
+4033		1	Shattered:	Estilhaçados:
+4100		1	You have acquired a Gorgon Eye.	Você obteve um Olho de Górgona.
+4101		1	Collect [/:HealthShardsNeeded] more to increase\nyour overall health.	Colete mais [/:HealthShardsNeeded] para aumentar\nsua barra de vida.
+4102		1	You have acquired a Phoenix Feather.	Você obteve uma Pena de Fênix.
+4103		1	Collect [/:MagicShardsNeeded] more to increase\nyour overall magic.	Colete mais [/:MagicShardsNeeded] para aumentar\nsua barra de magia.
+4104		1	6 Gorgon Eyes acquired.	6 Olhos de Górgona obtidos.
+4105		1	Health Meter increase.	Barra de Vida aumentada.
+4106		1	Sacrifice accepted.	Sacrifício aceito.
+4107		1	6 Phoenix Feathers acquired.	6 Penas de Fênix obtidas.
+4108		1	Magic Meter increase.	Barra de Magia aumentada.
+4110		1	You have acquired a Cyclops Eye.	Você obteve um Olho de Ciclope.
+4111		1	Collect enough eyes to\nunlock a bonus Treasure.	Colete olhos suficientes para\ndesbloquear um Tesouro bônus.
+4150		1	Controller Display	Exibição do Controle
+4151		1	Sound Mode:	Modo de Som:
+4152		1	Mono	Mono
+4153		1	Stereo	Estéreo
+4154		1	Surround	Surround
+4155		1	SFX Volume	Vol. Efeitos
+4156		1	Music Volume	Vol. Música
+4157		1	Soften:	Suavizar:
+4158		1	Progressive Scan:	Varredura Progressiva:
+4159		1	Full Frame:	Tela Cheia:
+4160		1	Vibration:	Vibração:
+4161		1	Return to Main Menu	Voltar ao Menu Principal
+4162		1	Flight Controls:	Controles de Voo:
+4163		1	Normal	Normal
+4164		1	Inverted	Invertido
+4165		1	Hints/Tutorials:	Dicas/Tutoriais:
+4166		1	None\nHints Only\nTutorials Only\nBoth	Nenhum\nApenas Dicas\nApenas Tutoriais\nAmbos
+4200		1	Use Magic	Usar Magia
+4201		1	Block	Bloquear
+4202		1	Menus	Menus
+4203		1	Roll/Evade	Rolar/Esquivar
+4204		1	Heavy Attack	Ataque Pesado
+4205		1	Jump	Pular
+4206		1	Light Attack	Ataque Leve
+4207		1	Action/Interact	Ação/Interagir
+4208		1	Grab	Agarrar
+4209		1	Walk / Run	Andar / Correr
+4210		1	Use Sub-Weapon	Usar Sub-Arma
+4211		1	Activate\nRage of the Titans	Ativar\nIra dos Titãs
+4250		1	Progressive Scan Mode is active.	Modo Varredura Progressiva ativado.
+4251		1	WARNING.	AVISO.
+4252		1	If your television does not support\nProgressive Scan, your screen will go\ndark. Wait a few seconds and the Menu\nwill return.	Se sua TV não suportar Varredura\nProgressiva, a tela ficará escura.\nAguarde alguns segundos e o Menu\nretornará.
+4253		1	Do you wish to continue?	Deseja continuar?
+4254		1	Do you want to keep this setting?	Deseja manter esta configuração?
+4300		1	Gorgon Eyes	Olhos de Górgona
+4301		1	Phoenix Feathers	Penas de Fênix
+4302		1	Amulet of the Fates	Amuleto dos Destinos
+4303		1	Icarus' Wings	Asas de Ícaro
+4304		1	Golden Fleece	Velocino de Ouro
+4305		1	Warrior's Skull	Crânio do Guerreiro
+4306		1	Key of the Ram	Chave do Carneiro
+4307		1	Perseus' Shield	Escudo de Perseu
+4308		1	Poseidon's Trident	Tridente de Poseidon
+4309		1	Cyclops Eye	Olho de Ciclope
+4310		1	You need [/:HealthShardsNeeded] more\nto expand your\nHealth Bar 1 Level.	Você precisa de mais [/:HealthShardsNeeded]\npara expandir sua\nBarra de Vida em 1 Nível.
+4311		1	Find 6 Gorgon Eyes\nto expand your\nHealth Bar.	Encontre 6 Olhos de Górgona\npara expandir sua\nBarra de Vida.
+4312		1	You have collected\nall of the\nGorgon Eyes.	Você coletou\ntodos os\nOlhos de Górgona.
+4315		1	You need [/:MagicShardsNeeded] more\nto expand your\nMagic Bar 1 Level.	Você precisa de mais [/:MagicShardsNeeded]\npara expandir sua\nBarra de Magia em 1 Nível.
+4316		1	Find 6 Phoenix\nFeathers to expand\nyour Magic Bar.	Encontre 6 Penas de\nFênix para expandir\nsua Barra de Magia.
+4317		1	You have collected\nall of the\nPhoenix Feathers	Você coletou\ntodas as\nPenas de Fênix.
+4318		1	Poseidon's Trident\nallows you\nto Breathe underwater.\n[LB]\nSwim Up: Hold [TriangleButton] or [XButton]\nSwim Down: Hold [SquareButton]\nSwim Dash: Hold [R1Button]	O Tridente de Poseidon\npermite que você\nrespire debaixo d'água.\n[LB]\nSubir: Segure [TriangleButton] ou [XButton]\nDescer: Segure [SquareButton]\nImpulso: Segure [R1Button]
+4320		1	A Sacred Relic that\nallows you to\nTemporarily Slow Time.\n[LB]\nWhen in range of\nA Fates Statue\nHold [L1Button] then Press [R1Button].	Uma Relíquia Sagrada que\npermite desacelerar\no tempo brevemente.\n[LB]\nPerto de uma\nEstátua do Destino,\nsegure [L1Button] e aperte [R1Button].
+4321		1	[PS2_CyclopsEye_Count] / 20\nSlay the Cyclops\nAnd Collect the Eye\nto earn a bonus Treasure.	[PS2_CyclopsEye_Count] / 20\nAbata os Ciclopes\ne colete seus Olhos\npara ganhar um Tesouro bônus.
+4322		1	You've slain enough Cyclops.\nBonus Costume Unlocked.	Você abateu Ciclopes suficientes.\nTraje Bônus Desbloqueado.
+4325		1	Wings torn from Icarus.\nThey grant you the\nability to glide.\n[LB]\nWhile in the Air,\nPress and hold [XButton].	Asas arrancadas de Ícaro.\nElas concedem a você a\nhabilidade de planar.\n[LB]\nNo ar, pressione e\nsegure [XButton].
+4327		1	The Mythical Fleece allows\nyou to Reflect Attacks,\nProjectiles, and Beams.\n[LB]\nBefore being struck,\nPress [L1Button] to Parry.	O Velocino Mítico permite\nrefletir ataques,\nprojéteis e raios.\n[LB]\nAntes de ser atingido,\npressione [L1Button] para Aparar.
+4330		1	The Skull of a\nWarrior slain\nin battle.	O Crânio de um\nGuerreiro caído\nem batalha.
+4331		1	The Ram's Horn\nis an ancient symbol\nof great power.	O Chifre do Carneiro\né um símbolo antigo\nde grande poder.
+4332		1	The surface of this shield\nShines like a Mirror.	A superfície deste escudo\nbrilha como um espelho.
+4333		1	Urn of Power	Urna do Poder
+4334		1	[/:UrnStatus] / 6\nThese Urns hold\nuntold power.\n[LB]\nView your collected\nurns on the Status menu.	[/:UrnStatus] / 6\nEstas Urnas guardam\npoder incalculável.\n[LB]\nVeja suas urnas coletadas\nno menu de Status.
+4335		1	[/:UrnStatus] / 6\nYou've found all\nUrns of Power.\n[LB]\nActivate them during\nyour Bonus Play.	[/:UrnStatus] / 6\nVocê encontrou todas as\nUrnas do Poder.\n[LB]\nAtive-as durante seu\nJogo Bônus.
+4339		1	Item Locked	Item Bloqueado
+4341		1	Items on this screen\ndo not power up.	Itens nesta tela\nnão podem ser aprimorados.
+4450		1	Please insert a God of War® II disc.	Insira um disco de God of War® II.
+4451		1	Incorrect Disc.	Disco Incorreto.
+4452		1	Please re-insert to continue.	Reinsira para continuar.
+4453		1	The Disc has been removed.	O disco foi removido.
+4454		1	Unsupported controller	Controle não suportado
+4455		1	Please connect a controller.	Conecte um controle.
+4456		1	Please connect a controller\nto continue.	Conecte um controle\npara continuar.
+4457		1	The controller has been\ndisconnected.	O controle foi\ndesconectado.
+4500		1	MEMORY CARD\nSlot 1	MEMORY CARD\nSlot 1
+4501		1	MEMORY CARD\nSlot 2	MEMORY CARD\nSlot 2
+4502		1	Select a file to load.	Selecione um arquivo para carregar.
+4503		1	Select a save file.	Selecione um arquivo de salvamento.
+4504		1	Saving file.	Salvando arquivo.
+4505		1	Do not switch off the console.	Não desligue o console.
+4506		1	Create new God of War® II file?	Criar novo arquivo de God of War® II?
+4507		1	Overwrite God of War® II file?	Sobrescrever arquivo de God of War® II?
+4508		1	There is no save data.	Não há dados salvos.
+4509		1	Error loading file.	Erro ao carregar o arquivo.
+4510		1	Error saving file.	Erro ao salvar o arquivo.
+4511		1	Error formatting\nMEMORY CARD (PS2)\nin MEMORY CARD Slot [PS2_MemoryCard_CardSlot].	Erro ao formatar o\nMEMORY CARD (PS2)\nno Slot [PS2_MemoryCard_CardSlot] de MEMORY CARD.
+4512		1	Error reading save.	Erro ao ler o arquivo salvo.
+4513		1	Loading save.	Carregando jogo salvo.
+4514		1	Load God of War® II save?	Carregar jogo salvo de God of War® II?
+4515		1	Insufficient free space\nfor new save game file on\nMEMORY CARD (PS2)\nfound in MEMORY CARD Slot 1 and 2.	Espaço livre insuficiente\npara novo arquivo salvo no\nMEMORY CARD (PS2)\nnos Slots 1 e 2 de MEMORY CARD.
+4516		1	Formatting\nMEMORY CARD (PS2)\nin MEMORY CARD Slot [PS2_MemoryCard_CardSlot].	Formatando\nMEMORY CARD (PS2)\nno Slot [PS2_MemoryCard_CardSlot] de MEMORY CARD.
+4517		1	MEMORY CARD (PS2)\nin MEMORY CARD Slot [PS2_MemoryCard_CardSlot] is unformatted.	O MEMORY CARD (PS2)\nno Slot [PS2_MemoryCard_CardSlot] não está formatado.
+4518		1	No MEMORY CARD (PS2)\nfound in MEMORY CARD Slot 1 or 2.	Nenhum MEMORY CARD (PS2)\nencontrado nos Slots 1 ou 2.
+4519		1	MEMORY CARD (PS2\nfound in MEMORY CARD Slot [PS2_MemoryCard_CardSlot].	MEMORY CARD (PS2)\nencontrado no Slot [PS2_MemoryCard_CardSlot].
+4520		1	There is insufficient space for create save data.	Espaço insuficiente para criar dados salvos.
+4521		1	At least 525KB free space is required for\nGod of War® II Data.	São necessários pelo menos 525KB livres\npara dados de God of War® II.
+4522		1	Insufficient free space\nfor new save game file on\nMEMORY CARD (PS2)\nfound in MEMORY CARD Slot [PS2_MemoryCard_CardSlot].	Espaço livre insuficiente\npara novo arquivo salvo no\nMEMORY CARD (PS2)\nno Slot [PS2_MemoryCard_CardSlot] de MEMORY CARD.
+4523		1	Save Data contains unlocked Treasures but\nno Saved Games.	Os dados contêm Tesouros desbloqueados,\nmas nenhum Jogo Salvo.
+4524		1	Load Complete.	Carregamento Concluído.
+4525		1	Save Complete.	Salvamento Concluído.
+4526		1	Formatting Complete.	Formatação Concluída.
+4527		1	Do you want to format and create a save?	Deseja formatar e criar um salvamento?
+4528		1	Load unlocked Treasures?	Carregar Tesouros desbloqueados?
+4529		1	Do you want to start the game?	Deseja iniciar o jogo?
+4530		1	Would you like to save the game?	Deseja salvar o jogo?
+4531		1	Would you like to save your progress?	Deseja salvar seu progresso?
+4532		1	Zeus has given you the opportunity\nto save your progress.	Zeus concedeu a você a oportunidade\nde salvar seu progresso.
+4533		1	No MEMORY CARD (PS2)\nfound in MEMORY CARD Slot [PS2_MemoryCard_CardSlot].	Nenhum MEMORY CARD (PS2)\nencontrado no Slot [PS2_MemoryCard_CardSlot].
+4534		1	Save:	Jogo:
+4535		1	Gaia has given you the opportunity\nto save your progress.	Gaia concedeu a você a oportunidade\nde salvar seu progresso.
+4550		1	You have completed God of War® II\n[LB]\nTreasures have been unlocked.\nBlade of Olympus has been unlocked\nand is upgradeable in Bonus Play.\n[LB]\nRank: [PS2_PlayerGrade]	Você completou God of War® II\n[LB]\nTesouros foram desbloqueados.\nA Lâmina do Olimpo foi desbloqueada\ne pode ser aprimorada no Jogo Bônus.\n[LB]\nClassificação: [PS2_PlayerGrade]
+4552		1	You have completed God of War® II\nin God Mode.\nTreasures have been unlocked.\nBlade of Olympus has been unlocked\nand is upgradeable in Bonus Play.\n[LB]\nRank: [PS2_PlayerGrade]	Você completou God of War® II\nno Modo Deus.\nTesouros foram desbloqueados.\nA Lâmina do Olimpo foi desbloqueada\ne pode ser aprimorada no Jogo Bônus.\n[LB]\nClassificação: [PS2_PlayerGrade]
+4553		1	You have completed God of War® II\nin Titan Mode.\nTreasures have been unlocked.\nBlade of Olympus has been unlocked\nand is upgradeable in Bonus Play.\n[LB]\nRank: [PS2_PlayerGrade]	Você completou God of War® II\nno Modo Titã.\nTesouros foram desbloqueados.\nA Lâmina do Olimpo foi desbloqueada\ne pode ser aprimorada no Jogo Bônus.\n[LB]\nClassificação: [PS2_PlayerGrade]
+4556		1	Save your progress in the\nChallenge of the Titans?\n[LB]\nThis will save your highest\nchallenge scores and\nany treasures unlocked.	Salvar seu progresso no\nDesafio dos Titãs?\n[LB]\nIsso salvará suas maiores\npontuações nos desafios e\nquaisquer tesouros desbloqueados.
+4557		1	Save your progress made\nin the Arena of the Fates?\n[LB]\nThis will save orbs, upgrades\nand any treasures unlocked.	Salvar seu progresso feito\nna Arena dos Destinos?\n[LB]\nIsso salvará orbes, melhorias\ne quaisquer tesouros desbloqueados.
+4559		1	You've Collected 20\nCyclops' Eyes.\nBonus Costume unlocked.	Você coletou 20\nOlhos de Ciclope.\nTraje Bônus desbloqueado.
+4600		1	Status	Status
+4601		1	Total Playtime	Tempo Total de Jogo
+4602		1	Total Deaths	Total de Mortes
+4603		1	Total Saves	Total de Salvamentos
+4604		1	Max Combo	Combo Máximo
+4605		1	Red Orbs Collected	Orbes Vermelhos
+4606		1	Kills	Abates
+4607		1	Brutal Kills	Abates Brutais
+4608		1	Dismember Kills	Desmembramentos
+4609		1	Shatter Kills	Abates Estilhaçados
+4630		1	Urns of Power	Urnas do Poder
+4631		1	Urn of Gaia:	Urna de Gaia:
+4632		1	Urn of the Gorgons:	Urna das Górgonas:
+4633		1	Urn of Olympus:	Urna do Olimpo:
+4634		1	Urn of Prometheus:	Urna de Prometeu:
+4635		1	Urn of the Fates:	Urna dos Destinos:
+4636		1	Urn of Poseidon:	Urna de Poseidon:
+4640		1	Find this hidden Urn\nto unlock its power\nduring your\nBonus Play.	Encontre esta Urna\noculta para liberar\nseu poder durante\nseu Jogo Bônus.
+4641		1	Activate the\nUrn of Gaia\nduring a\nBonus Play\nfor a special ability.	Ative a\nUrna de Gaia\nem um Jogo Bônus\npara obter uma\nhabilidade especial.
+4642		1	Activate the\nUrn of Gaia for\n10x the red orbs.	Ative a\nUrna de Gaia para\n10x mais\nOrbes Vermelhos.
+4643		1	Find this hidden Urn\nto unlock its power\nduring your\nBonus Play.	Encontre esta Urna\noculta para liberar\nseu poder durante\nseu Jogo Bônus.
+4644		1	Activate the\nUrn of the Gorgons\nduring a\nBonus Play\nfor a special ability.	Ative a\nUrna das Górgonas\nem um Jogo Bônus\npara obter uma\nhabilidade especial.
+4645		1	Activate the\nUrn of the Gorgons\nto give your weapons\nthe ability to\nturn enemies to stone.	Ative a\nUrna das Górgonas\npara suas armas\ntransformarem\ninimigos em pedra.
+4646		1	Find this hidden Urn\nto unlock its power\nduring your\nBonus Play.	Encontre esta Urna\noculta para liberar\nseu poder durante\nseu Jogo Bônus.
+4647		1	Activate the\nUrn of Olympus\nduring a\nBonus Play\nfor a special ability.	Ative a\nUrna do Olimpo\nem um Jogo Bônus\npara obter uma\nhabilidade especial.
+4648		1	Activate the\nUrn of Olympus\nto grant\nyourself\ninfinite magic.	Ative a\nUrna do Olimpo\npara ter\nmagia infinita.
+4649		1	Find this hidden Urn\nto unlock its power\nduring your\nBonus Play.	Encontre esta Urna\noculta para liberar\nseu poder durante\nseu Jogo Bônus.
+4650		1	Activate the\nUrn of Prometheus\nduring a\nBonus Play\nfor a special ability.	Ative a\nUrna de Prometeu\nem um Jogo Bônus\npara obter uma\nhabilidade especial.
+4651		1	Activate the\nUrn of Prometheus\nto grant\nyourself infinite\nRage of the Titans.	Ative a\nUrna de Prometeu\npara ter\nIra dos Titãs infinita.
+4652		1	Find this hidden Urn\nto unlock its power\nduring your\nBonus Play.	Encontre esta Urna\noculta para liberar\nseu poder durante\nseu Jogo Bônus.
+4653		1	Activate the\nUrn of the Fates\nduring a\nBonus Play\nfor a special ability.	Ative a\nUrna dos Destinos\nem um Jogo Bônus\npara obter uma\nhabilidade especial.
+4654		1	Activate the\nUrn of the Fates\nto Extend your\nTime to perform\ncombos.	Ative a\nUrna dos Destinos\npara ter mais\ntempo para\nfazer combos.
+4655		1	Find this hidden Urn\nto unlock its power\nduring your\nBonus Play.	Encontre esta Urna\noculta para liberar\nseu poder durante\nseu Jogo Bônus.
+4656		1	Activate the\nUrn of Poseidon\nduring a\nBonus Play\nfor a special ability.	Ative a\nUrna de Poseidon\nem um Jogo Bônus\npara obter uma\nhabilidade especial.
+4657		1	Activate the\nUrn of Poseidon to\nuse Poseidon's Rage\nin place of\nCronos' Rage.	Ative a\nUrna de Poseidon\npara usar a\nIra de Poseidon no\nlugar da de Cronos.
+4700		1	Next Upgrade:	Próxima Melhoria:
+4701		1	You have not\nacquired this attack.	Você ainda não\nadquiriu este ataque.
+4702		1	MAX	MÁX
+4703		1	Level	Nível
+4704		1	Magic Locked	Magia Bloqueada
+4705		1	Athena's Blades	Lâminas de Atena
+4706		1	Poseidon's Rage	Ira de Poseidon
+4707		1	Blade of Olympus	Lâmina do Olimpo
+4708		1	Typhon's Bane	Ruína de Tifão
+4709		1	Cronos' Rage	Ira de Cronos
+4710		1	Barbarian Hammer	Martelo Bárbaro
+4711		1	Head of Euryale	Cabeça de Euríale
+4712		1	Spear of Destiny	Lança do Destino
+4713		1	Atlas Quake	Terremoto de Atlas
+4714		1	AT MAXIMUM	NO MÁXIMO
+4715		1	Empty	Vazio
+4716		1	You need [/:PausePowerUpOrbs][OrbIcon]orbs\nto power up item.	Você precisa de [/:PausePowerUpOrbs][OrbIcon]orbes\npara aprimorar o item.
+4717		1	Power Up Info:	Info. de Melhoria:
+4718		1	Press [XButton] to\ndrain Red Orbs\ninto your Blades and\nMagic.	Aperte [XButton] para\npassar Orbes\nVermelhos às suas\nLâminas e Magias.
+4719		1	Magic\nUnavailable	Magia\nIndisponível
+4731		1	Unlock\nIncreased Damage\nRampage of the Furies	Desbloqueia\nDano Aumentado\nFrenesi das Fúrias
+4732		1	Unlock\nNew Combo Moves\nCyclone of Chaos	Desbloqueia\nNovos Golpes de Combo\nCiclone do Caos
+4733		1	Unlock\nHyperion Charge\nPrometheus' Torment	Desbloqueia\nInvestida de Hipérion\nTormento de Prometeu
+4734		1	Unlock\nTartarus Rage\nPrometheus' Inferno	Desbloqueia\nIra do Tártaro\nInferno de Prometeu
+4735		1	Unlock\nMax damage	Desbloqueia\nDano Máximo
+4741		1	Unlock\nRapid Fire Wind Blast\nLethal Vortex	Desbloqueia\nRajada de Vento Rápida\nVórtice Letal
+4742		1	Unlock\nCharged Wind Blast\nTitan Storm	Desbloqueia\nRajada de Vento Carregada\nTempestade Titânica
+4751		0		
+4752		0		
+4761		1	Unlock\nTrembling Earth\nUpgrade	Desbloqueia\nMelhoria de Terra Trêmula
+4762		1	Unlock\nDestructive Earth	Desbloqueia\nTerra Destrutiva
+4771		1	Unlock\nGorgon Stare Upgrade\nGorgon Flash	Desbloqueia\nMelhoria do Olhar da Górgona\nClarão da Górgona
+4772		1	Unlock\nGorgon Blast\nGorgon Rage	Desbloqueia\nExplosão da Górgona\nIra da Górgona
+4781		1	Unlock\nIncreased Damage\nSoul Summon	Desbloqueia\nDano Aumentado\nInvocação de Almas
+4782		1	Unlock\nIncreased Damage\nLegion of Souls	Desbloqueia\nDano Aumentado\nLegião de Almas
+4791		1	Unlock\nIncreased Damage\nUnfortunate Remains	Desbloqueia\nDano Aumentado\nRestos Funestos
+4792		1	Unlock\nIncreased damage\nAltering Slash	Desbloqueia\nDano Aumentado\nCorte Alterador
+4801		1	Unlock\nIncreased damage\nDivine Sacrifice	Desbloqueia\nDano Aumentado\nSacrifício Divino
+4802		1	Unlock\nIncreased Damage\nAnger of the Gods	Desbloqueia\nDano Aumentado\nCólera dos Deuses
+4803		1	The Blade that ended\nthe Great Titan War	A Lâmina que encerrou\na Grande Guerra dos Titãs
+4811		1	Unlock\nCronos' Rage Upgrade\nStrike Additional enemies	Desbloqueia\nMelhoria de Ira de Cronos\nAtinge mais inimigos
+4812		1	Unlock\nCronos' Rage Upgrade\nStrike Additional enemies	Desbloqueia\nMelhoria de Ira de Cronos\nAtinge mais inimigos
+4850		1	[/:StaticTextLvl2] - New Moves:\n[/:StaticTextLvl3] - New Moves:\n[/:StaticTextLvl4] - New Moves:\n[/:StaticTextLvl5] - New Moves:	[/:StaticTextLvl2] - Novos Golpes:\n[/:StaticTextLvl3] - Novos Golpes:\n[/:StaticTextLvl4] - Novos Golpes:\n[/:StaticTextLvl5] - Novos Golpes:
+4851		1	New Ability:	Nova Habilidade:
+4852		1	New Abilities:	Novas Habilidades:
+4860		1	Increased Damage\nRampage of the Furies:  [L1Button] + [CircleButton]\nRampage of the Furies (Air):  [L1Button] + [CircleButton]	Dano Aumentado\nFrenesi das Fúrias:  [L1Button] + [CircleButton]\nFrenesi das Fúrias (Ar):  [L1Button] + [CircleButton]
+4861		1	New Ability:  - Rage of the Titans\nWhen meter is filled,\npress ( [L3] + [R3] ) to activate.	Nova Habilidade:  - Ira dos Titãs\nQuando a barra encher,\npressione ( [L3] + [R3] ) para ativar.
+4862		1	Increased Damage\nCyclone of Chaos:  [L1Button] + [SquareButton]\nCyclone of Chaos (Air): [L1Button] + [SquareButton]\nSpirit of Hercules:  [TriangleButton], [TriangleButton], [TriangleButton]\nValor of Hercules:  [TriangleButton], [TriangleButton], [SquareButton]	Dano Aumentado\nCiclone do Caos:  [L1Button] + [SquareButton]\nCiclone do Caos (Ar): [L1Button] + [SquareButton]\nEspírito de Hércules:  [TriangleButton], [TriangleButton], [TriangleButton]\nValor de Hércules:  [TriangleButton], [TriangleButton], [SquareButton]
+4863		1	Increased Damage\nHyperion Charge: Hold [SquareButton] to Run\nHyperion Rush (Running):  [SquareButton]\nHyperion Rise (Running): [TriangleButton]\nAthena's Wrath (Evading): [JoystickR],  [TriangleButton]\n[*1] New Rage of the Titans Move\nPrometheus' Torment: Hold [SquareButton]	Dano Aumentado\nInvestida de Hipérion: Segure [SquareButton] para Correr\nAvanço de Hipérion (Correndo):  [SquareButton]\nAscensão de Hipérion (Correndo): [TriangleButton]\nIra de Atena (Esquivando): [JoystickR],  [TriangleButton]\n[*1] Novo Golpe da Ira dos Titãs\nTormento de Prometeu: Segure [SquareButton]
+4864		1	Increased Damage\nTartarus Rage:  [L1Button] + [TriangleButton]\nTartarus Rage (Air):  [L1Button] + [TriangleButton]\n[*1] New Rage of the Titans Move\nPrometheus' Inferno: Hold [L1Button]	Dano Aumentado\nIra do Tártaro:  [L1Button] + [TriangleButton]\nIra do Tártaro (Ar):  [L1Button] + [TriangleButton]\n[*1] Novo Golpe da Ira dos Titãs\nInferno de Prometeu: Segure [L1Button]
+4865		1	Your Blades Damage\nhas been Maxed.	O Dano de suas Lâminas\nchegou ao Máximo.
+4871		1	Rapid Fire Wind Blast: [L2Button] and Tap [SquareButton]\nLethal Vortex: [L2Button] + [TriangleButton]	Rajada de Vento Rápida: [L2Button] e Toque [SquareButton]\nVórtice Letal: [L2Button] + [TriangleButton]
+4872		1	Lethal Vortex Upgrade\nWind Blast (Charged): [L2Button] + Hold [SquareButton]\nTitan Storm: [L2Button] + [CircleButton]	Melhoria de Vórtice Letal\nRajada de Vento (Carregada): [L2Button] + Segure [SquareButton]\nTempestade Titânica: [L2Button] + [CircleButton]
+4881		0		
+4882		0		
+4891		1	Increased Damage\nTrembling Earth Upgrade	Dano Aumentado\nMelhoria de Terra Trêmula
+4892		1	Increased Damage\nDestructive Earth:[L2Button], Tap [CircleButton]	Dano Aumentado\nTerra Destrutiva:[L2Button], Toque [CircleButton]
+4901		1	Gorgon Stare Upgrade\nGorgon Flash: [L2Button] + [TriangleButton]\nGorgon Flash (Air): [L2Button] + [TriangleButton]	Melhoria do Olhar da Górgona\nClarão da Górgona: [L2Button] + [TriangleButton]\nClarão da Górgona (Ar): [L2Button] + [TriangleButton]
+4902		1	Gorgon Stare Upgrade\nGorgon Blast: [L2Button] + [CircleButton]\nGorgon Blast (Air): [L2Button] + [CircleButton]\nGorgon Rage: [L2Button] + Hold [CircleButton]	Melhoria do Olhar da Górgona\nExplosão da Górgona: [L2Button] + [CircleButton]\nExplosão da Górgona (Ar): [L2Button] + [CircleButton]\nIra da Górgona: [L2Button] + Segure [CircleButton]
+4911		1	Increased Damage\nSoul Summon: Flick [JoystickR]	Dano Aumentado\nInvocação de Almas: Mova [JoystickR]
+4912		1	Increased Damage\nLegion of Souls: [L1Button] + [CircleButton]	Dano Aumentado\nLegião de Almas: [L1Button] + [CircleButton]
+4921		1	Increased Damage\nUnfortunate Remains: [L1Button] + [CircleButton]	Dano Aumentado\nRestos Funestos: [L1Button] + [CircleButton]
+4922		1	Increased Damage\nAltering Slash: [L1Button] + [SquareButton]	Dano Aumentado\nCorte Alterador: [L1Button] + [SquareButton]
+4931		1	Increased Damage\nDivine Sacrifice: [L1Button] + [CircleButton]	Dano Aumentado\nSacrifício Divino: [L1Button] + [CircleButton]
+4932		1	Increased Damage\nAnger of the Gods: [SquareButton] or [TriangleButton]	Dano Aumentado\nCólera dos Deuses: [SquareButton] ou [TriangleButton]
+4941		1	Cronos' Rage has Increased Damage\nCronos' Rage Targets More Enemies	Ira de Cronos causa mais Dano\nIra de Cronos atinge mais inimigos
+4942		1	Cronos' Rage has Increased Damage\nCronos' Rage Targets More Enemies\nCronos' Rage Core Explodes	Ira de Cronos causa mais Dano\nIra de Cronos atinge mais inimigos\nNúcleo da Ira de Cronos explode
+5001		1	Treasures	Tesouros
+5002		1	Load	Carregar
+5003		1	New Game	Novo Jogo
+5004		1	Start Demo	Iniciar Demo
+5050		1	God of War® II must be completed\nin Mortal, Spartan, or God mode\nto unlock Titan Mode.	God of War® II deve ser concluído\nno modo Mortal, Espartano ou Deus\npara desbloquear o Modo Titã.
+5051		1	Choose Difficulty:	Escolha a Dificuldade:
+5052		1	Mortal\n(easy)	Mortal\n(fácil)
+5053		1	Spartan\n(normal)	Espartano\n(normal)
+5054		1	God\n(hard)	Deus\n(difícil)
+5055		1	Titan\n(very hard)	Titã\n(muito difícil)
+5100		1	Choose a Costume	Escolha um Traje
+5101		1	Cod of War\n(Preferred Skill: Magic and Health )	Bacalhau da Guerra\n(Habilidade Preferida: Magia e Vida )
+5102		1	Hydra Armor\n(Preferred Skill: Health)	Armadura da Hidra\n(Habilidade Preferida: Vida)
+5103		1	Dark Odyssey\n(Preferred Skill: Rage of the Titans)	Odisseia Sombria\n(Habilidade Preferida: Ira dos Titãs)
+5104		1	Athena\n(Preferred Skill: Magic)	Atena\n(Habilidade Preferida: Magia)
+5105		1	Hercules\n(Preferred Skill: Strength)	Hércules\n(Habilidade Preferida: Força)
+5106		1	General Kratos\n(Preferred Skill: Experience)	General Kratos\n(Habilidade Preferida: Experiência)
+5107		1	God Armor\n(Preferred Skill: Armor)	Armadura Divina\n(Habilidade Preferida: Armadura)
+5120		1	Kratos	Kratos
+5121		1	Not Accessible in Titan Mode.	Indisponível no Modo Titã.
+5150		1	Bonus Play	Jogo Bônus
+5151		1	Would you like to play using the\nunlocked Blade of Olympus,\nUrns of Power, and all of your\nprevious Weapon and Magic levels?\nSelecting no will begin a new game\nwithout these features unlocked.	Deseja jogar usando a\nLâmina do Olimpo desbloqueada,\nas Urnas do Poder e todos os seus\nníveis anteriores de Armas e Magias?\nSelecionar Não iniciará um novo jogo\nsem estes recursos desbloqueados.
+5175		1	Use Previous Screen Settings?	Usar Configurações de Tela Anteriores?
+6000		1	Start Next Challenge	Iniciar Próximo Desafio
+6001		1	Restart Current Challenge	Reiniciar Desafio Atual
+6002		1	Save Progress	Salvar Progresso
+6003		1	Return to Challenge Select	Voltar à Seleção de Desafios
+6004		0		
+6016		1	Challenge Complete!	Desafio Concluído!
+6017		1	Challenge Ranking	Classificação do Desafio
+6020		1	Challenge Menu	Menu de Desafios
+6021		1	Arena Menu	Menu da Arena
+6100		1	Time:	Tempo:
+6101		1	Red Orbs:	Orbes Vermelhos:
+6102		1	Damage Taken:	Dano Recebido:
+6103		1	Enemy Kills:	Abates:
+6104		1	Max Combo:	Combo Máximo:
+6105		1	Bonus:	Bônus:
+6106		1	Rank:	Classificação:
+6108		1	Overall Score:	Pontuação Geral:
+6110		1	[*4] Blind Fury\nRip out the\nCyclops' eye\nbefore time runs out.	[*4] Fúria Cega\nArranque o olho do\nCiclope antes que\no tempo acabe.
+6111		1	[*4] Death from Above\nKill ten enemies in the\nair before time runs out.	[*4] Morte do Alto\nAbata dez inimigos no\nar antes que o tempo acabe.
+6112		1	[*4] Gorgon Graveyard\nTurn twenty five enemies to\nstone and shatter them\nbefore time runs out.	[*4] Cemitério das Górgonas\nPetrifique vinte e cinco\ninimigos e estilhace-os\nantes que o tempo acabe.
+6113		1	[*4]Protect the Weak\nProtect the Translator\nat all costs.	[*4]Proteja o Fraco\nProteja o Tradutor\na todo custo.
+6114		1	[*4] Reap the Rewards\nCollect five\nhundred Red orbs\nbefore time runs out.	[*4] Colha os Frutos\nColete quinhentos\nOrbes Vermelhos\nantes que o tempo acabe.
+6115		1	[*4] Survival of the Fittest\nDestroy all your enemies\nbefore your health runs out.	[*4] Sobrevivência do Mais Forte\nDestrua todos os inimigos\nantes que sua vida acabe.
+6116		1	[*4] Perfection is Divine\nKill all your enemies\nwithout being hit.	[*4] A Perfeição é Divina\nAbata todos os inimigos\nsem ser atingido.
+6120		1	None	Nenhum
+6121		1	Achieved	Alcançado
+6180		1	Complete Challenge [/:ChallengePrevLock]\nto make this challenge\navailable for play.	Complete o Desafio [/:ChallengePrevLock]\npara tornar este desafio\ndisponível para jogar.
+6198		1	Challenge	Desafio
+6199		1	Challenge Select	Seleção de Desafios
+6200		1	Challenge Reward!	Recompensa do Desafio!
+6201		1	Mortal Rank:\nUrn of the Fates	Rank Mortal:\nUrna dos Destinos
+6202		1	Spartan Rank:\nUrn of Poseidon	Rank Espartano:\nUrna de Poseidon
+6203		1	God Rank:\nA Bonus Costume	Rank Deus:\nUm Traje Bônus
+6204		1	Titan Rank:\nArena of the Fates	Rank Titã:\nArena dos Destinos
+6205		1	????????	????????
+6206		1	You have unlocked	Você desbloqueou
+6300		1	Arena of the Fates	Arena dos Destinos
+6301		1	Random	Aleatório
+6302		1	Normal	Normal
+6303		1	Infinite	Infinita
+6304		1	None	Nenhuma
+6305		1	Summit	Cume
+6306		1	Daedalus	Dédalo
+6307		1	Barbarian	Bárbaro
+6320		1	Easy	Fácil
+6321		1	Beat-em-up	Pancadaria
+6322		1	Normal	Normal
+6323		1	Ruthless	Implacável
+6325		1	Return to Arena Menu	Voltar ao Menu da Arena
+6350		1	Kratos	Kratos
+6351		1	Arena	Arena
+6352		1	Enemies	Inimigos
+6353		1	Health:	Vida:
+6354		1	Magic:	Magia:
+6355		1	Titans' Rage:	Ira dos Titãs:
+6356		1	Difficulty:	Dificuldade:
+6357		1	Backdrop:	Cenário:
+6358		1	Creature 1:	Criatura 1:
+6359		1	Creature 2:	Criatura 2:
+6360		1	Creature 3:	Criatura 3:
+6365		1	Enter Arena	Entrar na Arena
+6380		1	Name:	Nome:
+6381		1	Count:	Qtd.:
+6382		1	Attack:	Ataque:
+6383		1	Respawn:	Ressurgir:
+7000		1	E3 Demo 2006	Demo E3 2006
+7001		1	[XButton] = Start	[XButton] = Iniciar
+7100		1	Disabled\nFor Demo	Desativado\nna Demo

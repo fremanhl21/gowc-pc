@@ -1,0 +1,305 @@
+st_idx	run_idx	anchor	original	traducao
+0	1	NO	= Continue	= Continuar
+1	1	NO	You have acquired a Gorgon Eye.	Você obteve um Olho de Górgona.
+2	1	NO	Collect     more to increase	Colete     mais para aumentar
+2	3	NO	your overall health.	sua vida máxima.
+3	1	NO	You have acquired a Phoenix Feather.	Você obteve uma Pena de Fênix.
+4	1	NO	Collect     more to increase	Colete     mais para aumentar
+4	3	NO	your overall magic.	sua magia máxima.
+5	1	NO	6 Gorgon Eyes acquired.	6 Olhos de Górgona obtidos.
+5	3	NO	Health Meter increase.	Barra de Vida aumentada.
+6	1	NO	Sacrifice accepted.	Sacrifício aceito.
+7	1	NO	6 Phoenix Feathers acquired.	6 Penas de Fênix obtidas.
+7	3	NO	Magic Meter increase.	Barra de Magia aumentada.
+8	1	NO	Hits	Golpes
+9	1	NO	+	+
+11	1	NO	Quit Game	Sair do Jogo
+12	1	NO	Restart from last checkpoint	Reiniciar do último checkpoint
+13	1	NO	= Select	= Selecionar
+14	1	NO	YOU ARE DEAD	VOCÊ MORREU
+15	1	NO	Would you like to switch to Easy Mode?	Deseja mudar para o Modo Fácil?
+16	1	NO	(Only combat will be affected by this change)	(Apenas o combate será afetado por esta mudança)
+17	1	NO	No	Não
+18	1	NO	Yes	Sim
+19	1	NO	Are you sure you want to Quit the Game?	Tem certeza que deseja Sair do Jogo?
+20	1	NO	YOU HAVE FAILED	VOCÊ FALHOU
+21	1	NO	Would you like to save the game?	Deseja salvar o jogo?
+22	1	NO	Would you like to save your progress?	Deseja salvar seu progresso?
+23	1	NO	Zeus has given you the opportunity	Zeus lhe deu a oportunidade
+23	3	NO	to save your progress.	de salvar seu progresso.
+24	1	NO	You have completed God of War.	Você concluiu God of War.
+24	3	NO	Treasures of Olympus have	Os Tesouros do Olimpo foram
+24	5	NO	been unlocked. 	desbloqueados. 
+24	7	NO	God Mode has been unlocked.	O Modo Deus foi desbloqueado.
+25	1	NO	You have completed God of War	Você concluiu God of War
+25	3	NO	in God Mode.	no Modo Deus.
+25	5	NO	Secret Message 1 Unlocked.	Mensagem Secreta 1 Desbloqueada.
+25	7	NO	Congratulations. 	Parabéns. 
+26	1	NO	You have completed the	Você concluiu o
+26	3	NO	Challenge of the Gods.	Desafio dos Deuses.
+26	5	NO	All Costumes Unlocked.	Todos os Trajes Desbloqueados.
+26	7	NO	Begin a New Game to access Costumes.	Inicie um Novo Jogo para usar os Trajes.
+27	1	NO	Congratulations!	Parabéns!
+27	3	NO	You have found our Easter Egg	Você encontrou nosso Easter Egg
+27	5	NO	(will you know what to do with it)?	(será que sabe o que fazer com ele)?
+27	7	NO	Secret Message 2 unlocked.	Mensagem Secreta 2 desbloqueada.
+28	1	NO	= Cancel	= Cancelar
+29	1	NO	Select Load file from	Selecione o arquivo para carregar do
+29	3	NO	Memory Card Slot   .	Memory Card Slot   .
+30	1	NO	Select Save file from	Selecione o arquivo para salvar no
+30	3	NO	Memory Card Slot   .	Memory Card Slot   .
+31	1	NO	MEMORY CARD	MEMORY CARD
+31	3	NO	Slot 1	Slot 1
+32	1	NO	MEMORY CARD	MEMORY CARD
+32	3	NO	Slot 2	Slot 2
+33	1	NO	Error Saving to	Erro ao salvar no
+33	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+33	5	NO	in MEMORY CARD Slot   .	no MEMORY CARD Slot   .
+34	1	NO	Save Complete.	Jogo salvo.
+35	1	NO	Saving Game to	Salvando jogo no
+35	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+35	5	NO	in MEMORY CARD Slot   .	no MEMORY CARD Slot   .
+36	1	NO	Do not remove	Não remova o
+36	3	NO	MEMORY CARD (8MB)(for PlayStation 2).	MEMORY CARD (8MB)(para PlayStation 2).
+37	1	NO	Do not turn power off or reset.	Não desligue nem reinicie o sistema.
+38	1	NO	Create new God of War file on	Criar novo arquivo de God of War no
+38	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+38	5	NO	found in MEMORY CARD Slot   ?	no MEMORY CARD Slot   ?
+39	1	NO	Overwrite God of War file on	Sobrescrever arquivo de God of War no
+39	3	NO	MEMORY CARD (8MB)(for PlayStation  2)	MEMORY CARD (8MB)(para PlayStation 2)
+39	5	NO	found in MEMORY CARD Slot   ?	no MEMORY CARD Slot   ?
+40	1	NO	No God of War Data found on	Nenhum dado de God of War encontrado no
+40	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+40	5	NO	in MEMORY CARD Slot   .	no MEMORY CARD Slot   .
+41	1	NO	Load Complete.	Carregamento concluído.
+42	1	NO	Error loading from	Erro ao carregar do
+42	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+42	5	NO	in MEMORY CARD Slot   . 	no MEMORY CARD Slot   . 
+43	1	NO	Loading Game from	Carregando jogo do
+43	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+43	5	NO	in MEMORY CARD Slot   .	no MEMORY CARD Slot   .
+44	1	NO	Load God of War file from	Carregar arquivo de God of War do
+44	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+44	5	NO	in MEMORY CARD Slot   ?	no MEMORY CARD Slot   ?
+45	1	NO	Checking for	Verificando
+45	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+45	5	NO	in MEMORY CARD Slot   .	no MEMORY CARD Slot   .
+46	1	NO	Error formatting	Erro ao formatar
+46	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+46	5	NO	in MEMORY CARD Slot   .	no MEMORY CARD Slot   .
+47	1	NO	Formatting Complete.	Formatação concluída.
+48	1	NO	Formatting	Formatando
+48	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+48	5	NO	in MEMORY CARD Slot   .	no MEMORY CARD Slot   .
+49	1	NO	Error reading from	Erro ao ler do
+49	3	NO	 MEMORY CARD (8MB)(for PlayStation 2)	 MEMORY CARD (8MB)(para PlayStation 2)
+49	5	NO	in MEMORY CARD Slot   .	no MEMORY CARD Slot   .
+50	1	NO	Insufficient free space for new save game file	Espaço livre insuficiente para novo arquivo
+50	3	NO	on MEMORY CARD (8MB)(for PlayStation 2)	no MEMORY CARD (8MB)(para PlayStation 2)
+50	5	NO	found in MEMORY CARD Slot   .	no MEMORY CARD Slot   .
+51	1	NO	At least 454KB free space is required for 	Pelo menos 454KB livres são necessários para 
+51	3	NO	God of War Data.	dados de God of War.
+52	1	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+52	3	NO	in MEMORY CARD Slot    is unformatted.	no MEMORY CARD Slot    não está formatado.
+53	1	NO	Do you want to format?	Deseja formatar?
+54	1	NO	No MEMORY CARD (8MB)(for PlayStation 2)	Nenhum MEMORY CARD (8MB)(para PlayStation 2)
+54	3	NO	found in MEMORY CARD Slot   .	encontrado no MEMORY CARD Slot   .
+55	1	NO	MEMORY CARD (8mb)(for PlayStation 2)	MEMORY CARD (8mb)(para PlayStation 2)
+55	3	NO	found in MEMORY CARD Slot   .	encontrado no MEMORY CARD Slot   .
+56	1	NO	= Back	= Voltar
+57	1	NO	Options	Opções
+58	1	NO	Continue	Continuar
+59	1	NO	Pause	Pausa
+60	1	NO	Return to Treasures	Voltar aos Tesouros
+61	1	NO	Return to Pause Menu	Voltar ao Menu de Pausa
+62	1	YES	Controller Display	Controller Display
+63	1	NO	Sound Mode:	Modo de Som:
+64	1	NO	Mono	Mono
+65	1	NO	Stereo	Estéreo
+66	1	NO	Surround	Surround
+67	1	NO	SFX Volume	Vol. Efeitos
+68	1	NO	Music Volume	Vol. Música
+69	1	NO	Soften:	Suavizar:
+70	1	NO	Off	Não
+71	1	NO	On	Sim
+72	1	NO	Progressive Scan:	Progressive Scan:
+73	1	NO	Wide Screen:	Tela Ampla:
+74	1	NO	Vibration:	Vibração:
+75	1	NO	Options	Opções
+76	1	NO	Are you sure you want to	Tem certeza que deseja
+76	3	NO	return to Treasures?	voltar aos Tesouros?
+77	1	NO	Are you sure you want to Restart?	Tem certeza que deseja Reiniciar?
+78	1	YES	Use Magic	Use Magic
+79	1	NO	Block	Bloquear
+80	1	NO	Pause	Pausa
+81	1	NO	Menus	Menus
+82	1	NO	Roll/Evade	Rolar/Esquivar
+83	1	NO	Heavy Attack	Ataque Pesado
+84	1	YES	Jump	Jump
+85	1	YES	Normal Attack	Normal Attack
+86	1	YES	Action / Interact	Action / Interact
+87	1	YES	Grab	Grab
+88	1	NO	Walk / Run	Andar / Correr
+89	1	NO	Medusa's Gaze	Olhar de Medusa
+90	1	NO	LOCKED	BLOQUEADO
+91	1	NO	Army of Hades	Exército de Hades
+92	1	NO	Zeus' Fury	Fúria de Zeus
+93	1	NO	Poseidon's Rage	Ira de Poseidon
+94	1	NO	+       = Blade of Artemis	+       = Lâmina de Ártemis
+95	1	NO	L1	L1
+96	1	NO	R1	R1
+97	1	NO	(      +      )	(      +      )
+98	1	NO	Activate	Ativar
+98	3	NO	"Rage of the Gods"	"Ira dos Deuses"
+99	1	NO	L3	L3
+100	1	NO	R3	R3
+101	1	NO	Dash	Impulso
+102	1	NO	Do you want to keep this setting?	Deseja manter esta configuração?
+103	1	NO	Progressive Scan Mode has occurred.	Modo Progressive Scan ativado.
+104	1	NO	WARNING.	AVISO.
+104	3	NO	If your television does not support	Se sua televisão não suportar
+104	5	NO	Progressive Scan, your screen will go	Progressive Scan, sua tela ficará
+104	7	NO	dark. Wait a few seconds and the Menu	escura. Aguarde alguns segundos e o Menu
+104	9	NO	will return.	retornará.
+105	1	NO	Do you wish to continue?	Deseja continuar?
+106	1	NO	Moves	Golpes
+107	1	NO	R1	R1
+108	1	NO	L1	L1
+109	1	NO	Items	Itens
+110	1	NO	You need     more	Precisa de     mais
+110	3	NO	to expand your	para aumentar sua
+110	5	NO	Health Bar 1 Level.	Barra de Vida em 1 Nível.
+111	1	NO	Gorgon Eyes	Olhos de Górgona
+112	1	NO	Find 6 Gorgon Eyes	Ache 6 Olhos de Górgona
+112	3	NO	to expand your	para aumentar sua
+112	5	NO	Health Meter.	Barra de Vida.
+113	1	NO	Your Health Bar	Sua Barra de Vida
+113	3	NO	has been expanded	foi aumentada
+113	5	NO	to maximum level.	ao nível máximo.
+114	1	NO	You need     more	Precisa de     mais
+114	3	NO	to expand your	para aumentar sua
+114	5	NO	Magic Bar 1 Level.	Barra de Magia em 1 Nível.
+115	1	NO	Phoenix Feathers	Penas de Fênix
+116	1	NO	Find 6 Phoenix	Ache 6 Penas de
+116	3	NO	Feathers to expand	Fênix para aumentar
+116	5	NO	your Magic Meter.	sua Barra de Magia.
+117	1	NO	Your Magic Bar	Sua Barra de Magia
+117	3	NO	has been expanded	foi aumentada
+117	5	NO	to maximum level.	ao nível máximo.
+118	1	NO	Poseidon's Trident	O Tridente de Poseidon
+118	3	NO	allows Kratos	permite a Kratos
+118	5	NO	to swim underwater.	nadar sob a água.
+119	1	NO	Swim Down: Hold  	Mergulhar: Segure  
+120	1	NO	Swim Up: Hold     or	Subir: Segure     ou
+121	1	NO	Swim Dash: Hold 	Impulso: Segure 
+122	1	NO	Poseidon's Trident	Tridente de Poseidon
+123	1	NO	The Trident of	O Tridente do
+123	3	NO	Lord Poseidon.	Senhor Poseidon.
+123	5	NO	Find it to discover	Ache-o para descobrir
+123	7	NO	its powers.	seus poderes.
+124	1	NO	Keys in the shape	Chaves em forma
+124	3	NO	of muses.	de musas.
+124	5	NO	Only two exist in	Existem apenas duas
+124	7	NO	the world.	no mundo.
+125	1	NO	Muse Keys	Chaves das Musas
+126	1	NO	/	/
+127	1	NO	2	2
+128	1	NO	Both Muse Keys	Ambas as Chaves das
+128	3	NO	have been recovered.	Musas foram recuperadas.
+128	5	NO	Can you discover	Você consegue descobrir
+128	7	NO	their purpose?	o propósito delas?
+129	1	NO	Both Muse Keys	Ambas as Chaves das
+129	3	NO	have been recovered	Musas foram recuperadas
+129	5	NO	and used.	e usadas.
+130	1	NO	Scroll	Rolar
+131	1	NO	Scroll	Rolar
+132	1	NO	Items on this screen	Itens nesta tela
+132	3	NO	do not power up.	não sobem de nível.
+133	1	NO	L	L
+134	1	NO	v	v
+135	1	NO	1	1
+136	1	NO	2	2
+137	1	NO	3	3
+138	1	NO	4	4
+139	1	NO	A	A
+140	1	NO	X	X
+141	1	NO	= Power Up	= Melhorar
+142	1	NO	Magic Locked	Magia Bloqueada
+143	1	NO	Zeus' Fury	Fúria de Zeus
+144	1	NO	Next Upgrade:	Próxima Melhoria:
+145	1	NO	- Stronger Attack	- Ataque Mais Forte
+145	3	NO	- Charge Attack	- Ataque Carregado
+145	5	NO	- Bolts Fire Faster	- Raios Mais Rápidos
+146	1	NO	Level 1	Nível 1
+147	1	NO	- Stronger Attack	- Ataque Mais Forte
+147	3	NO	- Super Charge Attack	- Ataque Super Carregado
+147	5	NO	- Bolts Fire Faster	- Raios Mais Rápidos
+148	1	NO	Level 2	Nível 2
+149	1	NO	- AT MAXIMUM	- NO MÁXIMO
+150	1	NO	Level 3	Nível 3
+151	1	NO	Medusa's Gaze	Olhar de Medusa
+152	1	NO	- Stronger Freeze Beam	- Petrificação Mais Forte
+152	3	NO	- Gorgon Flash	- Clarão da Górgona
+152	5	NO	(Instant Freeze Attack)	(Petrificação Instantânea)
+153	1	NO	- Stronger Freeze Beam	- Petrificação Mais Forte
+153	3	NO	- Gorgon Rage 	- Fúria da Górgona 
+153	5	NO	(360 DEGREE FREEZE ATTACK)	(ATAQUE PETRIFICANTE 360)
+154	1	NO	Blade of Artemis	Lâmina de Ártemis
+155	1	NO	- Blade Power Increase	- Aumento de Poder da Lâmina
+156	1	NO	Poseidon's Rage	Ira de Poseidon
+157	1	NO	- Bigger Damage Area	- Maior Área de Dano
+157	3	NO	- More Power	- Mais Poder
+157	5	NO	- Spin Attack	- Ataque Giratório
+158	1	NO	- Bigger Damage Area	- Maior Área de Dano
+158	3	NO	- More Power	- Mais Poder
+159	1	NO	- More Powerful Souls	- Almas Mais Poderosas
+160	1	NO	Army of Hades	Exército de Hades
+161	1	NO	Blades of Chaos	Lâminas do Caos
+162	1	NO	- RAGE OF THE GODS	- IRA DOS DEUSES
+162	3	NO	- Greater Damage	- Maior Dano
+162	5	NO	- New Attacks	- Novos Ataques
+163	1	NO	- Greater Damage	- Maior Dano
+163	3	NO	- New Attacks	- Novos Ataques
+164	1	NO	Level 4	Nível 4
+165	1	NO	Level 5	Nível 5
+166	1	NO	Blade of the Gods	Lâmina dos Deuses
+167	1	NO	Athena's Blades	Lâminas de Atena
+168	1	NO	Empty	Vazio
+169	1	NO	You have not	Você ainda não
+169	3	NO	acquired this attack.	obteve este ataque.
+170	1	NO	Ares has stolen	Ares roubou
+170	3	NO	your Magic.	sua Magia.
+171	1	NO	You need 	Precisa de 
+172	1	NO	orbs	orbes
+173	1	NO	to power up item.	para melhorar o item.
+174	1	NO	Power Up	Melhorar
+175	1	NO	Press      to	Aperte      para
+175	3	NO	funnel Power Orbs	canalizar Orbes de Poder
+175	5	NO	into your Blades and	para suas Lâminas e
+175	7	NO	Magic.	Magias.
+176	1	NO	Power Up Info:	Info de Melhoria:
+177	1	NO	New Ability:  - Rage of the Gods	Nova Habilidade:  - Ira dos Deuses
+178	1	NO	When meter is filled,    	Quando a barra encher,    
+179	1	NO	press (      +      ) to activate.	aperte (      +      ) para ativar.
+180	1	NO	Level 2 - New Moves:	Nível 2 - Novos Golpes:
+181	1	NO	Level 3 - New Moves:	Nível 3 - Novos Golpes:
+182	1	NO	Level 4 - New Moves:	Nível 4 - Novos Golpes:
+183	1	NO	Level 5 - New Moves:	Nível 5 - Novos Golpes:
+184	1	NO	- Wrath of Poseidon:	- Cólera de Poseidon:
+185	1	NO	(+ rapidly press       )    	(+ aperte rápido       )    
+186	1	NO	L2	L2
+187	1	NO	Please insert a God of War disc.	Insira o disco de God of War.
+188	1	NO	Incorrect Disc.  	Disco Incorreto.  
+189	1	NO	Please re-insert to continue.	Reinsira para continuar.
+190	1	NO	The Disc has been removed.  	O Disco foi removido.  
+191	1	NO	Please insert a DualShock 2 Controller.  	Conecte um Controle DualShock 2.  
+192	1	NO	Incorrect Controller.  	Controle Incorreto.  
+193	1	NO	Please insert a DUALSHOCK   2	Conecte um controle DUALSHOCK   2
+193	3	NO	analog controller into	analógico na entrada de
+193	5	NO	controller port 1 to continue.	controle 1 para continuar.
+194	1	NO	The DUALSHOCK   2	O controle DUALSHOCK   2
+194	3	NO	analog controller has been removed.    	analógico foi desconectado.    
+195	1	NO	Loading...	Carregando...
+196	1	NO	2	2
+197	1	NO	R	R
+198	1	NO	R2	R2

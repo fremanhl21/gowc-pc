@@ -1,0 +1,7 @@
+input/originais/
+output/
+**/__pycache__/
+*.pyc
+*.m2v
+*.wad_ps3
+*.iso

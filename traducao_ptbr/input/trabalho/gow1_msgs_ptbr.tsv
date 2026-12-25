@@ -1,0 +1,398 @@
+id	flag	trailing_nl	original	traducao
+1		2	[R2Button]	[R2Button]
+2		2	Empty	Vazio
+3		2	Mortal (Easy)	Mortal (Fácil)
+4		2	Hero (Normal)	Herói (Normal)
+5		2	Spartan (Hard)	Espartano (Difícil)
+6		2	God (Very Hard)	Deus (Muito Difícil)
+7		2	Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec	Jan,Fev,Mar,Abr,Mai,Jun,Jul,Ago,Set,Out,Nov,Dez
+8		2	Reserved	Reservado
+9		2	Reserved	Reservado
+10		2	Vicious!	Perverso!
+11		2	Gory!	Sangrento!
+12		2	Savage!	Selvagem!
+13		2	Inhuman!	Desumano!
+14		2	Bloodthirsty!	Sanguinário!
+15		2	Relentless!	Implacável!
+16		2	Merciless!	Impiedoso!
+17		2	Pitiless!	Cruel!
+18		2	Monstrous!	Monstruoso!
+19		2	Tyrannical!	Tirânico!
+20		2	Immortal!	Imortal!
+21		2	Ferocious!	Feroz!
+22		2	Godly!	Divino!
+23		2	Omnipotent!	Onipotente!
+24		2	Olympic!	Olímpico!
+25		2	All-Powerful!	Todo-Poderoso!
+26		2	Herculean!	Hercúleo!
+27		2	Supreme!	Supremo!
+28		2	Unearthly!	Sobrenatural!
+29		2	Impossible!	Impossível!
+30		2	Ruthless Kill!	Abate Impiedoso!
+31		2	Brutal Kill!	Abate Brutal!
+32		2	Mutilation!	Mutilação!
+33		2	Crushed!	Esmagado!
+34		2	Ruined!	Aniquilado!
+100		2	Press [XButton], [XButton] to double jump.	Pressione [XButton], [XButton] para dar um salto duplo.
+101		2	Go with the Gods, Kratos. Go forth in the name \nof Olympus.	Vá com os Deuses, Kratos. Siga adiante em nome\ndo Olimpo.
+103		2	An image is carved into the door:\nTwo Greek soldiers are battling over \nPandora's Box.\n----\nBoth of their shields are missing.	Uma imagem está esculpida na porta:\nDois soldados gregos lutam pela\nCaixa de Pandora.\n----\nFaltam os escudos de ambos.
+104		2	It is an image of soldiers being ripped apart\nby the thunderbolts of Lord Zeus. 	É uma imagem de soldados sendo dilacerados\npelos raios do Senhor Zeus.
+105		2	It is an ancient statue of Atlas, \nthe shamed Titan forever cursed to \nhold the Earth above his head	É uma estátua antiga de Atlas,\no Titã desonrado amaldiçoado para sempre a\nsustentar a Terra sobre sua cabeça.
+106		2	The crank is missing its handle ... 	Está faltando a alavanca da manivela...
+110		2	It is a strange monument. You are not sure of its\nmeaning or purpose...	É um monumento estranho. Você não sabe seu\nsignificado nem seu propósito...
+111		2	You have acquired\n[*1] Poseidon's Rage	Você adquiriu\n[*1] Ira de Poseidon
+112		2	This door is locked and must be opened\nfrom somewhere else.	Esta porta está trancada e deve ser aberta\nde algum outro lugar.
+113		2	Zeus bestows on you the gift of health.\nMay your enemies tremble before your \nnewly acquired strength.	Zeus lhe concede a dádiva da vida.\nQue seus inimigos tremam diante de sua\nforça recém-adquirida.
+114		2	Zeus bestows on you the gift of magic. \nMay your enemies cower before your \nnewly acquired power.	Zeus lhe concede a dádiva da magia.\nQue seus inimigos se acovardem diante de seu\npoder recém-adquirido.
+115		2	Zeus bestows on you the gift of experience. \nMay your abilities grow beyond the reach \nof any mortal or beast.	Zeus lhe concede a dádiva da experiência.\nQue suas habilidades cresçam além do alcance\nde qualquer mortal ou fera.
+121		2	There is a statue of Lord Poseidon. Written at \nthe base of the door is a riddle:\n[*1]Sacrifice the ultimate to continue your quest.	Há uma estátua do Senhor Poseidon. Escrito na\nbase da porta há um enigma:\n[*1]Sacrifique o supremo para continuar sua jornada.
+123		2	The door seems to be locked.\nThere is a skull-shaped hollow in the door.	A porta parece estar trancada.\nHá uma cavidade em forma de crânio na porta.
+124		2	Statues of the three Gods, the three brothers: \nLord Hades, Lord Zeus and Lord Poseidon. 	Estátuas dos três Deuses, os três irmãos:\nSenhor Hades, Senhor Zeus e Senhor Poseidon.
+125		2	You take the key	Você pega a chave.
+126		2	The book reads:\n----\n[*1]This temple was erected in honor of and \n[*1]at the command of the mighty LORD ZEUS. \n----\n[*1]Only the bravest hero shall solve its puzzles \n[*1]and survive its dangers. One man will receive \n[*1]ultimate power. \n----\n[*1]All others shall meet their doom. \n[*1]...Pathos Verdes III \n[*1]Chief Architect and Loyal Subject of the Gods. 	O livro diz:\n----\n[*1]Este templo foi erguido em honra e\n[*1]por ordem do poderoso SENHOR ZEUS.\n----\n[*1]Apenas o herói mais bravo desvendará seus\n[*1]enigmas e sobreviverá aos seus perigos.\n[*1]Um homem receberá o poder supremo.\n----\n[*1]Todos os outros encontrarão sua ruína.\n[*1]...Pathos Verdes III\n[*1]Arquiteto-Chefe e Servo Leal dos Deuses.
+127		2	Carvings of the Muses, daughters of Lord \nZeus. They are made from solid gold. Two \nof the carvings are missing.	Esculturas das Musas, filhas do Senhor\nZeus. Elas são feitas de ouro maciço. Duas\ndas esculturas estão faltando.
+130		2	Bah! Another young fool who wishes to conquer\nthe temple of the Gods! Don't you see that it\nwas built so no one could ever solve it!?!\n----\nWhy do they keep coming? Why must I always\nlead the youth of our great nation to their\ndeaths? Still - I am obligated by the Gods...\n----\nI have no choice.\nTake this key and place it in the ground by\nthe entrance to the temple. May Zeus himself\n----\nwatch over your soul. There is no turning\nback now.\nYou have received the temple entrance key.	Bah! Outro jovem tolo que deseja conquistar\no templo dos Deuses! Não vê que ele foi feito\npara que ninguém jamais o vencesse!?!\n----\nPor que eles continuam vindo? Por que devo\nsempre levar a juventude de nossa nação à\nmorte? Mas... sou obrigado pelos Deuses...\n----\nNão tenho escolha.\nPegue esta chave e coloque-a no chão perto\nda entrada do templo. Que o próprio Zeus\n----\nvele por sua alma. Não há mais volta\nagora.\nVocê recebeu a chave da entrada do templo.
+131		2	The hatch is locked.	A escotilha está trancada.
+132		2	The woman is dead.	A mulher está morta.
+133		2	An image is carved into the door.\nTwo Greek soldiers are battling over \nPandora's Box.\n----\nOne of the shields is missing.	Uma imagem está esculpida na porta.\nDois soldados gregos lutam pela\nCaixa de Pandora.\n----\nUm dos escudos está faltando.
+136		2	A massive stone door, with a crack across \nthe center. You cannot see a lock or handle \nof any kind.	Uma enorme porta de pedra, com uma rachadura\nno centro. Você não vê fechadura nem maçaneta\nde tipo algum.
+137		2	The cliffs of Madness lie before you. In my \ngrieving I fear I may have designed a maze \nwith no true way out. If I am right, may \n----\nthe cruel, uncaring Gods show you the way. \n[*1]...Pathos Verdes III, \n[*1]...once loyal subject of the Gods	Os Penhascos da Loucura estão à sua frente.\nEm meu luto, temo ter projetado um labirinto\nsem saída. Se eu estiver certo, que os Deuses\n----\ncruéis e indiferentes lhe mostrem o caminho.\n[*1]...Pathos Verdes III,\n[*1]...outrora servo leal dos Deuses
+138		2	You are unable to go any further,\nit is too dark to see.	Você não consegue avançar mais,\nestá escuro demais para enxergar.
+139		2	It is a carving of the goddess Athena.	É uma escultura da deusa Atena.
+140		2	Press and hold [R1Button] to use the \nunderwater dash move for a short burst of \nspeed, or to smash underwater breakables.	Segure [R1Button] para usar a investida\nsubaquática: um impulso rápido de velocidade,\nque também destrói obstáculos sob a água.
+141		2	You have acquired Medusa's gaze.	Você adquiriu o Olhar de Medusa.
+142		2	Take these stairs, Kratos. They lead to your\nultimate reward.	Suba estas escadas, Kratos. Elas levam à sua\nrecompensa suprema.
+144		2	It is a statue of Lord Poseidon, \nruler of the seas. 	É uma estátua do Senhor Poseidon,\ngovernante dos mares.
+146		2	It's a carving of the architect that \nbuilt this maze	É uma escultura do arquiteto que\nconstruiu este labirinto.
+148		2	Hades requires you to kill everyone \nin the maze before you may leave	Hades exige que você mate todos\nno labirinto antes de poder sair.
+150		2	You have acquired the Army of Hades	Você adquiriu o Exército de Hades.
+152		2	Press the up directional button [UpButton] \nto select Army of Hades. Then press [L2Button] \nto activate.	Pressione o botão direcional para cima\n[UpButton] para selecionar o Exército de Hades.\nDepois pressione [L2Button] para ativar.
+153		2	[*1]My second son, my last, has followed his \n[*1]brother to the Elysian Fields. In my heart \n[*1]I know I must continue the work of the Gods. \n----\n[*1]But they take so much and at last my soul \n[*1]begins to doubt.   \n[*1]...Pathos Verdes III	[*1]Meu segundo filho, o último, seguiu seu\n[*1]irmão para os Campos Elísios. Em meu coração\n[*1]sei que devo continuar a obra dos Deuses.\n----\n[*1]Mas eles tiram tanto, e enfim minha alma\n[*1]começa a duvidar.\n[*1]...Pathos Verdes III
+154		2	You collected a muse key	Você coletou uma Chave das Musas.
+155		2	You have acquired Poseidon's Trident. With \nthis item you can explore the depths of Lord \nPoseidon's domain. 	Você adquiriu o Tridente de Poseidon. Com\neste item você pode explorar as profundezas do\ndomínio do Senhor Poseidon.
+163		2	To dive press [SquareButton] \nTo surface press [TriangleButton] 	Para mergulhar pressione [SquareButton]\nPara subir à superfície pressione [TriangleButton]
+164		2	While the Gods have hidden Pandora's Box well, \nthey are not without mercy. Use these magical \nsands - gifts from the Olympians - to increase \n----\nyour chances of reaching your goal.\n[*1]...Pathos Verdes III\n[*1]...Chief Architect and Loyal Subject of the Gods	Os Deuses esconderam bem a Caixa de Pandora,\nmas não lhes falta misericórdia. Use estas\nareias mágicas, dádivas do Olimpo, para elevar\n----\nsuas chances de alcançar seu objetivo.\n[*1]...Pathos Verdes III\n[*1]...Arquiteto-Chefe e Servo Leal dos Deuses
+165		2	You insert the skull key in the lock	Você insere a chave de crânio na fechadura.
+166		2	The ground is cracked here. You can \nsee a small room down below. 	O chão está rachado aqui. Você pode\nver uma pequena sala logo abaixo.
+169		2	The greatest architectural undertaking the\nworld has ever seen, mighty Kronos the \n---- \nTitan is harnessed, the Temple of Pandora\nchained to his back.	O maior feito arquitetônico que o\nmundo já viu: o poderoso Cronos, o\n----\nTitã, é subjugado, com o Templo de Pandora\nacorrentado às suas costas.
+170		2	The Gods appear before Pathos Verdes III, \ncommanding him to build a Temple \n----\nto house the most powerful weapon on \nearth or in Olympus.	Os Deuses aparecem diante de Pathos Verdes III,\nordenando-lhe que construa um Templo\n----\npara abrigar a arma mais poderosa da\nTerra ou do Olimpo.
+173		2	The ground is too strong to break this way. \nIf only you had something really heavy.	O chão é resistente demais para quebrar assim.\nSe ao menos você tivesse algo bem pesado.
+174		2	Position yourself next to the edge of the \nwall and press [XButton] to jump.	Posicione-se próximo à borda da\nparede e pressione [XButton] para saltar.
+175		2	[*1]My youngest son will laugh no more.\n[*1]Death in the service of his father.\n----\n[*1]Death in the service of the Gods.\n[*1]The building of this temple has claimed his \n[*1]life.\n----\n[*1]May you be lucky enough that it not claim \n[*1]yours\n----\n[*1]-Pathos Verdes III, \n[*1]Chief Architect and Loyal Subject of the Gods	[*1]Meu filho mais novo não rirá mais.\n[*1]Morte a serviço de seu pai.\n----\n[*1]Morte a serviço dos Deuses.\n[*1]A construção deste templo ceifou sua\n[*1]vida.\n----\n[*1]Que você tenha sorte suficiente\n[*1]para que ela não ceife a sua.\n----\n[*1]-Pathos Verdes III,\n[*1]Arquiteto-Chefe e Servo Leal dos Deuses
+177		2	Press [CircleButton] to grab enemies.	Pressione [CircleButton] para agarrar inimigos.
+180		2	There is a lock on the door, the symbol of the \nOracle carved into its surface. only the \nOracle of Athens can unlock this door.	Há uma fechadura na porta, com o símbolo do\nOráculo esculpido em sua superfície. Apenas o\nOráculo de Atenas pode destrancar esta porta.
+181		2	It is Kronos the titan, cursed by Lord Zeus \nto wander the desert for all eternity	É Cronos, o Titã, amaldiçoado pelo Senhor Zeus\na vagar pelo deserto por toda a eternidade.
+182		2	It's a submerged crank. You cannot activate it.	É uma manivela submersa. Você não pode ativá-la.
+183		2	[*1]Kick\nhold [R2Button] and charge [XButton].	[*1]Chute\nsegure [R2Button] e carregue [XButton].
+184		2	Poseidon's trident allows its bearer to breathe\nunderwater indefinitely.	O Tridente de Poseidon permite ao seu portador\nrespirar debaixo d'água indefinidamente.
+186		2	Press and hold [TriangleButton] to launch an \nenemy into the air.	Pressione e segure [TriangleButton] para lançar um\ninimigo no ar.
+192		2	Left stick[Joystick] + [CircleButton] to grab \nenemies while climbing.	Analógico esquerdo [Joystick] + [CircleButton] para agarrar\ninimigos enquanto escala.
+198		2	The already rotting carcass of the\ntemple's minotaur hangs above you.	A carcaça já em decomposição do\nMinotauro do templo pende acima de você.
+209		2	It is a massive door, emblazoned with the\nsymbol of the town's oracle. The door is shut\ntight and can not be opened from here.	É uma porta enorme, adornada com o\nsímbolo do oráculo da cidade. A porta está bem\nfechada e não pode ser aberta daqui.
+211		2	It's always the same. Madmen and fools seeking\nglory. I know. As you can see by my... somewhat\ndisheveled state, I was the first to attempt the\n---- \ntemple and the first to die. The Gods punished\nme for my failure and now I must tend to all who\nhave followed me and perished.	É sempre a mesma coisa. Loucos e tolos em busca\nde glória. Eu sei. Como pode ver pelo meu estado...\num tanto desalinhado, fui o primeiro a tentar o\n----\ntemplo e o primeiro a morrer. Os Deuses\nme puniram pelo meu fracasso e agora devo\ncuidar de todos que me seguiram e pereceram.
+212		2	The Architect who built this temple was a zealot.\nHe lived only to serve the Gods but went mad\ntrying.\n----\nThe rumor is that he's still alive, still inside...\nstill trying to appease the Gods who abandoned\nhim years ago...	O Arquiteto que construiu este templo era\num fanático. Ele viveu apenas para servir\naos Deuses, mas enlouqueceu tentando.\n----\nHá rumores de que ele ainda está vivo,\nlá dentro... ainda tentando apaziguar\nos Deuses que o abandonaram há anos...
+213		2	Through the gate you see a bridge that leads to\nAthens. But the gate has been damaged beyond\nrepair. It will never function again.\n----\nThere must be another way to get around and onto\nthe bridge.	Através do portão você vê uma ponte que leva a\nAtenas. Mas o portão foi danificado além de\nqualquer reparo. Ele nunca mais funcionará.\n----\nDeve haver outro caminho para\ncontornar e chegar à ponte.
+215		2	It is a statue of Lord Hades, ruler of the\nUnderworld.	É uma estátua do Senhor Hades, governante do\nSubmundo.
+216		2	It is your journal. Today's entry reads:\n---- \n[*1]No matter how many women I find, they all\n[*1]remind me of her. Hear my prayers Athena.\n[*1]When will these visions end?	É o seu diário. O registro de hoje diz:\n----\n[*1]Não importa quantas mulheres eu encontre, todas\n[*1]me lembram dela. Ouça minhas preces, Atena.\n[*1]Quando estas visões terão fim?
+217		2	[*1]Illuminate me to ascend to the heavens.	[*1]Ilumine-me para ascender aos céus.
+218		2	Destroy Ares... And the gods will forgive\nyou your past.	Destrua Ares... E os Deuses perdoarão\no seu passado.
+219		2	It is a massive wooden door. There is a lock\non the door that has been carved in the shape\nof a Minotaur.	É uma enorme porta de madeira. Há uma fechadura\nna porta que foi esculpida no formato\nde um Minotauro.
+220		2	Carvings of the Muses, daughters of Lord\nZeus. They are made from solid gold. One\nof the carvings is missing.	Esculturas das Musas, filhas do Senhor\nZeus. Elas são feitas de ouro maciço. Uma\ndas esculturas está faltando.
+225		2	[*1]Eight dead ends. One way out\n[*1]Will you find it before the\n[*1]flames of Hades consume you?\n----\n[*1]-Pathos Verdes III, \n[*1]Chief Architect and Loyal Subject of the Gods	[*1]Oito becos sem saída. Uma saída.\n[*1]Você a encontrará antes que as\n[*1]chamas de Hades o consumam?\n----\n[*1]-Pathos Verdes III,\n[*1]Arquiteto-Chefe e Servo Leal dos Deuses
+228		2	Destroy the centaurs in the circles of Hades\nto advance.	Destrua os centauros nos círculos de Hades\npara avançar.
+229		2	[*1]Like my soul has been shattered, your path\n[*1]forward is fragmented. Rebuild my soul and\n[*1]open the path.\n----\n[*1]-Pathos Verdes III	[*1]Assim como minha alma foi despedaçada,\n[*1]seu caminho à frente está fragmentado.\n[*1]Reconstrua minha alma e abra o caminho.\n----\n[*1]-Pathos Verdes III
+230		2	You have acquired\n[*1] Necklace of Aphrodite.	Você adquiriu\n[*1] Colar de Afrodite.
+231		2	You have acquired\n[*1] Necklace of Hera.	Você adquiriu\n[*1] Colar de Hera.
+234		2	It is the door to the Captain's Quarters.\nIt is locked tight.\n----\nFrom the sound of things, this is where the\nwomen are trying to hide from the massacre.	É a porta dos Aposentos do Capitão.\nEstá trancada com firmeza.\n----\nPelo som lá dentro, é onde as mulheres\nestão tentando se esconder do massacre.
+240		2	You have acquired the key of the captain.	Você adquiriu a Chave do Capitão.
+241		2	This gate can only be lifted from the\nother side.	Este portão só pode ser erguido pelo\noutro lado.
+244		2	To grab enemies press [CircleButton].	Para agarrar inimigos pressione [CircleButton].
+247		2	Use the right stick [Joystick] to evade.	Use o analógico direito [Joystick] para esquivar.
+250		2	It is a carving of Lord Poseidon,\nruler of the Seas.	É uma escultura do Senhor Poseidon,\ngovernante dos Mares.
+252		2	It is a statue of Lord Poseidon,\nruler of the Seas.	É uma estátua do Senhor Poseidon,\ngovernante dos Mares.
+253		2	It is a Statue of Aphrodite. It appears as\nif she once wore a necklace.	É uma Estátua de Afrodite. Parece que\nela já houve um colar.
+254		2	It is a Statue of Hera. It appears as\nif she once wore a necklace.	É uma Estátua de Hera. Parece que\nela já houve um colar.
+256		2	Sketches of the many traps that fill\nPandora's Temple. At the bottom of each\nsketch is the name: Pathos Verdes III.	Esboços das muitas armadilhas que preenchem\no Templo de Pandora. Na base de cada\nesboço está o nome: Pathos Verdes III.
+257		2	You have acquired\n[*1] the Architect's son's head.	Você adquiriu\n[*1] a cabeça do filho do Arquiteto.
+258		2	You have acquired\n[*1] Handle of Atlas.	Você adquiriu\n[*1] Alavanca de Atlas.
+259		2	You have acquired\n[*1] Shield of Zeus.	Você adquiriu\n[*1] Escudo de Zeus.
+260		2	You have acquired\n[*1] Shield of Hades.	Você adquiriu\n[*1] Escudo de Hades.
+265		2	The door is reinforced. You can not destroy\nit. There must be another way to break it\ndown.	A porta está reforçada. Você não pode\ndestruí-la. Deve haver outra forma de\nderrubá-la.
+266		2	Something is behind the door. But it seems\nto be reinforced. There must be another way\nto break it down.	Há algo atrás da porta. Mas ela parece\nestar reforçada. Deve haver outra forma\nde derrubá-la.
+267		2	You have acquired\n[*1] Blade of Artemis.	Você adquiriu\n[*1] Lâmina de Ártemis.
+268		2	You have acquired\n[*1] ZEUS' FURY.	Você adquiriu\n[*1] FÚRIA DE ZEUS.
+269		2	[SquareButton] light attack.\n[TriangleButton] heavy attack.	[SquareButton] ataque leve.\n[TriangleButton] ataque pesado.
+271		2	[*1]Kick\nhold [R2Button] and charge [XButton].	[*1]Chute\nsegure [R2Button] e carregue [XButton].
+272		2	Left stick [Joystick] + [SquareButton] for a quick jab.\nLeft stick [Joystick] + [TriangleButton] for a long swipe.	Analógico esquerdo [Joystick] + [SquareButton] para um golpe rápido.\nAnalógico esquerdo [Joystick] + [TriangleButton] para um golpe longo.
+274		2	There is a handle to raise the gate, but it\nis on the other side.	Há uma alavanca para erguer o portão, mas ela\nestá do outro lado.
+276		2	Press [CircleButton] in the air to grab\nenemies.	Pressione [CircleButton] no ar para agarrar\ninimigos.
+277		2	[SquareButton] quick jab\n[TriangleButton] long swipe\n[CircleButton] rope grab	[SquareButton] golpe rápido\n[TriangleButton] golpe longo\n[CircleButton] agarrar na corda
+280		2	It is a statue of Aphrodite, wearing a necklace.	É uma estátua de Afrodite, usando um colar.
+281		2	It is a statue of Hera, wearing a necklace.	É uma estátua de Hera, usando um colar.
+282		2	The rubble blocks your way.	Os escombros bloqueiam seu caminho.
+315		2	Standing here gives you a foreboding feeling.\nIt is as if your ultimate fate were tied to\nthis very ledge.	Estar aqui lhe dá um pressentimento sombrio.\nÉ como se o seu destino final estivesse ligado a\neste exato penhasco.
+317		2	Come back to bed, Kratos.	Volte para a cama, Kratos.
+319		2	Stay Kratos, just a bit longer...	Fique, Kratos, só mais um pouco...
+322		2	Find the Oracle. She will guide you in your quest.	Encontre o Oráculo. Ela o guiará em sua jornada.
+335		2	Don't disturb me now, son! I've got my work to do,\nand you have yours! And precious little time left\nto do either!	Não me perturbe agora, rapaz! Tenho meu\ntrabalho a fazer, e você tem o seu! E resta\nbem pouco tempo para fazermos ambos!
+336		2	Don't forget me, Kratos. We shall meet again,\nwhen you need my help the most.	Não se esqueça de mim, Kratos. Nos\nencontraremos novamente, quando\nvocê mais precisar da minha ajuda.
+342		2	Go through the Gates to the desert, Kratos.\nThere begins the path to Pandora's Box.\nIt is the only way you will defeat Ares\n----\nand save Athens.	Atravesse os Portões para o deserto, Kratos.\nLá começa o caminho até a Caixa de Pandora.\nÉ a única forma de você derrotar Ares\n----\ne salvar Atenas.
+343		2	Kratos... returned, but too late... Ares has taken\nAthens... there is no more hope... no hope...	Kratos... retornou, mas tarde demais...\nAres tomou Atenas... não há mais\nesperança... nenhuma esperança...
+344		2	Ares is... victorious... we... failed...	Ares... venceu... nós... falhamos...
+345		2	Follow the song of the sirens, Kratos. Find\nand destroy them all, and the path through\nthe deadly sands will be opened to you	Siga o canto das Sereias, Kratos. Encontre\ne destrua todas elas, e o caminho pelas\nareias mortais se abrirá para você.
+410		2	I know who you are Spartan! I know what you've\ndone. I'd rather die than be saved by you.	Eu sei quem você é, espartano! Eu sei o que você\nfez. Prefiro morrer a ser salva por você.
+411		2	You! The Ghost of Sparta! Stay away! Stay away\nfrom me!	Você! O Fantasma de Esparta!\nFique longe! Fique longe de mim!
+413		2	The door has a carving of a constellation. There\nare three notches at the locations of the stars.	A porta possui a escultura de uma constelação. Há\ntrês encaixes nos locais das estrelas.
+414		2	You must find and destroy the\n3 remaining Sirens before you may pass.	Você deve encontrar e destruir as\n3 Sereias restantes antes de poder passar.
+415		2	You must find and destroy the\n2 remaining Sirens before you may pass.	Você deve encontrar e destruir as\n2 Sereias restantes antes de poder passar.
+416		2	You must find and destroy the final\nSiren before you may pass.	Você deve encontrar e destruir a última\nSereia antes de poder passar.
+417		2	The desert sirens have been destroyed Kratos.\nThe path before you is now revealed.	As Sereias do deserto foram destruídas, Kratos.\nO caminho à sua frente agora está revelado.
+420		2	Press [R2Button] to unlock the door with the\ncaptain's key.	Pressione [R2Button] para destrancar a porta com a\nChave do Capitão.
+421		2	[CircleButton] + left stick [Joystick] for wall grab.	[CircleButton] + analógico esquerdo [Joystick]\npara agarrar na parede.
+422		2	It is a broken lever. At one time it opened the\ndoor at the end of the room. Now it is useless.	É uma alavanca quebrada. Outrora ela abria a\nporta no fim da sala. Agora é inútil.
+423		2	Hold [L1Button] to block.	Segure [L1Button] para bloquear.
+425		2	The dead are brought here by the harpies,\nto be burnt and recycled for use as\nenemies inside the temple.	Os mortos são trazidos para cá pelas Harpias,\npara serem queimados e reaproveitados como\ninimigos dentro do templo.
+427		2	Your battles are at an End Kratos. Your journey\nis over. Take these steps to Olympus and your\nplace among the Gods.	Suas batalhas chegaram ao fim, Kratos. Sua\njornada terminou. Suba estes degraus até\no Olimpo e tome seu lugar entre os Deuses.
+428		2	Below you see the bloodied sword you used to kill\nAres, the God of War.	Abaixo você vê a espada ensanguentada que\nusou para matar Ares, o Deus da Guerra.
+429		2	You have acquired Athena's blades.	Você adquiriu as Lâminas de Atena.
+430		2	[*1]What the gods ask of me, no man could do.\n[*1]Not even Pandora's Box is worth such a\n[*1]terrible price.	[*1]O que os Deuses me pedem, nenhum homem\n[*1]poderia fazer. Nem mesmo a Caixa de\n[*1]Pandora vale um preço tão terrível.
+431		2	There is a handle lying on the floor.\nYou pick it up.	Há uma alavanca caída no chão.\nVocê a pega.
+432		2	The note reads:\n[*1]...tried to stop me...she said the Gods were\n[*1]fools, that I was a fool. She may be\n----\n[*1]right...but they came to ME, they believed\n[*1]in me...she had to be stopped...but now they\n[*1]are gone, my entire family. I can not go on.	O bilhete diz:\n[*1]...tentou me impedir... disse que os Deuses\n[*1]eram tolos, que eu era um tolo. Talvez tenha\n----\n[*1]razão... mas eles vieram até MIM, acreditaram\n[*1]em mim... ela tinha que ser detida... agora\n[*1]minha família inteira se foi. Não aguento mais.
+433		2	It is a key hole in the shape of a skull...	É uma fechadura no formato de um crânio...
+435		2	Amphitrite, Poseidon's faithful wife, will\nforever watch over this cursed room. Only she\nknows the secret way out.	Anfitrite, a fiel esposa de Poseidon, vigiará\npara sempre esta sala amaldiçoada. Somente ela\nconhece a saída secreta.
+436		2	A Nyad, the child of Poseidon. Many have\ndrowned longing for her embrace.	Uma Náiade, filha de Poseidon. Muitos se\nafogaram ansiando por seu abraço.
+437		2	It is a carving of Lord Hades.\nThis door cannot be opened from here.	É uma escultura do Senhor Hades.\nEsta porta não pode ser aberta daqui.
+438		2	It is a reinforced door. You feel a powerful,\nyet benevolent presence radiating from the other\nside...	É uma porta reforçada. Você sente\numa presença poderosa, porém\nbenevolente, irradiando do outro lado...
+439		2	The battle for Athens rages. The minions of Ares\nare decimating the troops of the Oracle. It is\nonly a matter of time before the city falls.	A batalha por Atenas se intensifica. Os lacaios\nde Ares estão dizimando as tropas do Oráculo. É\napenas uma questão de tempo até a cidade cair.
+440		2	Across the battlefield you see Ares. His great\nand terrible army is moving towards Athens.	Do outro lado do campo de batalha\nvocê vê Ares. Seu grande e terrível\nexército avança em direção a Atenas.
+441		2	Press and hold [R2Button] to open chests.	Pressione e segure [R2Button] para abrir baús.
+442		2	A statue of Athena. She is not responding to your\nprayers.	Uma estátua de Atena. Ela não\nestá respondendo às suas preces.
+444		2	It is a carving of two Nyads, daughters of\nLord Poseidon and protectors of the sea.	É uma escultura de duas Náiades, filhas do\nSenhor Poseidon e protetoras do mar.
+445		2	Pleasing the Nyads has been known to yield\nmagical gifts...	Agradar às Náiades é conhecido por render\ndádivas mágicas...
+446		2	The writing on the statue has changed.\nIt now reads:\n----\n[*1]Closer to the Gods, closer to your prize.\n[*1]Search every path to escape the cliffs...	A inscrição na estátua mudou.\nAgora diz:\n----\n[*1]Mais perto dos Deuses, mais perto de\n[*1]seu prêmio. Vasculhe cada caminho\n[*1]para escapar dos penhascos...
+447		2	It is an image of man battling Zeus himself. It\nis an image of the future...	É uma imagem de um homem batalhando contra\no próprio Zeus. É uma imagem do futuro...
+448		2	The temple of Pandora has been solved. The door\nwill not open again for another 2,500 years...	O Templo de Pandora foi solucionado. A porta\nnão se abrirá novamente por mais 2.500 anos...
+450		2	While your demons still haunt you, the Gods\nhave decreed you will not die this day.	Embora seus demônios ainda o\nassombrem, os Deuses decretaram\nque você não morrerá neste dia.
+452		2	It is an image of Lord Zeus, hurling his\nthunderbolts down at the Earth.	É uma imagem do Senhor Zeus, arremessando seus\nraios sobre a Terra.
+453		2	It is an image of a muse, one of the nine\ndaughters of Lord Zeus.	É uma imagem de uma Musa, uma das nove\nfilhas do Senhor Zeus.
+454		2	Keep [CircleButton] pressed to hug your family.\nHugging your family will transfer your life into\nthem.	Mantenha [CircleButton] pressionado para abraçar\nsua família. O abraço transferirá sua vida\npara elas.
+455		2	Press [CircleButton] when the circle icon appears\nabove an enemy's head. This will initiate\na killing minigame. \n----\n[*1]This Hydra can only be defeated by\n[*1]winning the killing minigame.	Pressione [CircleButton] quando o ícone de círculo aparecer\nacima da cabeça de um inimigo. Isso iniciará\num minijogo de execução.\n----\n[*1]Esta Hidra só pode ser derrotada ao\n[*1]vencer o minijogo de execução.
+456		2	Your health meter is maxed out. This Nyad has\nnothing to give you in exchange for your kiss.	Sua barra de vida está no máximo. Esta Náiade\nnão tem nada a lhe dar em troca do seu beijo.
+457		2	Your magic meter is maxed out. This Nyad has\nnothing to give you in exchange for your kiss.	Sua barra de magia está no máximo. Esta Náiade\nnão tem nada a lhe dar em troca do seu beijo.
+458		2	[*1]This Hydra can only be defeated by\n[*1]winning the killing minigame.	[*1]Esta Hidra só pode ser derrotada ao\n[*1]vencer o minijogo de execução.
+501		2	Decapitating Medusa will always yield magic orbs.	Decapitar Medusa sempre renderá orbes de magia.
+507		2	Press [CircleButton] rapidly to kill the Minotaur.\nKilling the minotaur this way will always yield\nhealth.	Pressione [CircleButton] rapidamente para matar\no Minotauro. Matar o Minotauro dessa forma\nsempre renderá vida.
+509		2	Hold down [L2Button] to aim Zeus' Fury,\nwhile pressing [SquareButton] to fire.	Segure [L2Button] para mirar a Fúria de Zeus,\nenquanto pressiona [SquareButton] para disparar.
+510		2	Press [XButton] to quickly leap back onto the ledge.	Pressione [XButton] para saltar\nrapidamente de volta à borda.
+512		2	Depress left stick and right stick\n[Joystick] (L3 button and R3 button) to activate \nRage of the Gods!	Pressione os analógicos esquerdo e direito\n[Joystick] (botões L3 e R3) para ativar a\nIra dos Deuses!
+518		2	You have collected enough orbs to power up\nyour weapons. Press [StartButton] to access the \nPower Up menu.	Você coletou orbes suficientes para fortalecer\nsuas armas. Pressione [StartButton] para acessar o\nmenu de Aprimoramento.
+519		2	Destroy magic shields with the\nPlume of Prometheus [SquareButton] [SquareButton] [TriangleButton].	Destrua escudos mágicos com a\nPluma de Prometeu [SquareButton] [SquareButton] [TriangleButton].
+520		2	Rotate the left stick [Joystick] to match\nthe pattern displayed above Medusa's head.	Gire o analógico esquerdo [Joystick] para acompanhar\no padrão exibido acima da cabeça de Medusa.
+521		2	Medusa's gaze has no effect on Gorgons.	O Olhar de Medusa não tem\nefeito sobre Górgonas.
+522		2	Press [CircleButton] to initiate the minigame\nwhen it appears above an enemy's head. 	Pressione [CircleButton] para iniciar o minijogo quando\nele aparecer acima da cabeça de um inimigo.
+523		2	Position yourself next to the edge of the\nwall and press [XButton] to jump.	Posicione-se próximo à borda da\nparede e pressione [XButton] para saltar.
+524		2	Keep [CircleButton] pressed to hug your family.\nHugging your family will transfer life into them.	Mantenha [CircleButton] pressionado para abraçar\nsua família. O abraço transferirá sua vida\npara elas.
+525		2	Press and hold [R1Button] to use the \nunderwater dash move for a short burst of \nspeed, or to smash underwater breakables.	Segure [R1Button] para usar a investida\nsubaquática: um impulso rápido de velocidade,\nque também destrói obstáculos sob a água.
+526		2	[*1]Swimming\nPress [SquareButton] to dive. \nPress [XButton] or [TriangleButton] to surface. 	[*1]Natação\nPressione [SquareButton] para mergulhar.\nPressione [XButton] ou [TriangleButton] para subir à superfície.
+589		2	Rotate left stick [Joystick] to match\nonscreen prompts.\nOne rotation per prompt	Gire o analógico esquerdo [Joystick] para acompanhar\nos comandos na tela.\nUma rotação por comando.
+590		2	Step into the glowing light and press\n[R2Button] to save the game.	Entre na luz brilhante e pressione\n[R2Button] para salvar o jogo.
+591		2	Hold down [CircleButton] to swing on the rope.	Segure [CircleButton] para se balançar na corda.
+592		2	Position yourself next to the edge of the \nwall and press [XButton] to jump.	Posicione-se próximo à borda da\nparede e pressione [XButton] para saltar.
+593		2	Select Blade of Artemis on/off by\nholding [L1Button] + [R1Button].	Ative ou desative a Lâmina de Ártemis\nsegurando [L1Button] + [R1Button].
+594		2	Use Zeus' Fury to destroy all enemies.\nTo select, press the down directional\nbutton[DownButton].Press [L2Button] to fire.	Use a Fúria de Zeus e destrua os inimigos.\nPara selecionar, use o botão direcional para\nbaixo [DownButton]. Dispare com [L2Button].
+595		2	Hold down [L2Button] to aim Medusa's Gaze, while\npressing [SquareButton] to fire. Freeze and smash\nall minotaurs to progress.	Segure [L2Button] para mirar o Olhar de Medusa,\nenquanto pressiona [SquareButton] para disparar. Congele\ne esmague todos os Minotauros para avançar.
+596		2	[*1]Kick\nhold [R2Button] and charge [XButton].	[*1]Chute\nsegure [R2Button] e carregue [XButton].
+597		2	Select POSEIDON'S RAGE by pressing the right\ndirectional button [RightButton].\nPress [L2Button] to activate the attack.	Selecione IRA DE POSEIDON pressionando o botão\ndirecional para a direita [RightButton].\nPressione [L2Button] para ativar o ataque.
+598		2	Select ZEUS' FURY by pressing the\ndown directional button [DownButton].\nPress [L2Button] to activate the attack.	Selecione FÚRIA DE ZEUS pressionando o botão\ndirecional para baixo [DownButton].\nPressione [L2Button] para ativar o ataque.
+599		2	Pull back on the left stick [Joystick]\nand press [XButton], [XButton] to double back jump.	Puxe o analógico esquerdo [Joystick] para trás\ne pressione [XButton], [XButton] para dar\num salto duplo para trás.
+601		2	SHIPWRECKED VESSEL	EMBARCAÇÃO NAUFRAGADA
+602		2	THE HYDRA ATTACKS	O ATAQUE DA HIDRA
+603		2	DOCKS OF ATHENS	DOCAS DE ATENAS
+604		2	FORTRESS OF ATHENS	FORTALEZA DE ATENAS
+605		2	ATHENS BATTLEGROUND	CAMPO DE BATALHA DE ATENAS
+606		2	ATHENS TOWN SQUARE	PRAÇA DE ATENAS
+607		2	TUNNEL PASSAGE	PASSAGEM DO TÚNEL
+608		2	TREASURE ROOM	SALA DO TESOURO
+609		2	RETURN TO TOWN SQUARE	RETORNO À PRAÇA DE ATENAS
+610		2	TEMPLE OF THE ORACLE	TEMPLO DO ORÁCULO
+611		2	THE PATH TO THE ORACLE	O CAMINHO PARA O ORÁCULO
+612		2	SUICIDE BLUFF	PENHASCO DO SUICÍDIO
+613		2	ATHENS BATTLEGROUND	CAMPO DE BATALHA DE ATENAS
+614		2	DESERT OF LOST SOULS	DESERTO DAS ALMAS PERDIDAS
+615		2	PANDORA'S BRIDGE	PONTE DE PANDORA
+616		2	TEMPLE OF THE CRYSTAL EYE	TEMPLO DO OLHO DE CRISTAL
+617		2	CHALLENGE OF ATLAS	DESAFIO DE ATLAS
+618		2	THE PATH TO ATLAS	O CAMINHO PARA ATLAS
+619		2	THE CLIFFS OF ATLAS	OS PENHASCOS DE ATLAS
+620		2	POSEIDON'S CHALLENGE	DESAFIO DE POSEIDON
+621		2	POSEIDON'S SACRIFICE	SACRIFÍCIO DE POSEIDON
+622		2	POSEIDON'S CHAMBER	CÂMARA DE POSEIDON
+623		2	FLOODED PASSAGE	PASSAGEM INUNDADA
+624		2	AMPHITRITE'S TEMPLE	TEMPLO DE ANFITRITE
+625		2	CHAMBER OF THE GODS	CÂMARA DOS DEUSES
+626		2	THE HALL OF HADES	O SALÃO DE HADES
+627		2	THE CHAMBER OF HADES	A CÂMARA DE HADES
+628		2	BLADES OF HADES	LÂMINAS DE HADES
+629		2	MINOTAUR'S NEST	NINHO DO MINOTAURO
+630		2	THE CLIFFS OF MADNESS	OS PENHASCOS DA LOUCURA
+631		2	THE BLUFFS OF MADNESS	OS ROCHEDOS DA LOUCURA
+632		2	THE TRAPS OF MADNESS	AS ARMADILHAS DA LOUCURA
+633		2	THE CAVE OF MADNESS	A CAVERNA DA LOUCURA
+634		2	THE ARCHITECT'S TOMB	A TUMBA DO ARQUITETO
+635		2	ZEUS MOUNTAIN	MONTANHA DE ZEUS
+636		2	THE PATH OF HADES	O CAMINHO DE HADES
+637		2	STYX BELOW	ESTIGE ABAIXO
+638		2	BRIDGE OF HADES	PONTE DE HADES
+639		2	ORACLE'S TEMPLE (DESTROYED)	TEMPLO DO ORÁCULO (DESTRUÍDO)
+640		2	FINAL BATTLE	BATALHA FINAL
+641		2	OLYMPUS	OLIMPO
+700		2	[*1] [IconBlade] BLADES OF CHAOS\n [*1]\nW1H\nmagical blades forged in the depths of Hades	[*1] [IconBlade] LÂMINAS DO CAOS\n [*1]\nW1H\nlâminas mágicas forjadas nas profundezas\ndo Hades
+701		2	Icarus Lift\n[XButton], [XButton]\nW1\ndouble jump	Impulso de Ícaro\n[XButton], [XButton]\nW1\nsalto duplo
+702		2	Ascension\nHold [TriangleButton]\nW1\nhold [TriangleButton] to launch enemies\nand Kratos into the air	Ascensão\nSegure [TriangleButton]\nW1\nsegure [TriangleButton] para lançar inimigos\ne Kratos no ar
+703		2	Orion's Harpoon\nTap [CircleButton] \nW1\nlaunch enemy and tap [CircleButton] to\nslam them back to the ground	Arpão de Órion\nToque [CircleButton]\nW1\nlance o inimigo e toque [CircleButton] para\narremessá-lo de volta ao chão
+704		2	Hades Reverse\nTap [L1Button]\nW1\ntap [L1Button] just before enemy's\nattack connects to parry	Reverso de Hades\nToque [L1Button]\nW1\ntoque [L1Button] logo antes do ataque\ninimigo acertar para aparar
+705		2	Plume of Prometheus\n[SquareButton], [SquareButton], [TriangleButton]\nW1\nquick and powerful combo	Pluma de Prometeu\n[SquareButton], [SquareButton], [TriangleButton]\nW1\ncombo rápido e poderoso
+706		2	Apollo's Ascension\nHold [L1Button] + [XButton]\nW2\nsimultaneously launches enemies\nand Kratos into the air 	Ascensão de Apolo\nSegure [L1Button] + [XButton]\nW2\nlança simultaneamente inimigos\ne Kratos no ar
+707		2	Apollo's Offensive (Air)\nHold [L1Button] + [XButton]\nW2\nslam enemies back to the ground\nwith this powerful attack	Ofensiva de Apolo (Ar)\nSegure [L1Button] + [XButton]\nW2\narremesse inimigos de volta ao chão\ncom este ataque poderoso
+708		2	Hermes Rush \n[R1Button]\nW2\nground dash attack	Investida de Hermes\n[R1Button]\nW2\nataque de investida no solo
+709		2	Hermes Stomp (Air)\n[R1Button]\nW2\nair attack that drives Kratos\nquickly to the ground	Pisada de Hermes (Ar)\n[R1Button]\nW2\nataque aéreo que leva Kratos\nrapidamente ao chão
+710		2	Cyclone of Chaos\nHold [L1Button] + [SquareButton]\nW3\n360 spin attack	Ciclone do Caos\nSegure [L1Button] + [SquareButton]\nW3\nataque giratório em 360 graus
+711		2	Cyclone of Chaos (Air)\nHold [L1Button] + [SquareButton]\nW3\n360 spin attack in the air	Ciclone do Caos (Ar)\nSegure [L1Button] + [SquareButton]\nW3\nataque giratório em 360 graus no ar
+712		2	Spirit of Hercules\n[TriangleButton], [TriangleButton], [TriangleButton]\nW3\npowerful but slow combo	Espírito de Hércules\n[TriangleButton], [TriangleButton], [TriangleButton]\nW3\ncombo poderoso, porém lento
+713		2	Valor of Hercules\n[TriangleButton], [TriangleButton], [SquareButton]\nW3\npowerful but slow combo	Valor de Hércules\n[TriangleButton], [TriangleButton], [SquareButton]\nW3\ncombo poderoso, porém lento
+714		2	Hades Revenge\n[SquareButton] or [TriangleButton] or [R1Button]\nW3\nuse this attack after parrying your foe	Vingança de Hades\n[SquareButton] ou [TriangleButton] ou [R1Button]\nW3\nuse este ataque após aparar seu inimigo
+715		2	Rising Helios \nHold [L1Button] + [TriangleButton]\nW4\nmulti hit attack that targets a single enemy	Ascensão de Hélios\nSegure [L1Button] + [TriangleButton]\nW4\nataque de múltiplos golpes em um único inimigo
+716		2	Falling Helios (Air)\nHold [L1Button] + [TriangleButton]\nW4\nmulti hit air attack that targets a single enemy	Queda de Hélios (Ar)\nSegure [L1Button] + [TriangleButton]\nW4\nataque aéreo de múltiplos golpes\nem um único inimigo
+717		2	Hermes Fury \n[R1Button], [R1Button], [R1Button]\nW4\nmulti hit dash attack 	Fúria de Hermes\n[R1Button], [R1Button], [R1Button]\nW4\nataque de investida com múltiplos golpes
+718		2	Achilles' Flip\nRight Stick + [XButton]\nW4\nwhile evading press [XButton] to attack	Salto de Aquiles\nAnalógico Direito + [XButton]\nW4\nao esquivar pressione [XButton] para atacar
+719		2	Lance Of the Furies\nHold [L1Button] + [CircleButton]\nW5\ncontinue to hold [CircleButton] for\nan even greater attack	Lança das Fúrias\nSegure [L1Button] + [CircleButton]\nW5\ncontinue segurando [CircleButton] para\num ataque ainda maior
+720		2	Lance Of the Furies (Air)\nHold [L1Button] + [CircleButton]\nW5\nin air continue to hold [CircleButton]\nfor an even greater attack	Lança das Fúrias (Ar)\nSegure [L1Button] + [CircleButton]\nW5\nno ar continue segurando [CircleButton]\npara um ataque ainda maior
+721		2	Might of Hercules\n[SquareButton], Hold [SquareButton]\nW5\nhold [SquareButton] during combo to\nunleash powerful attack	Força de Hércules\n[SquareButton], Segure [SquareButton]\nW5\nsegure [SquareButton] durante o combo para\ndesferir um ataque poderoso
+722		2	[*1] [IconHelmet] RAGE OF THE GODS\n [*1]\nW2\nsummon the power of the gods\nto defeat your enemies	[*1] [IconHelmet] IRA DOS DEUSES\n [*1]\nW2\ninvoque o poder dos deuses\npara derrotar seus inimigos
+723		2	God Mode Activate\n[L3] + [R3]\nW2\ndepress left stick and right stick\n([L3] and [R3]) to activate rage of the gods!	Ativar Modo Deus\n[L3] + [R3]\nW2\npressione os analógicos esquerdo e direito\n([L3] e [R3]) para ativar a Ira dos Deuses!
+724		2	Tempest of the Fates\n[SquareButton], [SquareButton], [SquareButton] Hold\nW4\npowerful space clearing attack	Tempestade dos Destinos\n[SquareButton], [SquareButton], Segure [SquareButton]\nW4\nataque poderoso que limpa a área
+725		2	[*1] [IconTrident] POSEIDON'S TRIDENT\n [*1]\nS1H\nbreathe underwater indefinitely with this\ngift from lord Poseidon	[*1] [IconTrident] TRIDENTE DE POSEIDON\n [*1]\nS1H\nrespire debaixo d'água indefinidamente com esta\ndádiva do Senhor Poseidon
+726		2	Swim Down\nHold [SquareButton]\nS1\nunderwater hold [SquareButton] to dive	Mergulhar\nSegure [SquareButton]\nS1\ndebaixo d'água segure [SquareButton] para mergulhar
+727		2	Swim Up\nHold [TriangleButton] or [XButton]\nS1\nunderwater hold [TriangleButton] or [XButton] to surface	Subir à Superfície\nSegure [TriangleButton] ou [XButton]\nS1\ndebaixo d'água segure [TriangleButton] ou [XButton] para subir
+728		2	Swim Dash\nhold [R1Button]\nS1\nhold [R1Button] then release to dash\nbreaks underwater barriers	Investida Subaquática\nsegure [R1Button]\nS1\nsegure [R1Button] e solte para investir\nquebra barreiras subaquáticas
+729		2	[*1] [IconLightning] POSEIDON'S RAGE\n [*1]\nL1H\nattack multiple foes at once with this \npowerful gift from lord Poseidon	[*1] [IconLightning] IRA DE POSEIDON\n [*1]\nL1H\nataque vários inimigos de uma vez com esta\npoderosa dádiva do Senhor Poseidon
+730		2	Poseidon's Rage\n[L2Button]\nL1\nactivate attack by pressing [L2Button]	Ira de Poseidon\n[L2Button]\nL1\native o ataque pressionando [L2Button]
+731		2	Poseidon's Rage (Air)\n[L2Button]\nL1\nwhile in air activate attack \nby pressing [L2Button]	Ira de Poseidon (Ar)\n[L2Button]\nL1\nno ar, ative o ataque\npressionando [L2Button]
+732		2	Wrath of Poseidon\n[L2Button], [CircleButton]\nL2\npress [L2Button] then rapidly press [CircleButton]\nto activate this powerful attack	Cólera de Poseidon\n[L2Button], [CircleButton]\nL2\npressione [L2Button] e depois pressione [CircleButton]\nrapidamente para ativar este ataque poderoso
+733		2	[*1] [IconMedusa] MEDUSA'S GAZE\n [*1]\nM1H\nturn enemies to stone with \nthis powerful weapon	[*1] [IconMedusa] OLHAR DE MEDUSA\n [*1]\nM1H\ntransforme inimigos em pedra com\nesta arma poderosa
+734		2	Gorgon Torrent\nHold [L2Button] + Hold [SquareButton]\nM1\nturns enemies to stone	Torrente da Górgona\nSegure [L2Button] + Segure [SquareButton]\nM1\ntransforma inimigos em pedra
+735		2	Gorgon Flash\nHold [L2Button] + [TriangleButton]\nM2\nrapidly freezes enemies	Clarão da Górgona\nSegure [L2Button] + [TriangleButton]\nM2\npetrifica inimigos rapidamente
+736		2	Gorgon Flash (Air)\nHold [L2Button] \nM2\nfreeze enemies in the air	Clarão da Górgona (Ar)\nSegure [L2Button]\nM2\npetrifica inimigos no ar
+737		2	Gorgon Rage\nHold [L2Button] + Hold [CircleButton]\nM3\nfreezes all enemies at once	Fúria da Górgona\nSegure [L2Button] + Segure [CircleButton]\nM3\npetrifica todos os inimigos de uma vez
+738		2	[*1] [IconThunderbolt] ZEUS' FURY\n [*1]\nT1H\nattack enemies from a distance \nusing Zeus' powerful thunderbolts	[*1] [IconThunderbolt] FÚRIA DE ZEUS\n [*1]\nT1H\nataque inimigos à distância\nusando os poderosos raios de Zeus
+739		2	Zeus' Fury\nHold [L2Button] + [SquareButton]\nT1\nhurls powerful thunderbolts at enemies	Fúria de Zeus\nSegure [L2Button] + [SquareButton]\nT1\narremessa raios poderosos nos inimigos
+740		2	Zeus' Fury (Air)\n[L2Button]\nT1\nhurl thunderbolts in the air	Fúria de Zeus (Ar)\n[L2Button]\nT1\narremesse raios no ar
+741		2	Might of Zeus\nHold [L2Button] + hold [TriangleButton]\nT2\ncharge up thunderbolts for a massive attack	Poder de Zeus\nSegure [L2Button] + segure [TriangleButton]\nT2\ncarregue raios para um ataque devastador
+742		2	[*1] [IconBerserk] BLADE OF ARTEMIS\n [*1]\nB1H\nuse this ancient blade to dismember\nyour enemies at close range	[*1] [IconBerserk] LÂMINA DE ÁRTEMIS\n [*1]\nB1H\nuse esta lâmina ancestral para desmembrar\nseus inimigos a curta distância
+743		2	Sword summon \nHold [L1Button] + [R1Button]\nB1\nsummons the Blade of Artemis	Invocar Espada\nSegure [L1Button] + [R1Button]\nB1\ninvoca a Lâmina de Ártemis
+744		2	Sword summon (Air)\nHold [L1Button] + [R1Button]\nB1\nsummons Blade of Artemis in air	Invocar Espada (Ar)\nSegure [L1Button] + [R1Button]\nB1\ninvoca a Lâmina de Ártemis no ar
+745		2	Sword Sheath\nHold [L1Button] + [R1Button]\nB1\nswitches back to Blades of Chaos	Embainhar Espada\nSegure [L1Button] + [R1Button]\nB1\nalterna de volta para as Lâminas do Caos
+746		2	Wrath of Artemis\nHold [L1Button] + [XButton]\nB1\nmulti hit sword spin	Ira de Ártemis\nSegure [L1Button] + [XButton]\nB1\ngiro de espada com múltiplos golpes
+747		2	Revenge of Artemis\nHold [L1Button] + [SquareButton]\nB1\nslow and powerful multi hitting attack	Vingança de Ártemis\nSegure [L1Button] + [SquareButton]\nB1\nataque lento e poderoso de múltiplos golpes
+748		2	Ascension of Artemis\nHold [L1Button] + Hold [TriangleButton]\nB1\nlaunch enemies and Kratos into the air	Ascensão de Ártemis\nSegure [L1Button] + Segure [TriangleButton]\nB1\nlança inimigos e Kratos no ar
+749		2	Retribution of Artemis\nHold [L1Button] + [CircleButton]\nB1 \nmost powerful of all sword attacks	Retribuição de Ártemis\nSegure [L1Button] + [CircleButton]\nB1 \no mais poderoso de todos os ataques de espada
+750		2	[*1] [IconRaiseDead] ARMY OF HADES\n [*1]\nR1H\nsummon the souls of the \ndead to fight at your side	[*1] [IconRaiseDead] EXÉRCITO DE HADES\n [*1]\nR1H\ninvoque as almas dos\nmortos para lutar ao seu lado
+751		2	Army of Hades\n[L2Button]\nR1\npress [L2Button] to summon the souls of the dead	Exército de Hades\n[L2Button]\nR1\npressione [L2Button] para invocar as almas dos mortos
+752		2	Army of Hades (Air)\n[L2Button]\nR1\npress [L2Button] to summon the souls\nof the dead in air	Exército de Hades (Ar)\n[L2Button]\nR1\npressione [L2Button] para invocar as almas\ndos mortos no ar
+780		2	[*1] [IconSword] BLADE OF THE GODS\n [*1]\nW1H\na magical sword sent by the gods\nof Olympus	[*1] [IconSword] LÂMINA DOS DEUSES\n [*1]\nW1H\numa espada mágica enviada pelos deuses\ndo Olimpo
+781		2	Zeus' Gift\nHold [L1Button] + [XButton]\nW1	Dádiva de Zeus\nSegure [L1Button] + [XButton]\nW1
+782		2	Poseidon's Gift\nHold [L1Button] + [SquareButton]\nW1	Dádiva de Poseidon\nSegure [L1Button] + [SquareButton]\nW1
+783		2	Athena's Gift\nHold [L1Button] + [TriangleButton]\nW1	Dádiva de Atena\nSegure [L1Button] + [TriangleButton]\nW1
+784		2	Hades' Gift\nHold [L1Button] + [CircleButton]\nW1	Dádiva de Hades\nSegure [L1Button] + [CircleButton]\nW1
+797		2	[*1] [IconAthena] ATHENA'S BLADES\n [*1]\nW1H\nAthena has replaced the blades of chaos\nwith her own magical weapon	[*1] [IconAthena] LÂMINAS DE ATENA\n [*1]\nW1H\nAtena substituiu as Lâminas do Caos\npor sua própria arma mágica
+798		2	[*1]    [IconQuestionMark]    [IconQuestionMark]    [IconQuestionMark]    [IconQuestionMark]\n [*1]\nX\nLocked	[*1]    [IconQuestionMark]    [IconQuestionMark]    [IconQuestionMark]    [IconQuestionMark]\n [*1]\nX\nBloqueado
+799		2	        ?  ?  ?  ?\n [*1]\nX\nLocked	        ?  ?  ?  ?\n [*1]\nX\nBloqueado
+801		2	The Aegean Sea*\n0	O Mar Egeu*\n0
+802		2	The Gates of Athens\n0	Os Portões de Atenas\n0
+803		2	The Road to Athens\n0	A Estrada para Atenas\n0
+804		2	Athens Town Square\n0	Praça de Atenas\n0
+805		2	Rooftops of Athens\n0	Telhados de Atenas\n0
+806		2	Temple of the Oracle\n0	Templo do Oráculo\n0
+807		2	The sewers of Athens\n0	Os Esgotos de Atenas\n0
+808		2	Desert of Lost Souls\n0	Deserto das Almas Perdidas\n0
+809		2	Pandora's Temple\n0	Templo de Pandora\n0
+810		2	The Rings of Pandora\n0	Os Anéis de Pandora\n0
+811		2	The challenge of Atlas\n0	O Desafio de Atlas\n0
+812		2	The Challenge of Poseidon\n0	O Desafio de Poseidon\n0
+813		2	The Challenge of Hades\n0	O Desafio de Hades\n0
+814		2	The ascent to the Cliffs\n0	A Subida aos Penhascos\n0
+815		2	The Cliffs of Madness\n0	Os Penhascos da Loucura\n0
+816		2	The Architect's Tomb\n0	A Tumba do Arquiteto\n0
+817		2	The Path Of Hades\n0	O Caminho de Hades\n0
+818		2	Mount Olympus\n0	Monte Olimpo\n0
+900		2	The Making of God of War\nSM03\nLearn how God of War went from single idea\nto finished game.\nPress [XButton] to play.	Os Bastidores de God of War\nSM03\nSaiba como God of War passou de uma ideia\nao jogo finalizado.\nPressione [XButton] para assistir.
+901		2	God of War Trailers\nSM21,25\nInternet trailers used to introduce God of War.\nPress [XButton] to play Trailer 1.\nPress [SquareButton] to play Trailer 2.	Trailers de God of War\nSM21,25\nTrailers de internet que apresentaram o jogo.\nPressione [XButton] para assistir ao Trailer 1.\nPressione [SquareButton] para assistir ao Trailer 2.
+902		2	Credits\nEM20\nThe Creative Team behind God of War.\n [*1]\nPress [XButton] to play.\nThe Creative Team behind God of War.\nBeat the game to unlock.	Créditos\nEM20\nA Equipe Criativa por trás de God of War.\n [*1]\nPressione [XButton] para assistir.\nA Equipe Criativa por trás de God of War.\nConclua o jogo para desbloquear.
+903		2	Deleted Levels\nEM06\nSee levels that were cut from God of War.\n [*1]\nPress [XButton] to play.\nSee levels that were cut from God of War.\nBeat the game to unlock.	Fases Excluídas\nEM06\nVeja fases que foram cortadas de God of War.\n [*1]\nPressione [XButton] para assistir.\nVeja fases que foram cortadas de God of War.\nConclua o jogo para desbloquear.
+904		2	Heroic Possibilities\nEM12\nSee how Kratos was designed and created.\n [*1]\nPress [XButton] to play.\nSee the evolution of Kratos.\nBeat the game to unlock.	Possibilidades Heroicas\nEM12\nVeja como Kratos foi projetado e criado.\n [*1]\nPressione [XButton] para assistir.\nVeja a evolução de Kratos.\nConclua o jogo para desbloquear.
+905		2	Visions of Ancient Greece\nEM14\nSee level concepts for God of War.\n [*1]\nPress [XButton] to play.\nSee how the levels of God of War\nwere designed.\nBeat the game to unlock.	Visões da Grécia Antiga\nEM14\nVeja conceitos de fases para God of War.\n [*1]\nPressione [XButton] para assistir.\nVeja como as fases de God of War\nforam projetadas.\nConclua o jogo para desbloquear.
+906		2	Monsters of Myth\nEM10\nSee the monster concepts for God of War.\n [*1]\nPress [XButton] to play.\nSee how the monsters of God of War\nwere designed.\nBeat the game to unlock.	Monstros do Mito\nEM10\nVeja os conceitos de monstros para God of War.\n [*1]\nPressione [XButton] para assistir.\nVeja como os monstros de God of War\nforam projetados.\nConclua o jogo para desbloquear.
+907		2	The Birth of the Beast\nEM16\nDiscover a secret from Kratos' past.\nCould this be his next adventure?\nPress [XButton] to play.\nDiscover a secret from Kratos' past.\nCould this be his next adventure?\nBeat the game to unlock.	O Nascimento da Fera\nEM16\nDescubra um segredo do passado de Kratos.\nPoderia ser esta sua próxima aventura?\nPressione [XButton] para assistir.\nDescubra um segredo do passado de Kratos.\nPoderia ser esta sua próxima aventura?\nConclua o jogo para desbloquear.
+908		2	God Mode\nE\nThe most difficult version of God of War.\nAdvanced players only.\nSelect from New Game menu.\nThe most difficult version of God of War.\nAdvanced players only.\nBeat the game to unlock	Modo Deus\nE\nA versão mais difícil de God of War.\nApenas para jogadores avançados.\nSelecione no menu Novo Jogo.\nA versão mais difícil de God of War.\nApenas para jogadores avançados.\nConclua o jogo para desbloquear.
+909		2	Character Graveyard\nEG\nVisit the Character Graveyard and see 3D\nmodels that did not make it into the game.\nPress [XButton] to begin.\nVisit the Character Graveyard and see 3D\nmodels that did not make it into the game.\nBeat the game to unlock.	Cemitério de Personagens\nEG\nVisite o Cemitério de Personagens e veja modelos\n3D que não entraram no jogo.\nPressione [XButton] para começar.\nVisite o Cemitério de Personagens e veja modelos\n3D que não entraram no jogo.\nConclua o jogo para desbloquear.
+910		2	Challenge of the Gods\nEA\n10 Rooms, 10 challenges.\nCan you make it to the end?\nPress [XButton] to play.\n10 Rooms, 10 challenges.\nCan you make it to the end?\nBeat the game to unlock.	Desafio dos Deuses\nEA\n10 Salas, 10 desafios.\nVocê consegue chegar até o fim?\nPressione [XButton] para jogar.\n10 Salas, 10 desafios.\nVocê consegue chegar até o fim?\nConclua o jogo para desbloquear.
+911		2	In-Game Movies\nES\nWatch All the In-Game Movies.\n [*1]\nPress [XButton] to play.\nWatch All the In-Game Movies.\nBeat the game to unlock.	Cenas do Jogo\nES\nAssista a Todas as Cenas do Jogo.\n [*1]\nPressione [XButton] para assistir.\nAssista a Todas as Cenas do Jogo.\nConclua o jogo para desbloquear.
+912		2	A Secret Revealed\nHM17\nDiscover the secret of Kratos' family.\nWhere will this discovery lead?\nPress [XButton] to play.\nDiscover the secret of Kratos' family.\nWhere will this discovery lead?\nBeat God Mode to unlock.	Um Segredo Revelado\nHM17\nDescubra o segredo da família de Kratos.\nAonde levará esta descoberta?\nPressione [XButton] para assistir.\nDescubra o segredo da família de Kratos.\nAonde levará esta descoberta?\nConclua o Modo Deus para desbloquear.
+913		2	The Fate of the Titan\nHM18\nWhat has become of Kronos the Titan?\n [*1]\nPress [XButton] to play.\nWhat has become of Kronos the Titan?\nBeat God Mode to unlock.	O Destino do Titã\nHM18\nO que aconteceu com Cronos, o Titã?\n [*1]\nPressione [XButton] para assistir.\nO que aconteceu com Cronos, o Titã?\nConclua o Modo Deus para desbloquear.
+914		2	Additional Costumes\nA\nNew costumes for Kratos.\n [*1]\nSelect a costume from New Game menu.\nNew costumes for Kratos.\nBeat the Challenge of the Gods to unlock.	Trajes Adicionais\nA\nNovos trajes para Kratos.\n [*1]\nSelecione um traje no menu Novo Jogo.\nNovos trajes para Kratos.\nConclua o Desafio dos Deuses para desbloquear.
+915		2	Secret Message #1\nGM24\nGod Mode Finale Message.\n [*1]\nPress [XButton] to play.\n [*1]\n??????	Mensagem Secreta 1\nGM24\nMensagem Final do Modo Deus.\n [*1]\nPressione [XButton] para assistir.\n [*1]\n??????
+916		2	Secret Message #2\nFM19\nEaster Egg Message.\n [*1]\nPress [XButton] to play.\n [*1]\n??????	Mensagem Secreta 2\nFM19\nMensagem Secreta Oculta.\n [*1]\nPressione [XButton] para assistir.\n [*1]\n??????
+1001		2	There is a handle on the altar.\nWill you take it?\n----\n*Yes\nNo	Há uma alavanca no altar.\nDeseja pegá-la?\n----\n*Sim\nNão
+1002		2	Will you place the shield into the carving?\n----\n*Yes\nNo	Deseja colocar o escudo na escultura?\n----\n*Sim\nNão
+1003		2	Do you want to use the Muse Key?\n----\n*Yes\nNo	Deseja usar a Chave das Musas?\n----\n*Sim\nNão
+1004		2	Do you want to use the Muse Keys?\n----\n*Yes\nNo	Deseja usar as Chaves das Musas?\n----\n*Sim\nNão
+1005		2	Will you use the handle on the crank?\n----\n*Yes\nNo	Deseja usar a alavanca na manivela?\n----\n*Sim\nNão
+1006		2	Do you want to place the Cyclops Eye in the \nhole?\n----\n*Yes\nNo	Deseja colocar o Olho de Ciclope no\nencaixe?\n----\n*Sim\nNão
+1007		2	Will you use the key?\n----\n*Yes\nNo	Deseja usar a chave?\n----\n*Sim\nNão
+1008		2	A Gold shield rests on the altar. There is \na picture of Zeus carved into it. Will you \npick it up?\n----\n*Yes\nNo	Um escudo de Ouro repousa sobre o altar. Há\numa imagem de Zeus esculpida nele. Deseja\npegá-lo?\n----\n*Sim\nNão
+1009		2	A Silver shield rests on the altar. There is \na picture of Hades carved into it. Will you \npick it up?\n----\n*Yes\nNo	Um escudo de Prata repousa sobre o altar. Há\numa imagem de Hades esculpida nele. Deseja\npegá-lo?\n----\n*Sim\nNão
+1010		2	There is a handle lying at the dead soldier's\nfeet. Will you take it?\n----\n*Yes\nNo	Há uma alavanca caída aos pés do soldado\nmorto. Deseja pegá-la?\n----\n*Sim\nNão
+1011		2	Hades challenges you to make blood sacrifices \non his altars, before you can pass. \nDo you accept?\n----\n*Yes\nNo	Hades desafia você a fazer sacrifícios de sangue\nem seus altares antes de poder passar.\nVocê aceita?\n----\n*Sim\nNão
+1012		2	Do you want to use the skull key in the \ndoor lock?\n----\n*Yes\nNo	Deseja usar a chave de crânio na\nfechadura da porta?\n----\n*Sim\nNão
+1013		2	Do you want to use the key of the Captain?\n----\n*Yes\nNo	Deseja usar a Chave do Capitão?\n----\n*Sim\nNão
+1014		2	There is a key in her pocket, will you take it?\n----\n*Yes\nNo	Há uma chave no bolso dela, deseja pegá-la?\n----\n*Sim\nNão
+1015		2	You behold a map of the ancient world.\nWill you look at it?\n----\n*Yes\nNo	Você contempla um mapa do mundo antigo.\nDeseja olhá-lo?\n----\n*Sim\nNão
+1016		2	Do you want to place Aphrodite's \nnecklace on her statue?\n----\n*Yes\nNo	Deseja colocar o colar de Afrodite\nem sua estátua?\n----\n*Sim\nNão
+1017		2	Do you want to place Hera's \nnecklace on her statue?\n----\n*Yes\nNo	Deseja colocar o colar de Hera\nem sua estátua?\n----\n*Sim\nNão
+1018		2	Do you want to take the necklace?\n----\n*Yes\nNo	Deseja pegar o colar?\n----\n*Sim\nNão
+1019		2	Do you want to take the handle?\n----\n*Yes\nNo	Deseja pegar a alavanca?\n----\n*Sim\nNão
+2005		2	You have failed. Try again.	Você falhou. Tente novamente.
+2008		2	You have succeeded. Your next challenge awaits.	Você venceu. Seu próximo desafio o aguarda.
+2009		2	You have succeeded. Your next challenge awaits.	Você venceu. Seu próximo desafio o aguarda.
+2014		2	God Challenge (9 out of 10)\nKill 4 Cyclops before time runs out.	Desafio dos Deuses (9 de 10)\nMate 4 Ciclopes antes que o tempo acabe.
+2015		2	God Challenge (2 out of 10)\nKill all ARCHERS and UNDEAD SOLDIERS \nbefore time runs out.	Desafio dos Deuses (2 de 10)\nMate todos os ARQUEIROS e MORTOS-VIVOS\nantes que o tempo acabe.
+2016		2	God Challenge (6 out of 10)\nReach the center of the end platform\nbefore time runs out.	Desafio dos Deuses (6 de 10)\nAlcance o centro da plataforma final\nantes que o tempo acabe.
+2025		2	God Challenge (10 out of 10)\nKill enemies to make platform rise. Reach\nthe top platform to beat the challenge.	Desafio dos Deuses (10 de 10)\nMate inimigos para a plataforma subir. Alcance\na plataforma do topo para vencer o desafio.
+2028		2	God Challenges\nMoves and magic have been modified to suit\neach challenge.\n----\nGod Challenge (1 out of 10)\nKnock 8 enemies off the platform before\ntime runs out. \n----\nKilling an enemy will fail the challenge.	Desafios dos Deuses\nGolpes e magias foram modificados para se\nadequar a cada desafio.\n----\nDesafio dos Deuses (1 de 10)\nDerrube 8 inimigos da plataforma antes que\no tempo acabe.\n----\nMatar um inimigo fará você falhar no desafio.
+2044		2	God Challenge (5 out of 10)\nShoot all of the undead soldiers!\nDo not shoot the human soldiers!	Desafio dos Deuses (5 de 10)\nAtire em todos os soldados mortos-vivos!\nNão atire nos soldados humanos!
+2048		2	God Challenge (7 out of 10)\nRule #1: Kill all enemies.\nRule #2: Do not get hit	Desafio dos Deuses (7 de 10)\nRegra 1: Mate todos os inimigos.\nRegra 2: Não seja atingido.
+2049		2	God Challenge (4 out of 10)\nKill 4 minotaurs but none of\nthe undead soldiers.	Desafio dos Deuses (4 de 10)\nMate 4 Minotauros, mas nenhum dos\nsoldados mortos-vivos.
+2050		2	Congratulations you have beaten all\nof the God Challenges! 	Parabéns, você venceu todos\nos Desafios dos Deuses!
+2052		2	God Challenge (8 out of 10)\nKill all the enemies.	Desafio dos Deuses (8 de 10)\nMate todos os inimigos.
+2053		2	God Challenge (3 out of 10)\nBreak all the pots before\ntime runs out.	Desafio dos Deuses (3 de 10)\nQuebre todos os vasos antes que\no tempo acabe.
+3000		2	You gaze upon the bones of\nyour defeated foe.	Você contempla os ossos de\nseu inimigo derrotado.
+3001		2	You are finally free of your\nservitude to this insane war god.	Você está finalmente livre de sua\nservidão a este deus da guerra insano.
+3002		2	This is the throne of the God of War.\nTake your rightful place upon it.	Este é o trono do Deus da Guerra.\nAssuma o lugar que lhe pertence por direito.
+3003		2	A trophy of your many victories\nadorns your throne.	Um troféu de suas muitas vitórias\nadorna o seu trono.
+3024		2	This map has incredible detail...\nIt's almost as if it were alive.	Este mapa tem detalhes incríveis...\nÉ quase como se estivesse vivo.
+3026		2	[*1] CENTAUR ORIGINAL DESIGN\nI originally wanted the centaur to be a\nhellish, nightmarish style creature.\n----\nIn this first design, you can see he's\nwearing a tribal war mask.\n----\nHe also has all of his skin stripped off\nso you can just see tendons, meat, and veins.\n----\nBut - as you can see - we just didn't have\nthe texture resolution to pull this idea\noff.\n----\nInstead of being creepy and nasty,\nit looks muddy and unfinished. So we ended\nup scrapping this idea.	[*1] VISUAL ORIGINAL DO CENTAURO\nOriginalmente eu queria que o centauro fosse uma\ncriatura infernal, de pesadelo.\n----\nNeste primeiro conceito, você pode ver que ele\nusa uma máscara tribal de guerra.\n----\nEle também teve toda a pele arrancada\npara que se vissem apenas tendões, carne e veias.\n----\nMas - como você pode ver - não tínhamos\nresolução de textura para fazer essa ideia\nfuncionar.\n----\nEm vez de parecer sinistro e repulsivo,\nficou borrado e inacabado. Então acabamos\ndescartando essa ideia.
+3027		2	[*1] CYCLOPS VERSION 1 - FROG MAN\nThis was our first pass at the Cyclops.\n---- \nWe scrapped it because - as you can see -\nit sort of looked like a frog.\n----\nIt was a totally non-threatening design\nand I'm glad we killed it.	[*1] CICLOPE VERSÃO 1 - HOMEM-SAPO\nEsta foi nossa primeira tentativa de Ciclope.\n----\nNós a descartamos porque - como você pode ver -\nele meio que parecia um sapo.\n----\nEra um visual totalmente inofensivo\ne fico feliz por termos matado essa ideia.
+3028		2	[*1] CYCLOPS VERSION 2 - RED EYE\nWe were having a hard time getting the\nsingle eye of the Cyclops models to read.\n----\nIt was really hard for players to see\nthat the model only had one eye. So this\nmodel was an attempt to bring\n----\nthe single eye concept to the attention of\nplayers. However, this attempt fell short.\nIt just looked goofy.\n----\nIt kind of sucks that even our FINAL Cyclops\n- the one in the game now - still doesn't\nreally look like it has just one eye.\n----\nAh well, maybe next time.	[*1] CICLOPE VERSÃO 2 - OLHO VERMELHO\nEstávamos com dificuldade para fazer o único\nolho dos modelos de Ciclope ficar evidente.\n----\nEra muito difícil para os jogadores perceberem\nque o modelo tinha só um olho. Então este\nmodelo foi uma tentativa de chamar\n----\na atenção dos jogadores para o conceito de\num único olho. Porém, a tentativa falhou.\nFicou bobo demais.\n----\nÉ meio chato que mesmo o nosso Ciclope FINAL\n- o que está no jogo agora - ainda não\npareça de fato ter apenas um olho.\n----\nEnfim, talvez na próxima vez.
+3029		2	[*1] CYCLOPS VERSION 3 - HUMAN FACE\nI really like this guy. It creeps me out\nbecause it looks like a human face stuck\n----\nonto this beastly body.\nThe thing is, it didn't really fit the vibe\nof the game.\n----\nInstead, this Cyclops came across as sad\nand human. I actually felt sorry for it.	[*1] CICLOPE VERSÃO 3 - ROSTO HUMANO\nEu gosto muito desse cara. Ele me dá arrepios\nporque parece um rosto humano colado\n----\nnesse corpo bestial.\nO problema é que não combinava bem com o clima\ndo jogo.\n----\nEm vez disso, este Ciclope parecia triste\ne humano. Eu até senti pena dele.
+3030		2	[*1] CYCLOPS VERSION 4 - CARTOON CYCLOPS\nThis guy felt too cartoony for the game.\n----\nThis version is more like a character you'd see\nin a T-rated platformer.	[*1] CICLOPE VERSÃO 4 - CICLOPE CARTUNESCO\nEste cara parecia cartunesco demais para o jogo.\n----\nEsta versão lembra mais um personagem que você\nveria em um jogo de plataforma infantojuvenil.
+3031		2	[*1] CYCLOPS VERSION 5 - ACTION FIGURE\nThis version was pretty neat, but it was just\ntoo cartoony. It felt like a toy.\n----\nThe skulls on the chest made it feel like one\nof the accessories you get when you buy\nan action figure.	[*1] CICLOPE VERSÃO 5 - BONECO DE AÇÃO\nEsta versão era bem legal, mas era cartunesca\ndemais. Parecia um brinquedo.\n----\nOs crânios no peito faziam parecer um daqueles\nacessórios que você ganha quando compra\num boneco de ação.
+3032		2	[*1] CYCLOPS VERSION 6 - PATCHWORK CYCLOPS\nNow this guy was nasty.\nI still think he was pretty cool.\n----\nLooking at him now, I'm wondering WHY\nwe didn't use him. I am sure there was\na good reason but I just can't recall.\n----\nSure, the eye looks bad, but that could\nhave been fixed. But the body texture\nis really cool.\n----\nBetter keep this guy in mind for\nfuture projects. He's great.	[*1] CICLOPE VERSÃO 6 - CICLOPE DE RETALHOS\nEsse cara sim era sinistro.\nEu ainda acho ele bem maneiro.\n----\nOlhando para ele agora, me pergunto POR QUE\nnão o usamos. Tenho certeza de que houve\num bom motivo, mas não consigo lembrar.\n----\nClaro, o olho está ruim, mas isso poderia\nter sido corrigido. Já a textura do corpo\né muito legal.\n----\nMelhor guardar esse cara na cabeça para\nprojetos futuros. Ele é ótimo.
+3033		2	[*1] KRATOS VERSION 1 - GIANT IN A DIAPER\nThis was a placeholder of the hero.\n----\nWe needed something to put in the game\nwhile we were still locking the design\nof Kratos.\n----\nThe model was always meant to be a throwaway\nmodel, but even so, I have no clue why the\nartists chose to model a fat guy wearing a diaper.\n----\nBoy, if Kratos only knew what he looked\nlike way back when.	[*1] KRATOS VERSÃO 1 - GIGANTE DE FRALDA\nEste era um modelo temporário do herói.\n----\nPrecisávamos de algo para colocar no jogo\nenquanto ainda definíamos o visual\nde Kratos.\n----\nO modelo sempre foi feito para ser descartado,\nmas não faço ideia de por que os artistas\nresolveram modelar um gordo de fralda.\n----\nNossa, se Kratos soubesse como ele era\nlá no começo.
+3034		2	[*1] KRATOS VERSION 2 - MEDIEVAL WARRIOR\nThis model looked too medieval for the Ancient\nGreek setting. Still, I like this guy.\n----\nI think he's kind of cool. There is something very\nheroic about him that works for me.	[*1] KRATOS VERSÃO 2 - GUERREIRO MEDIEVAL\nEste modelo parecia medieval demais para a\nGrécia Antiga. Ainda assim, gosto desse cara.\n----\nAcho ele bem legal. Há algo muito\nheroico nele que funciona para mim.
+3035		2	[*1] KRATOS VERSION 3 - DREADLOCKS\nOur first art director wanted this to be\nthe hero. I could tell he was really into\n----\nthis design so I tried to support it.\nBut it just didn't sit well with me.\nThis model is not brutal enough,\n----\nnot vicious enough, to be the star of\nGOD OF WAR. I'm glad we changed it, even\nthough I think it pissed off the art director.	[*1] KRATOS VERSÃO 3 - DREADLOCKS\nNosso primeiro diretor de arte queria que este\nfosse o herói. Dava para ver que ele adorava\n----\nesse visual, então tentei apoiar.\nMas simplesmente não me convencia.\nEste modelo não é brutal o bastante,\n----\nnem feroz o bastante para ser o astro de\nGOD OF WAR. Que bom que mudamos, mesmo\nachando que irritou o diretor de arte.
+3036		2	[*1] KRATOS VERSION 4 - COOL ARMOR KRATOS\nThis is my favorite design for Kratos.\nWe could not use it however, because there was\n----\ntoo much detail in the armor.\nWhen we put this in the game, amid the detailed\nbackgrounds, the hero did not look very good.\n----\nMaybe if we make another Kratos game - on more\npowerful hardware - we can use this cool outfit\nand it will look better on newer technology.	[*1] KRATOS VERSÃO 4 - ARMADURA ESTILOSA\nEste é o meu visual favorito para Kratos.\nNão pudemos usá-lo, porém, porque havia\n----\ndetalhes demais na armadura. Quando a\ncolocamos no jogo, em meio a cenários tão\ndetalhados, o herói não ficava muito bom.\n----\nTalvez, se fizermos outro jogo de Kratos em um\nhardware mais potente, possamos usar este\ntraje, e ele ficará melhor.
+3037		2	[*1] KRATOS VERSION 5 - BLUE TATTOO\nThis was almost the final Kratos design.\n----\nI really wanted red tattoos with white\nskin, but we felt that color scheme was\ntoo cliche. So we decided on blue.\n----\nIt was blue for a while, but I just\ncould not live with it. My gut\nsaid red tattoos were the way to go.\n----\nLooking at it now, I am glad we changed \nit, as I like the red tattoos much\nbetter.	[*1] KRATOS VERSÃO 5 - TATUAGEM AZUL\nEste foi quase o visual final de Kratos.\n----\nEu queria muito tatuagens vermelhas com pele\nbranca, mas achamos que esse esquema de cores\nera clichê demais. Então optamos pelo azul.\n----\nFicou azul por um tempo, mas eu simplesmente\nnão conseguia engolir. Meu instinto\ndizia que tatuagens vermelhas eram o caminho.\n----\nOlhando agora, fico feliz que tenhamos mudado,\npois gosto muito mais das tatuagens\nvermelhas.
+3038		2	[*1] MEDUSA VERSION 1 - QUINTUPLE FEET\nThe main thing to notice is her feet.\n----\nIn the final game she has no feet, just a tail.\nAnimating five feet slithering all around\njust proved to be too much.\n----\nAlso, note that this character has nipples.\nShe was created at the start of the game\nand all the female monsters had nipples.\n----\nAnd the Cyclops even had a penis!\nI really wanted the monsters to come off\nlike wild animals, like things you would see\n----\nat the zoo. So I thought those elements helped.\nEnd of the day, we got to keep the nipples but\nwe lost the penis on the Cyclops.\n----\nPoor Cyclops.	[*1] MEDUSA VERSÃO 1 - CINCO PÉS\nO principal a notar são os pés dela.\n----\nNo jogo final ela não tem pés, apenas uma cauda.\nAnimar cinco pés rastejando por toda parte\nacabou se mostrando trabalho demais.\n----\nAlém disso, note que esta personagem tem\nmamilos. Ela foi criada no início do jogo e\ntodos os monstros femininos tinham mamilos.\n----\nE o Ciclope tinha até um pênis!\nEu queria muito que os monstros parecessem\nanimais selvagens, como coisas que você veria\n----\nno zoológico. Então achei que isso ajudava.\nNo fim das contas, pudemos manter os\nmamilos, mas perdemos o pênis do Ciclope.\n----\nPobre Ciclope.
+3039		2	[*1] SKELETON VERSION 1 - OLD SCHOOL\nInspired by the action-adventure movies\nmany of us grew up with, this was\n----\nour first skeleton/zombie/undead soldier.\nEnd of the day, we felt this was just too\nplain of a design for today's audience.\n----\nIt was a hard call as this simpler design\nreally resonated with those who had grown\nup with the adventure flicks of the 1970's...\n----\nBut we wanted GOD OF WAR's characters to\nbe more original. So we scrapped the idea.	[*1] ESQUELETO VERSÃO 1 - CLÁSSICO\nInspirado nos filmes de ação e aventura\ncom que muitos de nós crescemos, este foi\n----\nnosso primeiro esqueleto/zumbi/soldado\nmorto-vivo. No fim das contas, sentimos que era\num visual simples demais para o público de hoje.\n----\nFoi uma decisão difícil, pois esse visual\nmais simples marcava muito quem cresceu\ncom os filmes de aventura dos anos 1970...\n----\nMas queríamos que os personagens\nde GOD OF WAR fossem mais\noriginais. Então descartamos a ideia.
+3040		2	[*1] SKELETON VERSION 2 - HELMET HEAD\nA really great design.\n----\nI love the skeleton head and how the bone\nitself is shaped like a Roman/Greek helmet.\n----\nIn the end, cool as the design was,\nit did not look all that good when we got\n5 - 8 of these guys on screen.\n----\nSo we went with something simpler.	[*1] ESQUELETO VERSÃO 2 - CABEÇA DE ELMO\nUm visual realmente ótimo.\n----\nAdoro a cabeça de esqueleto e como o próprio\nosso tem o formato de um elmo romano/grego.\n----\nNo fim, por mais legal que fosse o visual,\nnão ficava tão bom quando tínhamos\n5 - 8 desses caras na tela.\n----\nEntão optamos por algo mais simples.
+3041		1	Welcome to the [*1] CHARACTER GRAVEYARD.\nThis is where all of God of War's rejected\ncharacters go to die.\n----\nPress [R2Button] on each character\nto learn more about them.\n----\nPress the Select Button ([SelectButton]) and choose\nReturn To Treasures to leave the Graveyard.\n[*1]- David Jaffe, Game Director for GOD OF WAR	Bem-vindo ao [*1] CEMITÉRIO DE PERSONAGENS.\nÉ aqui que todos os personagens rejeitados\nde God of War vêm morrer.\n----\nPressione [R2Button] em cada personagem\npara saber mais sobre ele.\n----\nPressione o botão Select ([SelectButton]) e escolha\nVoltar aos Tesouros para sair do Cemitério.\n[*1]- David Jaffe, Diretor de Jogo de GOD OF WAR

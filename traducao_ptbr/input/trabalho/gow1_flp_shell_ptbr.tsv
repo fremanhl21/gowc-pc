@@ -1,0 +1,166 @@
+st_idx	run_idx	anchor	original	traducao
+0	1	NO	= Select	= Selecionar
+1	1	NO	Treasures	Tesouros
+2	1	NO	Load	Carregar
+3	1	NO	Options	Opções
+4	1	NO	New Game	Novo Jogo
+5	1	NO	Please re-insert to continue.	Reinsira para continuar.
+6	1	NO	The Disc has been removed.  	O disco foi removido.
+7	1	NO	Please insert a God of War disc.	Insira um disco de God of War.
+8	1	NO	Incorrect Disc.  	Disco incorreto.
+9	1	NO	Please insert a DUALSHOCK   2	Insira um controle DUALSHOCK   2
+9	3	NO	analog controller into	analógico na porta de
+9	5	NO	controller port 1 to continue.	controle 1 para continuar.
+10	1	NO	The DUALSHOCK   2	O controle DUALSHOCK   2
+10	3	NO	analog controller has been removed.  	analógico foi removido.
+11	1	NO	Please insert a DualShock 2 Controller.  	Insira um controle DualShock 2.
+12	1	NO	Incorrect Controller.  	Controle incorreto.
+13	1	NO	= Back	= Voltar
+14	1	NO	Return to Main Menu	Voltar ao Menu Principal
+15	1	NO	Vibration:	Vibração:
+16	1	YES	Controller Display	Controller Display
+17	1	NO	Sound Mode:	Modo de Som:
+18	1	NO	Mono	Mono
+19	1	NO	Stereo	Estéreo
+20	1	NO	Surround	Surround
+21	1	NO	SFX Volume	Vol. Efeitos
+22	1	NO	Music Volume	Vol. Música
+23	1	NO	Progressive Scan:	Varredura Progressiva:
+24	1	NO	Off	Não
+25	1	NO	On	Sim
+26	1	NO	Soften:	Suavizar:
+27	1	NO	Wide Screen:	Tela Ampla:
+28	1	NO	Options	Opções
+29	1	YES	Use Magic	Use Magic
+30	1	NO	Block	Bloquear
+31	1	NO	Pause	Pausar
+32	1	NO	Menus	Menus
+33	1	NO	Roll / Evade	Rolar / Esquivar
+34	1	NO	Heavy Attack	Ataque Pesado
+35	1	YES	Jump	Jump
+36	1	YES	Normal Attack	Normal Attack
+37	1	YES	Action / Interact	Action / Interact
+38	1	YES	Grab	Grab
+39	1	NO	Walk / Run	Andar / Correr
+40	1	NO	Dash	Impulso
+41	1	NO	LOCKED	BLOQUEADO
+42	1	NO	(      +      )	(      +      )
+43	1	NO	Activate	Ativar
+43	3	NO	"Rage of the Gods"	"Ira dos Deuses"
+44	1	NO	L3	L3
+45	1	NO	R3	R3
+46	1	NO	Medusa's Gaze	Olhar de Medusa
+47	1	NO	Army of Hades	Exército de Hades
+48	1	NO	Zeus' Fury	Fúria de Zeus
+49	1	NO	Poseidon's Rage	Ira de Poseidon
+50	1	NO	+       = Blade of Artemis	+       = Lâmina de Ártemis
+51	1	NO	L1	L1
+52	1	NO	R1	R1
+53	1	NO	Treasures	Tesouros
+54	1	NO	No	Não
+55	1	NO	Yes	Sim
+56	1	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+56	3	NO	in MEMORY CARD Slot     contains	no Slot     do MEMORY CARD contém
+56	5	NO	unlocked Treasures but no Saved Games.	Tesouros desbloqueados, mas sem jogos salvos.
+57	1	NO	Load unlocked Treasures?	Carregar Tesouros desbloqueados?
+58	1	NO	Insufficient free space	Espaço livre insuficiente
+58	3	NO	for new save game file on	para novo arquivo salvo no
+58	5	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+58	7	NO	found in MEMORY CARD Slot   .	no Slot   do MEMORY CARD.
+59	1	NO	At least 454KB free space	Pelo menos 454KB de espaço livre
+59	3	NO	is required for 	são necessários para 
+59	5	NO	God of War Data.	os dados de God of War.
+60	1	NO	Do you want to start the game?	Deseja iniciar o jogo?
+61	1	NO	= Cancel	= Cancelar
+62	1	NO	Memory Card Slot         	Slot do Memory Card         
+63	1	NO	Select Load file from	Selecione o arquivo para carregar do
+64	1	NO	Select Save file from	Selecione o arquivo para salvar no
+64	3	NO	Memory Card Slot   .	Slot   do Memory Card.
+65	1	NO	= Continue	= Continuar
+66	1	NO	MEMORY CARD	MEMORY CARD
+66	3	NO	Slot 1	Slot 1
+67	1	NO	MEMORY CARD	MEMORY CARD
+67	3	NO	Slot 2	Slot 2
+68	1	NO	Error Saving to	Erro ao salvar no
+68	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+68	5	NO	in MEMORY CARD Slot   .	no Slot   do MEMORY CARD.
+69	1	NO	Save Complete.	Jogo salvo com sucesso.
+70	1	NO	Saving Game to	Salvando jogo no
+70	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+70	5	NO	in MEMORY CARD Slot   .	no Slot   do MEMORY CARD.
+71	1	NO	Do not remove	Não remova o
+71	3	NO	MEMORY CARD (8MB)(for PlayStation 2).	MEMORY CARD (8MB)(para PlayStation 2).
+72	1	NO	Do not power off or reset.	Não desligue nem reinicie o console.
+73	1	NO	Create new God of War file on	Criar novo arquivo de God of War no
+73	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+73	5	NO	found in MEMORY CARD Slot   ?	no Slot   do MEMORY CARD?
+74	1	NO	Overwrite God of War file on	Sobrescrever arquivo de God of War no
+74	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+74	5	NO	found in MEMORY CARD Slot   ?	no Slot   do MEMORY CARD?
+75	1	NO	No God of War Data found on	Nenhum dado de God of War encontrado no
+75	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+75	5	NO	 in MEMORY CARD Slot   .	 no Slot   do MEMORY CARD.
+76	1	NO	Load Complete.	Carregamento concluído.
+77	1	NO	Error loading from	Erro ao carregar do
+77	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+77	5	NO	in MEMORY CARD Slot   . 	no Slot   do MEMORY CARD.
+78	1	NO	Loading Game from	Carregando jogo do
+78	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+78	5	NO	in MEMORY CARD Slot   .	no Slot   do MEMORY CARD.
+79	1	NO	Load God of War file from	Carregar arquivo de God of War do
+79	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+79	5	NO	 in MEMORY CARD Slot   ?	 no Slot   do MEMORY CARD?
+80	1	NO	Checking for	Verificando o
+80	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+80	5	NO	in MEMORY CARD Slot   .	no Slot   do MEMORY CARD.
+81	1	NO	Error formatting	Erro ao formatar o
+81	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+81	5	NO	in MEMORY CARD Slot    	no Slot    do MEMORY CARD
+81	7	NO	.	.
+82	1	NO	Formatting Complete.	Formatação concluída.
+83	1	NO	Formatting	Formatando o
+83	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+83	5	NO	in MEMORY CARD Slot   .	no Slot   do MEMORY CARD.
+84	1	NO	Error reading from	Erro ao ler do
+84	3	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+84	5	NO	in MEMORY CARD Slot   .	no Slot   do MEMORY CARD.
+85	1	NO	Insufficient free space for new save game file	Espaço livre insuficiente para novo arquivo salvo
+85	3	NO	on MEMORY CARD (8MB)(for PlayStation 2)	no MEMORY CARD (8MB)(para PlayStation 2)
+85	5	NO	found in MEMORY CARD Slot   .	no Slot   do MEMORY CARD.
+86	1	NO	MEMORY CARD (8MB)(for PlayStation 2)	MEMORY CARD (8MB)(para PlayStation 2)
+86	3	NO	in MEMORY CARD Slot    is unformatted.	no Slot    do MEMORY CARD não está formatado.
+87	1	NO	Do you want to format?	Deseja formatar?
+88	1	NO	No MEMORY CARD (8MB)(for PlayStation 2)	Nenhum MEMORY CARD (8MB)(para PlayStation 2)
+88	3	NO	found in MEMORY CARD Slot   .	no Slot   do MEMORY CARD.
+89	1	NO	MEMORY CARD (8mb)(for PlayStation 2)	MEMORY CARD (8mb)(para PlayStation 2)
+89	3	NO	 found in MEMORY CARD Slot   .	 no Slot   do MEMORY CARD.
+90	1	NO	Do you wish to continue?	Deseja continuar?
+91	1	NO	WARNING.	AVISO.
+91	3	NO	If your television does not support	Se sua TV não suportar
+91	5	NO	Progressive Scan, your screen	Varredura Progressiva, a tela
+91	7	NO	will go dark. Wait a few seconds	ficará escura. Aguarde um pouco
+91	9	NO	and the Menu will return.	e o menu retornará.
+92	1	NO	Do you want to keep this setting?	Deseja manter esta configuração?
+93	1	NO	Progressive Scan Mode	O Modo de Varredura Progressiva
+93	3	NO	has occurred.	foi ativado.
+94	1	NO	God of War must be completed	God of War deve ser concluído
+94	3	NO	in mortal, Hero, or Spartan mode	no modo Mortal, Herói ou Espartano
+94	5	NO	to unlock God Mode.	para desbloquear o Modo Deus.
+95	1	NO	Spartan (hard)	Espartano (Difícil)
+96	1	NO	God (Very hard)	Deus (Muito Difícil)
+97	1	NO	Hero (normal)	Herói (Normal)
+98	1	NO	Mortal (easy)	Mortal (Fácil)
+99	1	NO	Choose Difficulty:	Escolha a Dificuldade:
+100	1	NO	Ares Armor	Armadura de Ares
+101	1	NO	(Preferred Skill: Armor)	(Habilidade: Armadura)
+102	1	NO	Locked	Bloqueado
+103	1	NO	Not Accessible in God Mode.	Indisponível no Modo Deus.
+104	1	NO	Chef of War	Chef da Guerra
+105	1	NO	(Preferred Skill: Magic)	(Habilidade: Magia)
+106	1	NO	Bubbles	Bolhas
+107	1	NO	(Preferred Skill: Health)	(Habilidade: Vida)
+108	1	NO	Tycoonius	Tycoonius
+109	1	NO	(Preferred Skill: Experience)	(Habilidade: Experiência)
+110	1	NO	Dairy Bastard	Bastardo Leiteiro
+111	1	NO	Kratos	Kratos
+112	1	NO	Choose a Costume	Escolha um Traje

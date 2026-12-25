@@ -1,0 +1,51 @@
+bidx	aidx	var	original	traducao
+0	0	_level0/:PowerUp_TextBox1	- Apollo's Ascension:  [L1Button] + [XButton]	- Ascensão de Apolo:  [L1Button] + [XButton]
+0	1	_level0/:PowerUp_TextBox2	- Apollo's Offensive (Air):  [L1Button] + [XButton]	- Ofensiva de Apolo (Ar):  [L1Button] + [XButton]
+0	2	_level0/:PowerUp_TextBox3	- Hermes Rush:  [R1Button]	- Investida de Hermes:  [R1Button]
+0	3	_level0/:PowerUp_TextBox4	- Hermes Stomp (Air):  [R1Button]	- Pisada de Hermes (Ar):  [R1Button]
+1	0	_level0/:PowerUp_TextBox1	- Cyclone of Chaos:  [L1Button] + [SquareButton]	- Ciclone do Caos:  [L1Button] + [SquareButton]
+1	1	_level0/:PowerUp_TextBox2	- Cyclone of Chaos (Air): [L1Button] + [SquareButton]	- Ciclone do Caos (Ar): [L1Button] + [SquareButton]
+1	2	_level0/:PowerUp_TextBox3	- Spirit of Hercules:  [TriangleButton] + [TriangleButton] + [TriangleButton]	- Espírito de Hércules:  [TriangleButton] + [TriangleButton] + [TriangleButton]
+1	3	_level0/:PowerUp_TextBox4	- Valor of Hercules:  [TriangleButton] + [TriangleButton] + [SquareButton]	- Valor de Hércules:  [TriangleButton] + [TriangleButton] + [SquareButton]
+1	4	_level0/:PowerUp_TextBox5	- Hades Revenge: [SquareButton] or [TriangleButton] or [R1Button]	- Vingança de Hades: [SquareButton] ou [TriangleButton] ou [R1Button]
+1	5	_level0/:PowerUp_TextBox6	While in Hades Reverse (Parry) Pose.	Na pose do Reverso de Hades (Aparar).
+2	1	_level0/:PowerUp_TextBox2	- Rising Helios:  [L1Button] + [TriangleButton]	- Ascensão de Hélios:  [L1Button] + [TriangleButton]
+2	2	_level0/:PowerUp_TextBox3	- Falling Helios (Air):  [L1Button] + [TriangleButton]	- Queda de Hélios (Ar):  [L1Button] + [TriangleButton]
+2	3	_level0/:PowerUp_TextBox4	- Hermes Fury:  [R1Button] + [R1Button] + [R1Button]	- Fúria de Hermes:  [R1Button] + [R1Button] + [R1Button]
+2	4	_level0/:PowerUp_TextBox5	- Achilles Flip: Right Analog Stick + [XButton]	- Salto de Aquiles: Anal. Direito + [XButton]
+3	1	_level0/:PowerUp_TextBox2	- Lance of the Furies:  [L1Button] + [CircleButton]	- Lança das Fúrias:  [L1Button] + [CircleButton]
+3	2	_level0/:PowerUp_TextBox3	- Lance of the Furies (Air):  [L1Button] + [CircleButton]	- Lança das Fúrias (Ar):  [L1Button] + [CircleButton]
+3	3	_level0/:PowerUp_TextBox4	- Might of Hercules: [SquareButton], Hold [SquareButton]	- Força de Hércules: [SquareButton], Segure [SquareButton]
+3	4	_level0/:PowerUp_TextBox5	New Ability:  - Athena's Blessing	Nova Habilidade:  - Bênção de Atena
+3	5	_level0/:PowerUp_TextBox6	Infinite Magic while	Magia infinita enquanto
+3	6	_level0/:PowerUp_TextBox7	Rage of the Gods is active.	Ira dos Deuses estiver ativa.
+4	1	_level0/:PowerUp_TextBox2	New Ability:	Nova Habilidade:
+4	3	_level0/:PowerUp_TextBox4	- More Powerful Souls	- Almas Mais Poderosas
+5	1	_level0/:PowerUp_TextBox2	New Ability:	Nova Habilidade:
+5	3	_level0/:PowerUp_TextBox4	- Most Powerful Souls	- Almas de Poder Máximo
+6	0	_level0/:PowerUp_TextBox1	New Abilities:	Novas Habilidades:
+6	2	_level0/:PowerUp_TextBox3	- Bigger Damage Area	- Área de Dano Maior
+6	3	_level0/:PowerUp_TextBox4	- More Power	- Mais Poder
+7	0	_level0/:PowerUp_TextBox1	New Abilities:	Novas Habilidades:
+7	2	_level0/:PowerUp_TextBox3	- Bigger Damage Area	- Área de Dano Maior
+7	3	_level0/:PowerUp_TextBox4	- More Power	- Mais Poder
+8	1	_level0/:PowerUp_TextBox2	New Ability:	Nova Habilidade:
+8	3	_level0/:PowerUp_TextBox4	- Blade Power Increase	- Aumento de Poder da Lâmina
+9	1	_level0/:PowerUp_TextBox2	New Ability:	Nova Habilidade:
+9	3	_level0/:PowerUp_TextBox4	- Blade Power Increase	- Aumento de Poder da Lâmina
+10	0	_level0/:PowerUp_TextBox1	New Abilities:	Novas Habilidades:
+10	1	_level0/:PowerUp_TextBox2	- Stronger Freeze Beam	- Raio Congelante Mais Forte
+10	2	_level0/:PowerUp_TextBox3	- Gorgon Flash: [L2Button] + [TriangleButton]	- Clarão da Górgona: [L2Button] + [TriangleButton]
+10	3	_level0/:PowerUp_TextBox4	(Instant Freeze Single Enemy)	(Congela na Hora um Inimigo)
+10	4	_level0/:PowerUp_TextBox5	- Gorgon Flash (Air): [L2Button]	- Clarão da Górgona (Ar): [L2Button]
+11	1	_level0/:PowerUp_TextBox2	New Abilities:	Novas Habilidades:
+11	3	_level0/:PowerUp_TextBox4	- Stronger Freeze Beam	- Raio Congelante Mais Forte
+11	4	_level0/:PowerUp_TextBox5	- Gorgon Rage: [L2Button] + Hold [CircleButton]	- Fúria da Górgona: [L2Button] + Segure [CircleButton]
+11	5	_level0/:PowerUp_TextBox6	(Freeze All Surrounding Enemies)	(Congela Todos os Inimigos ao Redor)
+12	0	_level0/:PowerUp_TextBox1	New Abilities:	Novas Habilidades:
+12	2	_level0/:PowerUp_TextBox3	- Stronger Attack	- Ataque Mais Forte
+12	4	_level0/:PowerUp_TextBox5	- Might of Zeus:  Hold [L2Button] + Hold [TriangleButton]	- Poder de Zeus:  Segure [L2Button] + [TriangleButton]
+12	5	_level0/:PowerUp_TextBox6	(Charge Attack)	(Ataque Carregado)
+13	1	_level0/:PowerUp_TextBox2	New Abilities:	Novas Habilidades:
+13	3	_level0/:PowerUp_TextBox4	- Strongest Base Attack	- Ataque Base Mais Forte
+13	4	_level0/:PowerUp_TextBox5	- Strongest Charge Attack	- Ataque Carregado Mais Forte
