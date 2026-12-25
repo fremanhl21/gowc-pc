@@ -65,6 +65,7 @@ constexpr Def kDefs[kKeyCount] = {
     {"SkipIntro", 0, 0, 1},           // PC feature: 1 skips boot legal screens and launcher fades
     {"SkipMovies", 0, 0, 1},          // PC feature (request #127): 1 allows skipping any FMV with face buttons or Start
     {"GameAA", 1, 0, 1},              // (PC feature) 0: the scene without the games' own 2x antialiasing (faster)
+    {"Subtitles", 0, 0, 2},           // (PC feature) 0 Off, 1 English, 2 PT-BR (native .srt overlay)
 };
 
 // values written by name
@@ -75,7 +76,9 @@ const char* const kVibrationStrengthNames[] = {"Light", "Original", "Strong", "M
 const char* const kDlssModelNames[] = {"Auto", "K", "M", "L"};
 const char* const kFpsCounterSizeNames[] = {"Small", "Medium", "Large"};
 const char* const kHudAspectNames[] = {"Original", "Centered", "Anchored"};
+const char* const kSubtitlesNames[] = {"Off", "English", "PT-BR"};
 int value_count(Key k, const char* const** names) {
+    if (k == kSubtitles) { *names = kSubtitlesNames; return 3; }
     if (k == kHudAspect) { *names = kHudAspectNames; return 3; }
     if (k == kFpsCounterSize) { *names = kFpsCounterSizeNames; return 3; }
     if (k == kUpscaler) { *names = kUpscalerNames; return 3; }

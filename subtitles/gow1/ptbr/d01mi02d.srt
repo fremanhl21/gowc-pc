@@ -1,0 +1,4 @@
+1
+00:00:00,000 --> 00:00:04,400
+Você deve encontrar e destruir as duas
+Sereias restantes antes de passar.

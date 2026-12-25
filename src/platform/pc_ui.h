@@ -64,6 +64,10 @@ void image(Canvas& c, float x0, float y0, float x1, float y1, const uint32_t* sr
 float text(Canvas& c, float x, float y, const char* s, float px, TextStyle st, int align = 0, float alpha = 1.0f);
 float text_width(const char* s, float px);
 
+// UTF-8 mixed-case subtitle block (centered, dark translucent backing, crisp outline, full Unicode accents).
+// `top_title`: true draws near top in warm gold ({alto} titles); false draws near bottom in crisp warm white.
+void subtitle_block(Canvas& c, const char* utf8, bool top_title = false, float alpha = 1.0f);
+
 // the PC button icons (pc_icons.cpp: generated sprites, cached per size, with a soft shadow). `set`: 1 Xbox,
 // 2 keyboard key caps. pad_icon: a bindings::PadInput (0xfe / 0xff: the left / right stick pressed in, L3 / R3);
 // key_icon: a key name (bindings::key_name). Drawn centred on (cx, cy), `h` high; a key cap is as wide as its name

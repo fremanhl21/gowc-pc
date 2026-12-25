@@ -1,0 +1,4 @@
+1
+00:00:00,390 --> 00:00:03,910
+Encontre o Oráculo. Ela
+o guiará em sua jornada.

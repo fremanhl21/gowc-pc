@@ -1,0 +1,9 @@
+1
+00:00:00,000 --> 00:00:04,304
+The relic that you hold, an
+Amulet of the Sisters of Fate,
+
+2
+00:00:04,354 --> 00:00:09,760
+will allow you to move swiftly through
+time while all around you slows.

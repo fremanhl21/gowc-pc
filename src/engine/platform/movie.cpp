@@ -28,6 +28,7 @@
 #include "gow1/render/gfx.h"
 #include "gow1/scream/play.h"
 #include "gow1/scream/plugin.h"
+#include "platform/pc_subtitles.h"
 #include "gow1/scream/sound_api.h"
 #include "gow1/scream/stream.h"
 #include "gow1/sound/sound_init.h"
@@ -233,6 +234,7 @@ f32 movie_sound_time() { return snd::stream::play_time_sec(M().sound); }
 // @gow1 001d28b0 @gow2 002bf9fc  the movie stopped and everything freed (the hook off, the decoder closed, the file closed,
 // the buffers freed, the sound stopped); playing (11) the sound groups fade back in first
 void movie_stop() {
+    platform::subtitles::on_movie_stop();
     MoviePlayer& m = M();
     const s32 stage = m.stage;
     if (stage >= 1 && stage <= 11) {

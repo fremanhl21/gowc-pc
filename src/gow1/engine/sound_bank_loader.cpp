@@ -14,6 +14,7 @@
 #include "gow1/mem/heap.h"
 #include "gow1/scream/plugin.h"
 #include "gow1/sound/sound_init.h"
+#include "platform/pc_subtitles.h"
 
 extern "C" {
 extern gowc::u8 g_006cfe0c[0x194];       // the sound settings (level_sets.cpp)
@@ -120,6 +121,7 @@ void bank_load_construct(SoundBankLoad* b, const char* name, BankFile* f, u8* ow
         x->sound = 0;
         x->sound = (u32(f->sounds[i].index) & 0x7ff) << 5;
         frame_register(current_frame(), f->sounds[i].name, addr_of(x));
+        platform::subtitles::register_bank_sound(b->name, s32(f->sounds[i].index), f->sounds[i].name);
     }
     auto* data = ptr<u8>(addr_of(*reinterpret_cast<bep<void>*>(g_006cfe0c)));
     u8* bank = data + 8 + u32(reinterpret_cast<BankFile*>(data)->count) * sizeof(BankFileSound);

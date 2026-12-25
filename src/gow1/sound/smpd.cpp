@@ -14,6 +14,7 @@
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
+#include <mutex>
 
 #include "gow1/assets/c_ctype.h"
 #include "gow1/mem/heap.h"
@@ -26,6 +27,7 @@
 #include "gow1/scream/system.h"
 #include "gow1/sound/sound_init.h"
 #include "gowc/arena.h"
+#include "platform/pc_subtitles.h"
 #include "sdk/libc.h"
 
 namespace gowc::sound {
@@ -1233,6 +1235,11 @@ s32 smpd_play(u32, u32 b, u32, u32, u32) {
     g_play_mode_2 = 0;
     g_collect_count = -1;
     g_play_mode_1 = 0;
+    if (voice != 0) {
+        static std::once_flag sub_smpd_once;
+        std::call_once(sub_smpd_once, [] { platform::subtitles::set_audio_callbacks(GOWC_GAME, nullptr, nullptr); });
+        platform::subtitles::on_bank_sound_start(u32(voice), slot->name, s32(s16(p.index)));
+    }
     return voice;
 }
 

@@ -1,0 +1,8 @@
+1
+00:00:00,000 --> 00:00:06,620
+Este Velocino de Ouro tem o poder
+de rebater ataques e devolvê-los
+
+2
+00:00:06,620 --> 00:00:07,820
+a quem os desferiu.

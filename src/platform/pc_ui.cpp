@@ -455,6 +455,120 @@ float text(Canvas& c, float x, float y, const char* s, float px, TextStyle st, i
     return w;
 }
 
+static void utf8_runs(const char* s, float px, std::vector<Run>& out) {
+    const int em = em_for(px);
+    const auto* p = reinterpret_cast<const unsigned char*>(s);
+    while (p && *p) {
+        uint32_t cp = 0;
+        if (*p < 0x80) {
+            cp = *p++;
+        } else if ((*p & 0xE0) == 0xC0 && p[1]) {
+            cp = ((uint32_t(*p & 0x1F) << 6) | uint32_t(p[1] & 0x3F));
+            p += 2;
+        } else if ((*p & 0xF0) == 0xE0 && p[1] && p[2]) {
+            cp = ((uint32_t(*p & 0x0F) << 12) | (uint32_t(p[1] & 0x3F) << 6) | uint32_t(p[2] & 0x3F));
+            p += 3;
+        } else if ((*p & 0xF8) == 0xF0 && p[1] && p[2] && p[3]) {
+            cp = ((uint32_t(*p & 0x07) << 18) | (uint32_t(p[1] & 0x3F) << 12) | (uint32_t(p[2] & 0x3F) << 6) |
+                  uint32_t(p[3] & 0x3F));
+            p += 4;
+        } else {
+            cp = '?';
+            ++p;
+        }
+        if (cp <= 0xFFFF) out.push_back({wchar_t(cp), em});
+    }
+}
+
+void subtitle_block(Canvas& c, const char* utf8, bool top_title, float alpha) {
+    if (!utf8 || !*utf8 || alpha <= 0.004f) return;
+    if (c.sig) {
+        sig_mix(c, uint64_t(top_title ? 0x901 : 0x900));
+        sig_mix(c, alpha);
+        sig_mix(c, utf8);
+        return;
+    }
+    const float px = std::clamp(float(c.h) * (top_title ? 0.032f : 0.037f), 16.0f, 80.0f);
+    const float line_h = px * 1.38f;
+
+    std::vector<std::string> lines;
+    {
+        const char* p = utf8;
+        while (*p) {
+            const char* nl = std::strchr(p, '\n');
+            std::string ln = nl ? std::string(p, size_t(nl - p)) : std::string(p);
+            while (!ln.empty() && ln.back() == '\r') ln.pop_back();
+            if (!ln.empty()) lines.push_back(std::move(ln));
+            if (!nl) break;
+            p = nl + 1;
+        }
+    }
+    if (lines.empty()) return;
+
+    std::lock_guard lk(g_font_lock);
+    std::vector<std::vector<Run>> all_runs(lines.size());
+    std::vector<float> widths(lines.size(), 0.0f);
+    float max_w = 0.0f;
+    for (size_t i = 0; i < lines.size(); ++i) {
+        utf8_runs(lines[i].c_str(), px, all_runs[i]);
+        float w = 0.0f;
+        for (const Run& r : all_runs[i]) w += glyph(r.ch, r.em).adv;
+        w += float(all_runs[i].size()) * px * 0.025f;
+        widths[i] = w;
+        max_w = std::max(max_w, w);
+    }
+
+    const float cx = float(c.w) * 0.5f;
+    const float first_y = top_title ? float(c.h) * 0.085f
+                                    : float(c.h) * 0.905f - float(lines.size() - 1) * line_h;
+
+    const float pad_x = px * 0.65f, pad_y = px * 0.34f;
+    const float bx0 = cx - max_w * 0.5f - pad_x;
+    const float bx1 = cx + max_w * 0.5f + pad_x;
+    const float by0 = first_y - px * 0.58f - pad_y;
+    const float by1 = first_y + float(lines.size() - 1) * line_h + px * 0.62f + pad_y;
+    fill(c, bx0, by0, bx1, by1, Rgba{0.0f, 0.0f, 0.0f, 0.52f * alpha});
+
+    const Palette pal = top_title
+                            ? Palette{rgb(0.98f, 0.86f, 0.52f), rgb(0.82f, 0.65f, 0.28f), rgb(0.05f, 0.03f, 0.01f)}
+                            : Palette{rgb(0.98f, 0.98f, 0.97f), rgb(0.90f, 0.90f, 0.88f), rgb(0.02f, 0.02f, 0.02f)};
+
+    std::lock_guard ll(g_layer_lock);
+    for (size_t i = 0; i < lines.size(); ++i) {
+        const float y = first_y + float(i) * line_h;
+        const float pen0 = std::round(cx - widths[i] * 0.5f);
+        const float base0 = std::round(y + px * 0.5f);
+        const std::string key = layer_key('s', {px, top_title ? 1.0f : 0.0f}, lines[i].c_str());
+        auto it = g_layers.find(key);
+        const Layer* l = it != g_layers.end() ? &it->second : nullptr;
+        if (!l) {
+            const int ow = std::max(1, int(px / 12.0f + 0.5f));
+            int lx0 = 0, ly0 = 0, lx1 = 0, ly1 = 0;
+            bool any = false;
+            float p = 0.0f;
+            for (const Run& r : all_runs[i]) {
+                const Glyph& g = glyph(r.ch, r.em);
+                const int ix = int(std::floor(p - float(g.ox))), iy = -g.base;
+                const int ax = ix - ow - 2, bx = ix + g.w + ow + 2, ay = iy - ow - 2, by = iy + g.h + ow + 2;
+                if (!any) { lx0 = ax; lx1 = bx; ly0 = ay; ly1 = by; any = true; }
+                lx0 = std::min(lx0, ax); lx1 = std::max(lx1, bx); ly0 = std::min(ly0, ay); ly1 = std::max(ly1, by);
+                p += g.adv + px * 0.04f;
+            }
+            if (!any) continue;
+            Layer n;
+            n.x0 = lx0;
+            n.y0 = ly0;
+            n.w = lx1 - lx0;
+            n.h = ly1 - ly0;
+            n.px.assign(size_t(n.w) * n.h, 0);
+            Canvas lc{n.px.data(), n.w, n.h, n.w};
+            text_pixels(lc, all_runs[i], float(-lx0), float(-ly0), px, pal, 1.0f);
+            l = &keep_layer(key, std::move(n));
+        }
+        put_layer(c, *l, int(pen0) + l->x0, int(base0) + l->y0, alpha);
+    }
+}
+
 // the icons: pc_icons.cpp
 
 }  // namespace gowc::platform::ui

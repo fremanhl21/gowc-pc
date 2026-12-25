@@ -66,6 +66,7 @@ enum Key {
     kGameAA,          // PC feature: 1 the games' own antialiasing (the 3D scene drawn twice as wide), 0 without it: half the
                       // pixels, and see-through effects shaded every 2x2 pixels where the GPU can (D3D12 only; not with an
                       // upscaler on)
+    kSubtitles,       // PC feature: 0 Off, 1 English, 2 PT-BR (native .srt overlay for cutscenes & in-game dialogue)
     kKeyCount
 };
 

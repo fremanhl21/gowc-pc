@@ -1,0 +1,3 @@
+1
+00:00:00,420 --> 00:00:05,800
+This power was never meant for mortal hands.

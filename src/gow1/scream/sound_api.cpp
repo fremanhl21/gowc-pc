@@ -5,9 +5,11 @@
 #include "gow1/scream/system.h"
 
 #include <cstring>
+#include <mutex>
 
 #include "gow1/scream/handler.h"
 #include "gowc/arena.h"
+#include "platform/pc_subtitles.h"
 
 namespace gowc::snd {
 
@@ -27,6 +29,31 @@ u32 name_word(const SoundName* e) {
 
 // print() only when not quiet and g_531a1c allows it (the "couldn't find" messages)
 bool lookup_messages_on() { return g_quiet == 0 && g_531a1c != 0; }
+
+const char* find_name_for_index(SFXBlock* b, s32 index) {
+    if (!b || !(u32(b->flags) & kBlockHasNames) || !b->names) return nullptr;
+    BlockNames* names = b->names;
+    for (int bucket = 0; bucket < 32; ++bucket) {
+        const s16 start = s16(names->hash_start[bucket]);
+        if (start < 0) continue;
+        SoundName* e = &names->sounds[start];
+        for (; name_word(e) != 0; ++e) {
+            if (s16(e->index) == index) return e->name;
+        }
+    }
+    return nullptr;
+}
+
+void notify_sub_sound(u32 h, SFXBlock* b, s32 index, const char* explicit_name) {
+    if (!h) return;
+    static std::once_flag sub_snd_once;
+    std::call_once(sub_snd_once, [] {
+        platform::subtitles::set_audio_callbacks(
+            GOWC_GAME, nullptr, [](u32 handle) -> bool { return sound_is_still_playing(handle) != 0; });
+    });
+    const char* nm = (explicit_name && explicit_name[0]) ? explicit_name : find_name_for_index(b, index);
+    if (nm && nm[0]) platform::subtitles::on_sound_start(h, nm);
+}
 
 }  // namespace
 
@@ -558,6 +585,7 @@ s32 is_block_sound_a_looper(SFXBlock* b, s32 index) {
 
 // @gow1 003dae68 @gow2 00445138
 void stop_sound(u32 handle) {
+    platform::subtitles::on_audio_stop(handle);
     tick_lock();
     if (Handler* h = get_handler(handle)) stop_handler(h, 1, 0, 0);
     tick_unlock();
@@ -580,7 +608,9 @@ u32 play_sound_ex(SFXBlock* b, s32 index, s32 vol, s32 pan, s16 pm, s16 pb) {
         p._50 = 0;
         // (0x3dafe0) an SFX block plays here, with the sound's own volume and pan; no volume group (-1)
         const SFX* sfx = block_sound(b, index);
-        return play_sound(b, index, -1, sfx->vol, s16(sfx->pan), &p);
+        const u32 h = play_sound(b, index, -1, sfx->vol, s16(sfx->pan), &p);
+        notify_sub_sound(h, b, index, nullptr);
+        return h;
     }
     PlayFunc* play = find_play_func(b->data_id);
     if (!play) return 0;
@@ -605,9 +635,11 @@ u32 play_sound_params(PlayParams* p) {
         }
     }
     s32 index;
+    const char* explicit_name = nullptr;
     if (p->mask & 0x40000000) {
         index = s16(p->index);
     } else {
+        explicit_name = p->sound_name;
         SFXBlock* found = b;
         index = find_sound_by_name(b, p->sound_name, &found);
         if (index < 0) {
@@ -619,7 +651,9 @@ u32 play_sound_params(PlayParams* p) {
     if (!b) return 0;
     if (b->data_id == kBlockSBlk) {   // (0x3db290) played here with the caller's parameters
         const SFX* sfx = block_sound(b, index);
-        return play_sound(b, index, -1, sfx->vol, s16(sfx->pan), p);
+        const u32 h = play_sound(b, index, -1, sfx->vol, s16(sfx->pan), p);
+        notify_sub_sound(h, b, index, explicit_name);
+        return h;
     }
     s32 vol = (p->mask & 0x08) ? s32(p->vol) : 0x400;
     s16 pm = (p->mask & 0x02) ? s16(p->pitch_mod) : s16(0);

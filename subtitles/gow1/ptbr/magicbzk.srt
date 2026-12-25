@@ -1,0 +1,35 @@
+1
+00:00:01,900 --> 00:00:03,400
+Ártemis.
+
+2
+00:00:03,600 --> 00:00:07,300
+Kratos, os deuses exigem mais de você.
+
+3
+00:00:07,500 --> 00:00:10,200
+Você aprendeu a usar bem as Lâminas do Caos,
+
+4
+00:00:10,300 --> 00:00:14,000
+mas elas sozinhas não o levarão
+ao fim de sua tarefa.
+
+5
+00:00:14,100 --> 00:00:19,600
+Eu lhe ofereço a própria lâmina
+que usei para matar um Titã.
+
+6
+00:00:19,800 --> 00:00:24,000
+Aceite este presente e use-o
+para completar sua missão.
+
+7
+00:00:24,100 --> 00:00:26,200
+Tome esta arma, Kratos.
+
+8
+00:00:26,300 --> 00:00:30,400
+Tome este poder e use-o
+para derrotar seus inimigos.

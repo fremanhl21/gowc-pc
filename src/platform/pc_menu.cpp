@@ -39,7 +39,7 @@ constexpr auto kGuardMax = std::chrono::seconds(1);   // (issue #80) the close g
 constexpr int kIconRow = 0, kUpsRow = 1, kUpsModeRow = 2, kDlssRow = 3, kSharpRow = 4, kFovRow = 5, kDistRow = 6,
               kDispRow = 7, kWinRow = 8, kResRow = 9, kVsyncRow = 10, kFpsRow = 11, kMaxFpsRow = 12, kAaRow = 13,
               kTexRow = 14, kVibRow = 15, kAudioRow = 16, kFpsShowRow = 17, kHudRow = 18, kCursorRow = 19, kChimeRow = 20,
-              kQteRow = 21, kHpRow = 22, kMpRow = 23, kRageRow = 24, kOrbRow = 25, kWideRow = 26, kCostumeRow = 27, kHudAspectRow = 28, kSkipIntroRow = 29, kSkipMoviesRow = 30, kFirstAction = 31, kKeyRow = kFirstAction + bd::kActionCount,
+              kQteRow = 21, kHpRow = 22, kMpRow = 23, kRageRow = 24, kOrbRow = 25, kWideRow = 26, kCostumeRow = 27, kHudAspectRow = 28, kSkipIntroRow = 29, kSkipMoviesRow = 30, kSubtitlesRow = 31, kFirstAction = 32, kKeyRow = kFirstAction + bd::kActionCount,
               kResetRow = kKeyRow + 1, kCloseRow = kResetRow + 1, kExtraRow = kCloseRow + 1, kExtraMax = 4,
               kTrophyRow = kExtraRow + kExtraMax, kRows = kTrophyRow + 1;
 constexpr int kVisible = 11;   // list lines shown at once
@@ -77,7 +77,7 @@ void cam_step(int row, int dir) { st::set(cam_key(row), st::get(cam_key(row)) + 
 // (PC feature, k20) the display and game rows (settings.ini Fullscreen, WindowWidth / WindowHeight, RenderScale /
 // RenderHeight, VSync, UnlockedFPS, MaxFPS, AntiAliasing, TextureFilter, Vibration, BackgroundAudio). They apply at
 // once; the texture filter only to the samplers the renderer makes from then on (all of them at the next start).
-bool game_row(int row) { return row >= kDispRow && row <= kSkipMoviesRow; }
+bool game_row(int row) { return row >= kDispRow && row <= kSubtitlesRow; }
 struct WinSize { int w, h; };
 constexpr WinSize kSizes[] = {{1280, 720}, {1280, 800}, {1920, 1080}, {2560, 1440}, {3440, 1440}, {3840, 2160}};
 constexpr int kSizeCount = int(sizeof kSizes / sizeof kSizes[0]);
@@ -175,6 +175,7 @@ void game_step(int row, int dir, int& win_idx) {
     case kHudAspectRow: st::set(st::kHudAspect, (st::get(st::kHudAspect) + dir + 3) % 3); break;
     case kSkipIntroRow: toggle(st::kSkipIntro); break;
     case kSkipMoviesRow: toggle(st::kSkipMovies); break;
+    case kSubtitlesRow: st::set(st::kSubtitles, (st::get(st::kSubtitles) + dir + 3) % 3); break;
     default: break;
     }
 }
@@ -187,7 +188,7 @@ std::vector<int> rows_of(int mode) {
     if (mode == kModeSettings) {
         // (k20) display first, then the picture, the frame rate, the camera, the rest
         for (int i : {kDispRow, kWinRow, kWideRow, kResRow, kUpsRow, kUpsModeRow, kDlssRow, kSharpRow, kAaRow, kTexRow, kVsyncRow, kFpsRow,
-                      kMaxFpsRow, kFpsShowRow, kFovRow, kDistRow, kHudRow, kHudAspectRow, kSkipIntroRow, kSkipMoviesRow, kQteRow, kCostumeRow, kHpRow, kMpRow, kRageRow, kOrbRow, kVibRow, kAudioRow,
+                      kMaxFpsRow, kFpsShowRow, kFovRow, kDistRow, kHudRow, kHudAspectRow, kSubtitlesRow, kSkipIntroRow, kSkipMoviesRow, kQteRow, kCostumeRow, kHpRow, kMpRow, kRageRow, kOrbRow, kVibRow, kAudioRow,
                       kChimeRow, kCursorRow})
             r.push_back(i);
         if (trophies::loaded()) r.push_back(kTrophyRow);   // (PC feature: the game's trophies, once its set is read)
@@ -464,7 +465,7 @@ void run(const bd::RawPad* p, bool focused) {
                                         st::kAntiAliasing, st::kTextureFilter, st::kVibration, st::kVibrationStrength, st::kBackgroundAudio,
                                         st::kShowFps, st::kFpsCounterSize, st::kHudOpacity, st::kHideCursor, st::kTrophySound, st::kAutoQte,
                                         st::kCheatHealth, st::kCheatMagic, st::kCheatRage, st::kOrbMultiplier,
-                                        st::kWideScreen, st::kCostume, st::kHudAspect, st::kSkipIntro, st::kSkipMovies, st::kGameAA,
+                                        st::kWideScreen, st::kCostume, st::kHudAspect, st::kSkipIntro, st::kSkipMovies, st::kGameAA, st::kSubtitles,
                                         st::kFullscreen})
                         st::set(key, st::default_value(key));
                     window::set_window_size(uint32_t(st::default_value(st::kWindowWidth)),
@@ -736,7 +737,7 @@ void draw(ui::Canvas& c) {
                                                  "Max FPS", "Anti-aliasing", "Texture filtering", "Vibration",
                                                  "Background audio", "FPS counter", "HUD opacity", "Mouse pointer",
                                                  "Trophy sound", "Auto QTE", "Infinite health", "Infinite magic",
-                                                 "Infinite rage", "Red orbs", "Aspect ratio", "New game costume", "HUD aspect", "Skip intro", "Skip movies"};
+                                                 "Infinite rage", "Red orbs", "Aspect ratio", "New game costume", "HUD aspect", "Skip intro", "Skip movies", "Subtitles"};
             static const char* const kTex[3] = {"Game's own", "8x", "16x"};   // (anisotropic)
             const bool ups_on = ups_shown() != 0, unlocked = st::fps_unlocked(), full = st::get(st::kFullscreen) != 0;
             // (dim: the row does nothing now. Resolution and anti-aliasing with an upscaler on, Max FPS at 60, the
@@ -804,6 +805,11 @@ void draw(ui::Canvas& c) {
             }
             case kSkipIntroRow: std::snprintf(v, sizeof v, "<  %s  >", st::get(st::kSkipIntro) ? "On" : "Off"); break;
             case kSkipMoviesRow: std::snprintf(v, sizeof v, "<  %s  >", st::get(st::kSkipMovies) ? "On" : "Off"); break;
+            case kSubtitlesRow: {
+                static const char* const kSubs[3] = {"Off", "English", "PT-BR"};
+                std::snprintf(v, sizeof v, "<  %s  >", kSubs[std::clamp(st::get(st::kSubtitles), 0, 2)]);
+                break;
+            }
             case kOrbRow: {
                 static const char* const kTimes[4] = {"x1 (game)", "x2", "x5", "x10"};
                 std::snprintf(v, sizeof v, "<  %s  >", kTimes[std::clamp(st::get(st::kOrbMultiplier), 0, 3)]);
@@ -821,6 +827,7 @@ void draw(ui::Canvas& c) {
                              : row == kHudAspectRow          ? "GOW1 & GOW2 HUD"
                              : row == kSkipIntroRow          ? "boot legal screens"
                              : row == kSkipMoviesRow         ? "skip FMVs with button"
+                             : row == kSubtitlesRow          ? "cutscenes & dialogue"
                              : row == kCostumeRow            ? "any mode, its effects stay"
                              : nullptr;
             draw_setting_row(y, kNames[row - kDispRow], dim ? kDim : ts, v, dim ? kDim : selr ? kSelected : kGold, note);

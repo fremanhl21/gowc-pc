@@ -5,6 +5,7 @@
 #include <cstdarg>
 #include <cstdio>
 #include <cstring>
+#include <mutex>
 
 #include "gow1/scream/handler.h"
 #include "gow1/scream/lfo.h"
@@ -15,6 +16,7 @@
 #include "gow1/scream/synth.h"
 #include "gow1/scream/voice.h"
 #include "gow1/scream/volume.h"
+#include "platform/pc_subtitles.h"
 
 namespace gowc::ps3std {
 f64 pow_d(f64 base, f64 exp);   // 0x319844 (sdk/ps3std/math_lib.cpp)
@@ -1120,6 +1122,7 @@ void pause(Handler* h, s32 paused) {
 
 // @gow1 003f2520 @gow2 0045c7f0
 void stop(Handler* h, s32 immediate) {
+    if (h) platform::subtitles::on_audio_stop(u32(h->handle));
     auto* s = reinterpret_cast<Stream*>(h);
     mutex_lock(&s->lock);
     s->sync_handle = 0;
@@ -1469,7 +1472,20 @@ u32 start_stream(StreamParams* p) {
         log(2, "Fail: SndStream snd_StartStreamEx, requestQueueMutex release mutex returned %d\n", ur);
     }
     activate_handler(as_handler(s));
-    return u32(as_handler(s)->handle);
+    static std::once_flag sub_init_once;
+    std::call_once(sub_init_once, [] {
+        platform::subtitles::set_audio_callbacks(
+            GOWC_GAME,
+            [](u32 h, float* out_sec) -> bool {
+                if (get_handler(h) == nullptr) return false;
+                if (out_sec) *out_sec = play_time_sec(h);
+                return true;
+            },
+            [](u32 h) -> bool { return sound_is_still_playing(h) != 0; });
+    });
+    const u32 h = u32(as_handler(s)->handle);
+    if (h && p->filename.get()) platform::subtitles::on_stream_start(h, p->filename.get());
+    return h;
 }
 
 namespace {

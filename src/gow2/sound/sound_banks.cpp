@@ -12,6 +12,7 @@
 #include "gow1/scream/plugin.h"
 #include "gow1/sound/sound_init.h"
 #include "gow1/mem/heap.h"
+#include "platform/pc_subtitles.h"
 
 extern "C" {
 extern gowc::u8 g_00821cd4[0x180];          // the sound settings (GOW1 0x6cfe0c): +0xa8 the pending list, +0x178 a word,
@@ -172,6 +173,7 @@ void bank_load_construct2(SoundBankLoad2* b, const char* name, BankFile* f, u8* 
         x->sound = 0;
         x->sound = (u32(f->sounds[i].index) & 0x7ff) << 5;
         frame_register(current_frame(), f->sounds[i].name, addr_of(x));
+        platform::subtitles::register_bank_sound(n, s32(f->sounds[i].index), f->sounds[i].name);
     }
     auto* data = ptr<u8>(u32(*reinterpret_cast<be<u32>*>(g_00821cd4)));
     u8* bank = data + 8 + u32(reinterpret_cast<BankFile*>(data)->count) * sizeof(BankFileSound);

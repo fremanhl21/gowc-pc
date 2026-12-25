@@ -12,6 +12,7 @@
 #include "platform/input_bindings.h"
 #include "platform/pc_camera.h"
 #include "platform/pc_menu.h"
+#include "platform/pc_subtitles.h"
 #include "platform/pc_ui.h"
 #include "platform/settings.h"
 #include "platform/trophies.h"
@@ -218,7 +219,7 @@ int icon_quads(int w, int h, Quad* out, int max) {
     return n + fps_quads(h, out + n, max - n);
 }
 
-static void draw_all(ui::Canvas& c, bool menu, bool texts, bool photo, bool trophy);
+static void draw_all(ui::Canvas& c, bool menu, bool texts, bool photo, bool trophy, bool sub);
 
 int compose(uint32_t* px, int w, int h, int stride, bool redraw) {
     const bool menu = pc_menu::is_open();
@@ -228,9 +229,10 @@ int compose(uint32_t* px, int w, int h, int stride, bool redraw) {
     if (pc_camera::hud_hidden()) texts = false;   // (PC feature: photo mode hides the prompts)
     // (PC feature: trophies.h) a trophy's pop-up (photo mode: not shown, its time runs on)
     const bool trophy = trophies::popup_tick() && !pc_camera::hud_hidden();
+    const bool sub = !menu && !pc_camera::hud_hidden() && subtitles::active();
     static uint64_t last_sig = 0;
     static bool have_last = false;
-    if (!texts && !menu && !photo && !trophy) {
+    if (!texts && !menu && !photo && !trophy && !sub) {
         have_last = false;
         return 0;
     }
@@ -238,16 +240,16 @@ int compose(uint32_t* px, int w, int h, int stride, bool redraw) {
     // picture, it is not drawn (nor uploaded) again
     uint64_t sig = 0x6a09e667f3bcc908ull ^ (uint64_t(uint32_t(w)) << 32 | uint32_t(h));
     ui::Canvas probe{nullptr, w, h, stride, &sig};
-    draw_all(probe, menu, texts, photo, trophy);
+    draw_all(probe, menu, texts, photo, trophy, sub);
     if (have_last && !redraw && sig == last_sig) return 2;
     ui::Canvas c{px, w, h, stride};
-    draw_all(c, menu, texts, photo, trophy);
+    draw_all(c, menu, texts, photo, trophy, sub);
     last_sig = sig;
     have_last = true;
     return 1;
 }
 
-static void draw_all(ui::Canvas& c, bool menu, bool texts, bool photo, bool trophy) {
+static void draw_all(ui::Canvas& c, bool menu, bool texts, bool photo, bool trophy, bool sub) {
     const int w = c.w, h = c.h;
     ui::clear(c);
     const int set = bindings::icon_set();
@@ -279,6 +281,7 @@ static void draw_all(ui::Canvas& c, bool menu, bool texts, bool photo, bool trop
         }
     if (menu) pc_menu::draw(c);
     if (photo) pc_camera::draw(c);
+    if (sub) subtitles::draw(c);
     if (trophy) trophies::draw_popup(c);   // (PC feature: a trophy unlocked, over everything)
 }
 
