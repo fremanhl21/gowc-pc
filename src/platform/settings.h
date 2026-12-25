@@ -61,6 +61,8 @@ enum Key {
     kTextureDump,     // (request #19, file only) 1: each texture written to textures/dump/<game>/ (platform/rsx/tex_pack.h)
     kCostume,         // (request #87) a new game's costume: 0 the game's choice, 1.. the game's costumes (pc_assist.h)
     kHudAspect,       // GOW1 HUD aspect ratio: 0 Original (stretched), 1 Centered (4:3), 2 Anchored (16:9 corners)
+    kSkipIntro,       // PC feature: 1 skips boot legal screens and launcher fades (GOW1, GOW2, gamesel)
+    kSkipMovies,      // PC feature (request #127): 1 allows skipping any FMV / intro movie with a button press
     kKeyCount
 };
 

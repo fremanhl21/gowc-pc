@@ -62,6 +62,8 @@ constexpr Def kDefs[kKeyCount] = {
     {"TextureDump", 0, 0, 1},         // (request #19)
     {"Costume", 0, 0, 7},             // (request #87; GOW1 has 5)
     {"HudAspect", 0, 0, 2},           // GOW1 HUD aspect: 0 Original, 1 Centered, 2 Anchored
+    {"SkipIntro", 0, 0, 1},           // PC feature: 1 skips boot legal screens and launcher fades
+    {"SkipMovies", 0, 0, 1},          // PC feature (request #127): 1 allows skipping any FMV with face buttons or Start
 };
 
 // values written by name
