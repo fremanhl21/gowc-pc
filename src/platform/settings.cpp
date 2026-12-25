@@ -64,6 +64,7 @@ constexpr Def kDefs[kKeyCount] = {
     {"HudAspect", 0, 0, 2},           // GOW1 HUD aspect: 0 Original, 1 Centered, 2 Anchored
     {"SkipIntro", 0, 0, 1},           // PC feature: 1 skips boot legal screens and launcher fades
     {"SkipMovies", 0, 0, 1},          // PC feature (request #127): 1 allows skipping any FMV with face buttons or Start
+    {"GameAA", 1, 0, 1},              // (PC feature) 0: the scene without the games' own 2x antialiasing (faster)
 };
 
 // values written by name

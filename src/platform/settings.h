@@ -63,6 +63,9 @@ enum Key {
     kHudAspect,       // GOW1 HUD aspect ratio: 0 Original (stretched), 1 Centered (4:3), 2 Anchored (16:9 corners)
     kSkipIntro,       // PC feature: 1 skips boot legal screens and launcher fades (GOW1, GOW2, gamesel)
     kSkipMovies,      // PC feature (request #127): 1 allows skipping any FMV / intro movie with a button press
+    kGameAA,          // PC feature: 1 the games' own antialiasing (the 3D scene drawn twice as wide), 0 without it: half the
+                      // pixels, and see-through effects shaded every 2x2 pixels where the GPU can (D3D12 only; not with an
+                      // upscaler on)
     kKeyCount
 };
 
