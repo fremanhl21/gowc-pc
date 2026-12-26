@@ -63,13 +63,15 @@ std::unordered_map<std::string, std::string> g_bank_sounds;
 std::unordered_map<std::string, std::vector<Cue>> g_cache[3];
 std::vector<Track> g_tracks;
 
-bool sub_log_on() {
-    static const bool on = [] {
+int sub_log_level() {
+    static const int lvl = [] {
         const char* e = std::getenv("GOWC_SUB_LOG");
-        return e && *e && *e != '0';
+        return (e && *e) ? std::atoi(e) : 0;
     }();
-    return on;
+    return lvl;
 }
+
+bool sub_log_on() { return sub_log_level() > 0; }
 
 fs::path exe_directory() {
 #ifdef _WIN32
@@ -255,6 +257,10 @@ bool resolve_current(std::string& out_bottom, std::string& out_top) {
         bool alive = true;
         if (tr.is_stream && g_stream_time) {
             alive = g_stream_time(tr.handle, &t);
+            if (alive && t < 0.0f) {
+                ++it;
+                continue;
+            }
             if (alive && t <= 0.0001f) {
                 const double wall = std::chrono::duration<double>(now - tr.started).count();
                 if (wall > 600.0) alive = false;   // safety cap
@@ -374,7 +380,7 @@ void on_sound_start(uint32_t handle, const char* sound_name) {
 
     std::lock_guard lk(g_lock);
     ensure_indexed_locked();
-    if (sub_log_on() && (name.rfind("snd_hl_", 0) == 0 || g_known_stems.count(name) > 0)) {
+    if (sub_log_level() >= 2 || (sub_log_on() && (name.rfind("snd_hl_", 0) == 0 || g_known_stems.count(name) > 0))) {
         gowc::log("[sub] sound start handle=%08x name=%s known=%d\n", handle, name.c_str(),
                   int(g_known_stems.count(name) > 0));
     }

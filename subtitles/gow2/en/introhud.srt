@@ -1,12 +1,12 @@
 1
-00:00:00,550 --> 00:00:05,628
-When Kratos had no need for the
-love of petty gods, he had found a
+00:00:00,550 --> 00:00:04,300
+But Kratos had no need for
+the love of petty gods.
 
 2
-00:00:05,678 --> 00:00:12,670
-new family in the warriors of Sparta, gaining
-solace from his past and conning to battle.
+00:00:04,400 --> 00:00:12,670
+He had found a new family in the warriors of Sparta,
+gaining solace from his past in carnage and battle.
 
 3
 00:00:15,190 --> 00:00:22,090
@@ -15,7 +15,7 @@ fall! Soon all shall know the glory of Sparta!
 
 4
 00:00:24,730 --> 00:00:30,342
-Enough Kratos! With every city
+Enough, Kratos! With every city
 you destroy, the wrath of Olympus
 
 5
@@ -29,8 +29,8 @@ I need no protection.
 
 7
 00:00:38,050 --> 00:00:44,560
-Do not forget that it was I who made you a god
-ghost of Sparta. Do not turn your back on me.
+Do not forget that it was I who made you a god,
+Ghost of Sparta. Do not turn your back on me.
 
 8
 00:00:44,900 --> 00:00:46,260
@@ -52,5 +52,13 @@ him from the nightmares of his past deeds.
 
 12
 00:01:00,860 --> 00:01:06,820
-And so he went to Rome to deliver
+And so he went to Rhodes to deliver
 the final blow to the besieged city.
+
+13
+00:01:23,200 --> 00:01:25,200
+ATHENA!
+
+14
+00:01:25,400 --> 00:01:29,000
+Do you conspire against me?!

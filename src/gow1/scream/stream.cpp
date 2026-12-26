@@ -1477,8 +1477,15 @@ u32 start_stream(StreamParams* p) {
         platform::subtitles::set_audio_callbacks(
             GOWC_GAME,
             [](u32 h, float* out_sec) -> bool {
-                if (get_handler(h) == nullptr) return false;
-                if (out_sec) *out_sec = play_time_sec(h);
+                Handler* hdr = get_handler(h);
+                if (hdr == nullptr) return false;
+                const float sec = play_time_sec(h);
+                // Pre-buffered / queued stream (queue_mark=1 sets flags & 2) has not started playing yet.
+                if ((hdr->flags & 2) != 0 && sec <= 0.001f) {
+                    if (out_sec) *out_sec = -1.0f;
+                    return true;
+                }
+                if (out_sec) *out_sec = sec;
                 return true;
             },
             [](u32 h) -> bool { return sound_is_still_playing(h) != 0; });

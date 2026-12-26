@@ -1,0 +1,9 @@
+1
+00:00:00,700 --> 00:00:07,500
+You! Have reinforcements arrived?
+Ares has brought these beasts to Athens!
+
+2
+00:00:07,600 --> 00:00:15,100
+Without help, the city will fall! The gate's
+destroyed! You'll have to find another way out!
